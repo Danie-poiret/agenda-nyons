@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "temperature": 7.0,
   "observation": "18 h 00",
   "isForecast": true,
-  "min": 4.0,
+  "min": 1.0,
   "max": 10.0,
   "rain": 0.0,
-  "wind": 21.0,
-  "windMax": 25.0,
+  "wind": 3.0,
+  "windMax": 18.0,
   "description": "Temps clair",
-  "fetched_at": "2026-11-27T17:43:41.973426+01:00"
+  "fetched_at": "2026-11-28T16:35:26.163209+01:00"
 }

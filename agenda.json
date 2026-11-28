@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-11-27T16:43:01.365639+00:00",
-  "count": 200,
+  "updated_at": "2026-11-28T15:35:16.340042+00:00",
+  "count": 199,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -6446,29 +6446,6 @@
           ]
         }
       }
-    },
-    {
-      "title": "Atelier Culinaire – Duo de Choux Salés festifs",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-27",
-      "summary": "Atelier gourmand autour de la Pâte à Choux avec Muriel ! Apprenez à réaliser de délicieux choux salés avec leurs craquelins aux tapenades et garnis aux saveurs gourmandes du foie gras et du saumon.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Sport / Loisirs"
-      ],
-      "url": "https://www.nyons.com/agenda/atelier-culinaire-duo-de-choux-sales-festifs/",
-      "practical": {
-        "date_time": "Vendredi 27 novembre 2026 de 14h00 à 16h30",
-        "location_name": "Maison des Huiles d'Olive et Olives de France",
-        "address": "40 Pl. de la Libération",
-        "phone": "0475269090",
-        "email": "oliveetsens@gmail.com",
-        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-duo-de-choux-sales-festifs-2026-11-27/",
-      "start_time": "14:00",
-      "end_time": "16:30",
-      "date_label": "Vendredi 27 novembre 2026 de 14h00 à 16h30"
     },
     {
       "title": "Cinéma — Les Braves",
