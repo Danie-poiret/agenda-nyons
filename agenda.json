@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-11-28T15:35:16.340042+00:00",
-  "count": 199,
+  "updated_at": "2026-11-29T15:36:59.677192+00:00",
+  "count": 190,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -4221,28 +4221,6 @@
       }
     },
     {
-      "title": "Exposition « IA, droits devant ! »",
-      "start_date": "2026-11-06",
-      "end_date": "2026-11-28",
-      "summary": "L’intelligence artificielle, pour le meilleur et pour le pire ? La prise de conscience sur l’impératif de fixer un cadre au développement de l’IA semble s’accélérer ces derniers temps.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/exposition-ia-droits-devant/",
-      "practical": {
-        "date_time": "Du vendredi 06 novembre 2026 de 10h00 au samedi 28 novembre 2026 à 18h00",
-        "location_name": "Médiathèque",
-        "address": "9 rue Albin Vilhet - 26110 NYONS",
-        "phone": "04 75 26 48 26",
-        "email": "mddp-nyons@ladrome.fr",
-        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-ia-droits-devant-2026-11-06/",
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "date_label": "Du vendredi 06 novembre 2026 de 10h00 au samedi 28 novembre 2026 à 18h00"
-    },
-    {
       "title": "Cinéma — Projection surprise jeune public",
       "film_title": "Projection surprise jeune public",
       "kind": "cinema",
@@ -6566,96 +6544,6 @@
       "date_label": "Du vendredi 27 novembre 2026 de 16h00 au jeudi 03 décembre 2026 à 19h00"
     },
     {
-      "title": "Cueillette solidaire des olives de Nyons",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Organisée par la municipalité avec le concours d’associations locales et de tous les bénévoles désireux de contribuer à une œuvre sociale.",
-      "categories": [
-        "Solidarité / Santé"
-      ],
-      "url": "https://www.nyons.com/agenda/cueillette-solidaire-des-olives-de-nyons-4/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 07h30 à 12h00",
-        "location_name": "Centre Technique Municipal",
-        "address": "66 avenue Frédéric Mistral - 26110 NYONS",
-        "phone": "04 75 26 50 00",
-        "email": "r.viarsac@nyons.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-28/",
-      "start_time": "07:30",
-      "end_time": "12:00",
-      "date_label": "Samedi 28 novembre 2026 de 07h30 à 12h00"
-    },
-    {
-      "title": "Initiation à la réflexologie plantaire",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Pour les couples, les amis, la famille..",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/initiation-a-la-reflexologie-plantaire/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 14h00 à 18h00",
-        "location_name": "Le collectif le Papillon",
-        "address": "10 Avenue Jules Bernard - 26110 NYONS",
-        "phone": "06 81 80 05 73",
-        "email": "djilanab@yahoo.fr",
-        "website": "https://annabeldjila.com"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/initiation-a-la-reflexologie-plantaire-2026-11-28/",
-      "start_time": "14:00",
-      "end_time": "18:00",
-      "date_label": "Samedi 28 novembre 2026 de 14h00 à 18h00"
-    },
-    {
-      "title": "Jeu « Pause photo prose »",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Pour se questionner sur l’origine des photographies, leur polysémie, leurs usages.",
-      "categories": [
-        "Enfance / Jeunesse",
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/jeu-pause-photo-prose/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 10h30 à 12h00",
-        "location_name": "Médiathèque",
-        "address": "9 rue Albin Vilhet - 26110 NYONS",
-        "phone": "04 75 26 48 26",
-        "email": "mddp-nyons@ladrome.fr",
-        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/jeu-pause-photo-prose-2026-11-28/",
-      "start_time": "10:30",
-      "end_time": "12:00",
-      "date_label": "Samedi 28 novembre 2026 de 10h30 à 12h00"
-    },
-    {
-      "title": "Journée dépistage",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Bilans personnalisés, dépistages des cancers, consultations gynécologiques, sensibilisation et informations.",
-      "categories": [
-        "Solidarité / Santé"
-      ],
-      "url": "https://www.nyons.com/agenda/journee-depistages-organises/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 09h30 à 17h45",
-        "location_name": "Maison de santé Émile Lisbonne",
-        "address": "21 rue Émile Lisbonne - 26110 NYONS",
-        "phone": "04 75 43 85 31",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/journee-depistage-2026-11-28/",
-      "start_time": "09:30",
-      "end_time": "17:45",
-      "date_label": "Samedi 28 novembre 2026 de 09h30 à 17h45"
-    },
-    {
       "title": "Le Planning c’est aussi notre histoire",
       "start_date": "2026-11-28",
       "end_date": "2026-12-03",
@@ -6677,28 +6565,6 @@
       "start_time": "13:00",
       "end_time": "14:00",
       "date_label": "Du samedi 28 novembre 2026 de 13h00 au jeudi 03 décembre 2026 à 14h00"
-    },
-    {
-      "title": "Marche contre les violences faites aux femmes",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Marche pour la Journée internationale de lutte contre les violences faites aux femmes.",
-      "categories": [
-        "Solidarité / Santé"
-      ],
-      "url": "https://www.nyons.com/agenda/marche-contre-les-violences-faites-aux-femmes/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 10h00 à 12h00",
-        "location_name": "",
-        "address": "Place Buffaven - 26110 Nyons",
-        "phone": "",
-        "email": "s.amourous@cc-bdp.fr",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/marche-contre-les-violences-faites-aux-femmes-2026-11-28/",
-      "start_time": "10:00",
-      "end_time": "12:00",
-      "date_label": "Samedi 28 novembre 2026 de 10h00 à 12h00"
     },
     {
       "title": "Marché de Noël du Clos des Rûynes",
@@ -6723,29 +6589,6 @@
       "date_label": "Du samedi 28 novembre 2026 de 10h00 au dimanche 29 novembre 2026 à 18h00"
     },
     {
-      "title": "Salon du livre de « Contes et Rencontres »",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "À la Maison de Pays dès 10h30",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/salon-du-livre-de-contes-et-rencontres/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 10h30 à 23h00",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "",
-        "email": "contesetrencontres.nyons@gmail.com",
-        "website": "https://contesetrencontres26.org/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/salon-du-livre-de-contes-et-rencontres-2026-11-28/",
-      "start_time": "10:30",
-      "end_time": "23:00",
-      "date_label": "Samedi 28 novembre 2026 de 10h30 à 23h00"
-    },
-    {
       "title": "« Movember » du Basket Club Nyons",
       "start_date": "2026-11-28",
       "end_date": "2026-11-29",
@@ -6767,28 +6610,6 @@
       "start_time": "14:00",
       "end_time": "17:00",
       "date_label": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00"
-    },
-    {
-      "title": "«La Caravane Exquise» : restitution publique",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "summary": "Escale toposensible avec La Caravane Exquise.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/entresorts-la-caravane-exquise-restitution-publique/",
-      "practical": {
-        "date_time": "Samedi 28 novembre 2026 de 10h00 à 19h00",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "06 76 26 81 98",
-        "email": "y.crespel@cc-bdp.fr",
-        "website": "https://www.cc-bdp.fr/2026/09/les-escales-dautomne-se-deploient-sur-les-baronnies/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/la-caravane-exquise-restitution-publique-2026-11-28/",
-      "start_time": "10:00",
-      "end_time": "19:00",
-      "date_label": "Samedi 28 novembre 2026 de 10h00 à 19h00"
     },
     {
       "title": "Cinéma — La Maison des Femmes",
@@ -7389,7 +7210,7 @@
       "title": "Découverte des sports de raquettes",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "Dans le cadre du Téléthon 2026.",
+      "summary": "Dans le cadre du",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -7520,28 +7341,6 @@
       "start_time": "10:30",
       "end_time": "12:00",
       "date_label": "Samedi 05 décembre 2026 de 10h30 à 12h00"
-    },
-    {
-      "title": "Téléthon 2026",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "summary": "Téléthon 2026",
-      "categories": [
-        "Solidarité / Santé"
-      ],
-      "url": "https://www.nyons.com/agenda/telethon-2026/",
-      "practical": {
-        "date_time": "Du samedi 05 décembre 2026 de 00h00 au dimanche 06 décembre 2026 à 23h59",
-        "location_name": "",
-        "address": "",
-        "phone": "",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/telethon-2026-2026-12-05/",
-      "start_time": "00:00",
-      "end_time": "23:59",
-      "date_label": "Du samedi 05 décembre 2026 de 00h00 au dimanche 06 décembre 2026 à 23h59"
     },
     {
       "title": "Yoga des yeux avec Annabel",
