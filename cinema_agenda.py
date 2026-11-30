@@ -62,7 +62,8 @@ def render_editorial_detail(f):
     d=f.get('editorial_detail')
     if not d:return ''
     links=' · '.join('<a href="'+esc(s['url'],quote=True)+'">'+esc(s['label'])+'</a>' for s in d['sources'])
-    return '<section class="section film-background"><h2>'+esc(d['title'])+'</h2><p>'+esc(d['text'])+'</p><p class="source">'+links+' · Consultés le 06/11/2026.</p></section>'
+    verified=date.fromisoformat(d.get('verified_on','2026-11-06')).strftime('%d/%m/%Y')
+    return '<section class="section film-background"><h2>'+esc(d['title'])+'</h2><p>'+esc(d['text'])+'</p><p class="source">'+links+' · Consultés le '+verified+'.</p></section>'
 
 def render_film(e,config,today=None):
     today=today or paris_today();f=e['film'];esc=html.escape
@@ -70,12 +71,15 @@ def render_film(e,config,today=None):
     title=f['title']+' à Nyons : horaires au cinéma L’Arlequin'
     description=('Voir '+f['title']+' à Nyons : séances datées du '+fmt(e['start_date'])+' au '+fmt(e['end_date'])+', versions, tarifs et adresse du cinéma L’Arlequin.')
     qa=[('Où voir '+f['title']+' à Nyons ?','Au cinéma L’Arlequin, 28 place de la Libération, 26110 Nyons.'),('Quels sont les horaires des séances ?','Les dates et horaires de chaque séance figurent dans le tableau de cette fiche. Le programme couvre le '+fmt(config['period_start'])+' au '+fmt(config['period_end'])+'. Vérifie les éventuels changements sur cinema-arlequin.fr.'),('Comment réserver ou demander un renseignement ?','Consulte le site officiel de L’Arlequin ou téléphone au 04 75 26 01 41. Les animations avec réservation obligatoire sont précisées dans la fiche.')]
+    qa=f.get('faq') or qa
     schemas=[]
     for s in f['sessions']:
         start=datetime.fromisoformat(s['date']+'T'+s['time']).replace(tzinfo=ZoneInfo('Europe/Paris')).isoformat()
         schemas.append({'@type':'ScreeningEvent','name':f['title']+' — '+s['version'],'startDate':start,'eventStatus':'https://schema.org/EventScheduled','eventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode','url':e['page_url'],'description':f['description'],'image':f['poster'],'workPresented':{'@type':'Movie','name':f['title']},'location':{'@type':'Place','name':'Cinéma L’Arlequin','address':{'@type':'PostalAddress','streetAddress':'28 place de la Libération','postalCode':'26110','addressLocality':'Nyons','addressCountry':'FR'}}})
     schemas.append({'@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in qa]})
     schemas.append({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Agenda de Nyons','item':SITE},{'@type':'ListItem','position':2,'name':'Films à Nyons','item':SITE+'cinema/'},{'@type':'ListItem','position':3,'name':f['title'],'item':e['page_url']}]})
+    if f.get('anonymous'):
+        for schema in schemas:schema.pop('workPresented',None)
     rows=''.join('<tr><td>'+esc(fmt(s['date']))+'</td><td>'+esc(s['time'].replace(':',' h '))+'</td><td>'+esc(s['version'])+(' · 20 € pour la soirée' if s.get('price')==20 else ' · 5 €' if s.get('price')==5 else '')+('</td></tr>') for s in f['sessions'])
     price=f.get('price_note') or (f"{f['price']:.2f} € la place pour tous.".replace('.',',') if 'price' in f else 'Plein tarif : 8 € ; réduit sur justificatif : 7,50 € ; enfant de moins de 14 ans : 6 €. Dix entrées : 56 €, valables un an et aussi à Vaison. Supplément 3D : 1 €.')
     body='<header class="hero"><span>🎬 CINÉMA À NYONS</span><h1>'+esc(f['title'])+' : séances à Nyons</h1><p>Au cinéma L’Arlequin · programme du '+esc(fmt(config['period_start']))+' au '+esc(fmt(config['period_end']))+'</p></header>'
@@ -87,6 +91,8 @@ def render_film(e,config,today=None):
     body+='</section>'+render_spectator_reviews(e)+render_editorial_detail(f)+'<section class="section"><h2>Horaires de '+esc(f['title'])+' à Nyons</h2><div class="table-wrap"><table><caption>Les séances du programme — dates distinctes, selon le film</caption><thead><tr><th scope="col">Date</th><th scope="col">Heure</th><th scope="col">Version / animation</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="note">Les séances passées au fil du programme restent datées dans ce tableau. Pour réserver, choisis une séance à venir.</p></section><section class="section"><h2>Tarifs et réservation</h2><p>'+esc(price)+'</p>'
     if f.get('special_note'):body+='<p>'+esc(f['special_note'])+'</p>'
     body+='<p><a href="https://www.cinema-arlequin.fr/" target="_blank" rel="noopener">Voir les séances et la billetterie du cinéma</a> · <a href="tel:+33475260141">04 75 26 01 41</a></p></section></div></div><section class="section"><h2>Adresse du cinéma L’Arlequin</h2><p>28 place de la Libération, 26110 Nyons. Avant de venir, regarde <a href="https://www.vivreanyons.fr/infos-pratiques-nyons/ou-se-garer-a-Nyons/">où laisser la voiture près du centre</a>. Tu peux aussi choisir <a href="https://www.vivreanyons.fr/restaurants-de-nyons/">une table pour dîner</a> ou faire un tour dans <a href="https://www.vivreanyons.fr/que-faire-nyons/Vieilles-ruelles-de-Nyons/">les petites rues du vieux Nyons</a>.</p><div class="actions"><a class="action" href="evenement.ics" download>📅 Ajouter les séances à mon calendrier</a><a class="action" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cinema+Arlequin%2C+28+place+de+la+Liberation%2C+26110+Nyons" target="_blank" rel="noopener">🗺️ Voir l’itinéraire</a></div></section><section class="section"><h2>Questions / réponses</h2>'+''.join('<div class="qa"><h3>'+esc(q)+'</h3><p>'+esc(a)+'</p></div>' for q,a in qa)+'</section><p class="source">Programme officiel et documents du cinéma : <a href="https://www.cinema-arlequin.fr/" target="_blank" rel="noopener">cinéma L’Arlequin</a>. <a href="'+esc(config['source_pdf'],quote=True)+'" target="_blank" rel="noopener">Programme officiel en PDF</a> · <a href="https://www.vivreanyons.fr/infos-pratiques-nyons/cinema-nyons/">Le guide complet du cinéma de Nyons</a>. Programme vérifié le '+esc(fmt(config['verified_on']))+'.</p>'
+    if config.get('archive_sources'):
+        body+='<p class="source">Séances conservées des programmes précédents : '+' · '.join('<a href="'+esc(s['url'],quote=True)+'">'+esc(s['label'])+'</a>' for s in config['archive_sources'])+'.</p>'
     return shell(title,description,e['page_url'],body,{'@context':'https://schema.org','@graph':schemas},f['poster'])
 
 def cards(events,today):

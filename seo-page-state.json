@@ -2,19 +2,19 @@
   "version": 1,
   "pages": {
     "index.html": {
-      "hash": "6aa9cc51a5d599c122cff480fc07744a5494dea28c69559d7531cb76dff6baec",
+      "hash": "7add05f1e69a5fa978c9c26de08aa99468e27e5efeed1dc3540c041add8bbdd8",
       "lastmod": "2026-11-30"
     },
     "semaines/index.html": {
-      "hash": "244f09150cf95282e1a1c9030722bbd014df330d721240b032a3b92bcfa57826",
+      "hash": "c3e9af25ff47e1acfe94de905241cbfe188528900c8aeb16d8983ae7b28ec7a1",
       "lastmod": "2026-11-30"
     },
     "evenements/index.html": {
-      "hash": "a53e86310bd8fa46d1765db6ec213c759da3d118abe9c3d17be2345e49f187bc",
+      "hash": "9e9d6a14735bbd857eb7a3bc3e68b5aea11ccba39d26da9dfcab035be76705b6",
       "lastmod": "2026-11-30"
     },
     "cinema/index.html": {
-      "hash": "ec433a1f56242e1077d0836c11d532fa710cdd6e7d18e85649589f39bd8aba47",
+      "hash": "bb27758fd92264d73f3f8190caa19b8c7a706399baf24d035f472785a79f45a4",
       "lastmod": "2026-11-30"
     },
     "aujourdhui/index.html": {
@@ -46,8 +46,8 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-14-decembre-2026/index.html": {
-      "hash": "b7000532eb80b665f6d74f94c8ab51362e88befe59c7b0bb260d168375e74e03",
-      "lastmod": "2026-11-25"
+      "hash": "74014222d13cff6c5d2531f1b82a8c38642b3d38fda9ac31aa23930fa1cd2696",
+      "lastmod": "2026-11-30"
     },
     "semaines/semaine-15-fevrier-2027/index.html": {
       "hash": "52456cc1f5bbd76645fa4a844bdff570120af38bbe7209db2ee10247d654ab83",
@@ -82,7 +82,7 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-21-decembre-2026/index.html": {
-      "hash": "dc301f092947111a73f51ab63887535a70485c3707ea4d28392fcaafd294c23a",
+      "hash": "c33b7f6ae0c4b2d541dfbecd9aca789dc063b24075de387d9adbe2abd9b4be1c",
       "lastmod": "2026-11-30"
     },
     "semaines/semaine-21-septembre-2026/index.html": {
@@ -130,7 +130,7 @@
       "lastmod": "2026-11-17"
     },
     "semaines/semaine-30-novembre-2026/index.html": {
-      "hash": "77f6f44d0ed78dff0e7708efdd6132c396d0a2875761e62349012b10858af519",
+      "hash": "7a897279d3b4ee87f25457492d66ecba16aa03b1f0bd08901987b274cdecf648",
       "lastmod": "2026-11-30"
     },
     "semaines/semaine-4-janvier-2027/index.html": {
@@ -146,8 +146,8 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-7-decembre-2026/index.html": {
-      "hash": "727276d5fdc3bd34d446c44a2aaec6c40e4a9733f04883cb01175bef3ba8b4fb",
-      "lastmod": "2026-11-25"
+      "hash": "04cb21129d132259c50fdb2fc9148b31a6223e90ad410ad105772955c08b808a",
+      "lastmod": "2026-11-30"
     },
     "semaines/semaine-8-fevrier-2027/index.html": {
       "hash": "90accd6e313c7b93c53616ee5d46f9e22674576dcf97d394e436bcb6d0985cbe",
@@ -434,8 +434,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-everybody-digs-bill-evans-2026-11-22/index.html": {
-      "hash": "2e5e7005bf6a4411931355bb1f9e21e7785d99d5ad5d32756e73d9fb19091de2",
-      "lastmod": "2026-11-23"
+      "hash": "caa8164c60ffd1c0d186e9b07394c54f82875778a622cee6f288f94c50c98343",
+      "lastmod": "2026-11-30"
     },
     "evenements/cinema-fausse-note-2026-10-14/index.html": {
       "hash": "2b54d68377d8a6759919dd54e354faf19d132eeea749431c43f949ae54f2f54b",
@@ -458,8 +458,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-gruffalo-de-pere-en-fils-2026-10-31/index.html": {
-      "hash": "841ff7295a444701faf4024bc8239d3ed62a7823dc3f9c87385820fce45974e8",
-      "lastmod": "2026-11-11"
+      "hash": "be2519a04b2091a7f6cc5e79335151f6522690cfd5440b07a56ff4331975d1c3",
+      "lastmod": "2026-11-30"
     },
     "evenements/cinema-heart-of-the-beast-2026-10-04/index.html": {
       "hash": "44651f35477dbf8fba35714406559c9a2f841f2b9dff087271552dff241a8e92",
@@ -478,8 +478,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-il-faut-bruler-maman-2026-11-18/index.html": {
-      "hash": "e1a501181b542e94dd867fbdb3421de01f06b1c2f521de53533d862330af2b8e",
-      "lastmod": "2026-11-25"
+      "hash": "3298aeaae0e953e9f8b4cb55525eb9d9f47ff0ddcbee2c004a212bc1d914854b",
+      "lastmod": "2026-11-30"
     },
     "evenements/cinema-irish-travellers-2026-11-04/index.html": {
       "hash": "66a324222b26a5ce79f1ee21d786eca187b7f996b77a382ce3796f5a0cf07d83",
@@ -614,8 +614,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-louve-une-vie-dans-les-alpes-2026-11-30/index.html": {
-      "hash": "49523e1c4bf81dd490631eda0815d2afd64616b2b9487e146f869f53bcbcba85",
-      "lastmod": "2026-11-11"
+      "hash": "e1785a0a19d958161867729533bb66ad926b969ecb704c8fe2536069d9ce6176",
+      "lastmod": "2026-11-30"
     },
     "evenements/cinema-luzzu-2026-10-12/index.html": {
       "hash": "8471899f5f62fa0e29c0a8830c33310664e6dde64b6f16d8a4aafb6a7cc7070d",
@@ -1551,6 +1551,106 @@
     },
     "evenements/yoga-des-yeux-avec-annabel-2026-12-05/index.html": {
       "hash": "ec5d621cce243f3601a8711a9b61317f273b70748b3d58bad0366d1e02829fe6",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-ardeche-2026-12-09/index.html": {
+      "hash": "ca6c775a07a80a466998d87a5aba1158cf8a49bf702eb19eaf67ef400ca32b43",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-asterix-le-royaume-de-nubie-2026-12-16/index.html": {
+      "hash": "77611894ded46b46cec07f1c15c386089b045a31a7e14289a0008ec3768e3c5d",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-behemoth-2026-12-09/index.html": {
+      "hash": "4320b96188085e77999b936bffd62276c3921551d2f13b9ed198aab2b3569b67",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-changer-l-eau-des-fleurs-2026-12-08/index.html": {
+      "hash": "5ff7b346eeebede329ca15738cdaf3f4a0f520c3a92043d00d8d5a18398232b1",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-changer-leau-des-fleurs-2026-12-08/index.html": {
+      "hash": "f3676f0343b782fbcb8deff61456731db646bbdaeed5048391ea3e0817c75870",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-claude-2026-12-09/index.html": {
+      "hash": "ee8dad6d9b19b576999524412753d5dcd9c951429a20451d119981402961c007",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-congo-boy-2026-12-02/index.html": {
+      "hash": "95cf564f8a7b2099539481eccaa30dd2ea2d6c5c328fece6012cd2ba9857e64d",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-demain-je-tombe-amoureux-2026-12-02/index.html": {
+      "hash": "dcb73a44f708e59173ef63a00c48938f4e0bc2fdf58532baaf79a9dc89fb9929",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-fatherland-2026-12-09/index.html": {
+      "hash": "8bf899a5fd5a8752123bb7b14fb49212b9ef81d2fedea7786003477957482c57",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-le-chat-chapeaute-2026-12-16/index.html": {
+      "hash": "acfedca9a770756f8155d7a158fe016f40c1650bf9b944713cf0c493878c2476",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-le-noel-d-ernest-et-celestine-2026-12-02/index.html": {
+      "hash": "3306777607acef447657bb43ad535731a48e3bf75cb4ac7fa4be4223dfb5d5e7",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-le-noel-dernest-et-celestine-2026-12-02/index.html": {
+      "hash": "11072dc1dc32e6f372d937425053ef23e022b4fa0707889a617cdbf519e66110",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-low-expectations-2026-12-14/index.html": {
+      "hash": "4cfe57cbfac6548ec20ad7c88c1617c7a2b77dbf4916369101a99c9f3e076de9",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-mariage-au-gout-d-orange-2026-12-16/index.html": {
+      "hash": "dff82e8739d1fc3a63d9ea196d1205a98d0fecd56e1ce20909c4e18aedbfb417",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-mariage-au-gout-dorange-2026-12-16/index.html": {
+      "hash": "4ee46bad789386ca0874cefc827669b8bb08b40059262a9f82570d5af0650c31",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-marie-antoinette-2026-12-05/index.html": {
+      "hash": "c7c875df5605c88e5a6b046243d3d2236aa515ca4ad07bf5f3c8fc7f7f9b5ead",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-mon-fils-president-2026-12-09/index.html": {
+      "hash": "41c91f2538bc085654ce543d10ba47fa2cc511df2800acb78dedd00ec9d25986",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-paper-tiger-2026-12-16/index.html": {
+      "hash": "47e0c5850c825db3002b34f12750a4ed6074f7ff542ca757eae1780ae1d6affb",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-projection-surprise-avant-premiere-du-7-decembre-2026-12-07/index.html": {
+      "hash": "7ca3fe642cb09047e469be0120ed4cc4389524e994e4332529916b1742be2c77",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-si-tu-tends-l-oreille-2026-12-02/index.html": {
+      "hash": "c781406b1c094921f039977b24e60841fa847f9613918b4a322d7be46575a88f",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-si-tu-tends-loreille-2026-12-02/index.html": {
+      "hash": "9ba7ef5f25362c7bdd071415d097ffca283cef5cb979e8c68c47dee1aac9f5ff",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-sukkwan-island-2026-12-14/index.html": {
+      "hash": "b156c57be52cfa0263a595608c8728d2f4b8939806cdd5c5a36ee7df49baf3fd",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-un-bon-petit-soldat-2026-12-02/index.html": {
+      "hash": "cd4fdf92d88a417204693f4761d34c04465a9e8e2ad62659820641d96283cf72",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-un-peu-avant-minuit-2026-12-09/index.html": {
+      "hash": "5b5644abbdf8bb94d7ae4d23d523f1136498cc590a5930754f876bc737cd0b78",
+      "lastmod": "2026-11-30"
+    },
+    "evenements/cinema-viendra-la-revolution-2026-12-16/index.html": {
+      "hash": "7aadcf3313e982828d9204fe25fe49bedceffacb48503bbfca1fe2111a50939f",
       "lastmod": "2026-11-30"
     }
   }

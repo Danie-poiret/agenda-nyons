@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-11-30T07:00:59.154993+00:00",
-  "count": 186,
+  "updated_at": "2026-11-30T12:20:54.419118+00:00",
+  "count": 207,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -3190,9 +3190,9 @@
       "film_title": "Gruffalo, de père en fils",
       "kind": "cinema",
       "start_date": "2026-10-31",
-      "end_date": "2026-10-31",
-      "date_label": "Séances datées du 31 octobre 2026 au 31 octobre 2026 — voir les horaires",
-      "summary": "Le Gruffalo et son petit retrouvent le grand écran pour une séance d’Halloween destinée aux enfants dès 3 ans. Un ciné-goûter est annoncé.",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 31 octobre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "Une sortie courte pour retrouver le Gruffalo au cinéma. L’Arlequin propose ce rendez-vous dès 3 ans, avec une durée de 53 minutes. Autre particularité à garder en tête pour organiser la sortie : le tarif annoncé est de 3,50 € par personne, pour tous les spectateurs.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -3203,32 +3203,109 @@
         {
           "date": "2026-10-31",
           "time": "17:00",
-          "version": "Séance spéciale Halloween — ciné-goûter"
+          "version": "Séance spéciale Halloween — ciné-goûter",
+          "price": 5
+        },
+        {
+          "date": "2026-12-09",
+          "time": "17:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "16:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "17:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "17:15",
+          "version": "Version non précisée"
         }
       ],
       "poster": "https://images.monnaie-services.com/movie_poster/320/FRYS0P2/FY3DQZH2.webp",
       "film": {
         "title": "Gruffalo, de père en fils",
-        "description": "Le Gruffalo et son petit retrouvent le grand écran pour une séance d’Halloween destinée aux enfants dès 3 ans. Un ciné-goûter est annoncé.",
-        "duration": "",
+        "description": "Une sortie courte pour retrouver le Gruffalo au cinéma. L’Arlequin propose ce rendez-vous dès 3 ans, avec une durée de 53 minutes. Autre particularité à garder en tête pour organiser la sortie : le tarif annoncé est de 3,50 € par personne, pour tous les spectateurs.",
+        "duration": "53 min",
         "sessions": [
           {
             "date": "2026-10-31",
             "time": "17:00",
-            "version": "Séance spéciale Halloween — ciné-goûter"
+            "version": "Séance spéciale Halloween — ciné-goûter",
+            "price": 5
+          },
+          {
+            "date": "2026-12-09",
+            "time": "17:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "16:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "17:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "17:15",
+            "version": "Version non précisée"
           }
         ],
         "poster": "https://images.monnaie-services.com/movie_poster/320/FRYS0P2/FY3DQZH2.webp",
         "poster_alt": "Affiche de Gruffalo, de père en fils, au cinéma L’Arlequin de Nyons.",
-        "age": "À partir de 3 ans",
-        "price": 5,
-        "special_note": "Réservation au cinéma pour le ciné-goûter à 5 €.",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
         "programme": {
-          "source_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/6abbf866f630a0cb74999e5985b43391.pdf",
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
           "period_start": "2026-10-21",
-          "period_end": "2026-11-10",
-          "verified_on": "2026-10-22"
-        }
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30",
+          "archive_sources": [
+            {
+              "label": "Programme précédent — séances de novembre",
+              "url": "https://documents.monnaie-services.com/site_file/EMS0177/6abbf866f630a0cb74999e5985b43391.pdf"
+            }
+          ]
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Jakob Schuh, Max Lang et Johannes Weiland figurent à la réalisation. Le programme cite également Robbie Coltrane, Helena Bonham Carter et Rob Brydon parmi les voix.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "age": "À partir de 3 ans",
+        "price": 3.5,
+        "price_note": "3,50 € la place pour tous aux séances du 9 au 15 décembre. La séance archivée du 31 octobre était un ciné-goûter à 5 €, sur réservation.",
+        "faq": [
+          [
+            "Où voir Gruffalo, de père en fils à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 53 min."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 12 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
       }
     },
     {
@@ -5196,9 +5273,9 @@
       "film_title": "Il faut brûler maman",
       "kind": "cinema",
       "start_date": "2026-11-18",
-      "end_date": "2026-11-24",
-      "date_label": "Séances datées du 18 novembre 2026 au 24 novembre 2026 — voir les horaires",
-      "summary": "Des funérailles et une famille qui se retrouve : le sujet invite à un humour bien noir. Les avis montrent que cette façon de rire du deuil ne fonctionne pas pour tous. Si tu aimes les huis clos remuants et les disputes de famille au cinéma, regarde du côté de cette séance.",
+      "end_date": "2026-12-07",
+      "date_label": "Séances datées du 18 novembre 2026 au 7 décembre 2026 — voir les horaires",
+      "summary": "Le cinéma reprend cette comédie après ses séances de novembre. Un deuil réunit une fratrie, mais une grève du personnel funéraire bouleverse l’organisation des obsèques. Les trois enfants doivent alors se débrouiller. Une situation de famille où le désordre s’invite jusque dans le dernier adieu.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -5245,12 +5322,32 @@
           "date": "2026-11-24",
           "time": "21:15",
           "version": "VF"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "15:15",
+          "version": "Version non précisée"
         }
       ],
       "poster": "/assets/cinema/net-nov2026-il-faut-bruler-maman.jpg",
       "film": {
         "title": "Il faut brûler maman",
-        "description": "Des funérailles et une famille qui se retrouve : le sujet invite à un humour bien noir. Les avis montrent que cette façon de rire du deuil ne fonctionne pas pour tous. Si tu aimes les huis clos remuants et les disputes de famille au cinéma, regarde du côté de cette séance.",
+        "description": "Le cinéma reprend cette comédie après ses séances de novembre. Un deuil réunit une fratrie, mais une grève du personnel funéraire bouleverse l’organisation des obsèques. Les trois enfants doivent alors se débrouiller. Une situation de famille où le désordre s’invite jusque dans le dernier adieu.",
         "duration": "1 h 21",
         "sessions": [
           {
@@ -5292,18 +5389,71 @@
             "date": "2026-11-24",
             "time": "21:15",
             "version": "VF"
+          },
+          {
+            "date": "2026-12-02",
+            "time": "15:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "15:15",
+            "version": "Version non précisée"
           }
         ],
         "poster": "/assets/cinema/net-nov2026-il-faut-bruler-maman.jpg",
+        "poster_alt": "Affiche de Il faut brûler maman",
+        "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur.",
         "programme": {
           "source": "https://www.cinema-arlequin.fr/",
-          "source_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
           "period_start": "2026-11-11",
-          "period_end": "2026-12-01",
-          "verified_on": "2026-11-06"
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30",
+          "archive_sources": [
+            {
+              "label": "Programme précédent — séances de novembre",
+              "url": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf"
+            }
+          ]
         },
-        "poster_alt": "Affiche de Il faut brûler maman",
-        "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur."
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Albert Dupontel dirige Louise Coldefy, Julia Piaton et Artus dans cette comédie. Les rendez-vous de décembre sont annoncés comme une reprise ; les anciennes séances restent datées dans le tableau.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Il faut brûler maman à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 21."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 6 décembre 2026, 7 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
       }
     },
     {
@@ -5746,9 +5896,9 @@
       "film_title": "Everybody Digs Bill Evans",
       "kind": "cinema",
       "start_date": "2026-11-22",
-      "end_date": "2026-11-22",
-      "date_label": "Séances datées du 22 novembre 2026 au 22 novembre 2026 — voir les horaires",
-      "summary": "Amateurs de jazz, regarde bien la proposition : on suit aussi un homme traversé par le deuil, pas seulement un pianiste en concert. Les retours sont partagés sur la place de la musique et la construction du récit. L’avant-première du 22 novembre peut intéresser ceux qui aiment les portraits d’artistes, avec leurs silences et leurs blessures.",
+      "end_date": "2026-12-21",
+      "date_label": "Séances datées du 22 novembre 2026 au 21 décembre 2026 — voir les horaires",
+      "summary": "New York, juin 1961 : le film nous place auprès du pianiste Bill Evans. Si le jazz te donne envie de pousser la porte d’une salle, ce biopic musical propose ce rendez-vous en version originale sous-titrée. Après la séance de novembre, six nouveaux horaires sont annoncés en décembre.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -5760,30 +5910,123 @@
           "date": "2026-11-22",
           "time": "19:00",
           "version": "Version à confirmer"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "12:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "14:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "13:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "version": "VO sous-titrée"
         }
       ],
       "poster": "/assets/cinema/net-nov2026-everybody-digs-bill-evans.jpg",
       "film": {
         "title": "Everybody Digs Bill Evans",
-        "description": "Amateurs de jazz, regarde bien la proposition : on suit aussi un homme traversé par le deuil, pas seulement un pianiste en concert. Les retours sont partagés sur la place de la musique et la construction du récit. L’avant-première du 22 novembre peut intéresser ceux qui aiment les portraits d’artistes, avec leurs silences et leurs blessures.",
-        "duration": "",
+        "description": "New York, juin 1961 : le film nous place auprès du pianiste Bill Evans. Si le jazz te donne envie de pousser la porte d’une salle, ce biopic musical propose ce rendez-vous en version originale sous-titrée. Après la séance de novembre, six nouveaux horaires sont annoncés en décembre.",
+        "duration": "1 h 42",
         "sessions": [
           {
             "date": "2026-11-22",
             "time": "19:00",
             "version": "Version à confirmer"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "12:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-18",
+            "time": "16:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "14:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "17:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "13:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "21:00",
+            "version": "VO sous-titrée"
           }
         ],
         "poster": "/assets/cinema/net-nov2026-everybody-digs-bill-evans.jpg",
+        "poster_alt": "Affiche de Everybody Digs Bill Evans",
+        "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur.",
         "programme": {
           "source": "https://www.cinema-arlequin.fr/",
-          "source_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
           "period_start": "2026-11-11",
-          "period_end": "2026-12-01",
-          "verified_on": "2026-11-06"
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30",
+          "archive_sources": [
+            {
+              "label": "Programme précédent — séances de novembre",
+              "url": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf"
+            }
+          ]
         },
-        "poster_alt": "Affiche de Everybody Digs Bill Evans",
-        "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur."
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Grant Gee réalise ce biopic musical. Anders Danielsen Lie, Bill Pullman et Laurie Metcalf figurent dans la distribution annoncée par L’Arlequin.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Everybody Digs Bill Evans à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 42."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "16 décembre 2026, 18 décembre 2026, 19 décembre 2026, 20 décembre 2026, 21 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
       }
     },
     {
@@ -6676,9 +6919,9 @@
       "film_title": "Louve, une vie dans les Alpes",
       "kind": "cinema",
       "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_label": "Séances datées du 30 novembre 2026 au 30 novembre 2026 — voir les horaires",
-      "summary": "Pour une soirée où l’on regarde la montagne autrement, cette louve a de quoi éveiller la curiosité. Les avis d’avant-première apprécient les images et la patience des réalisateurs. Ce qui m’intéresse dans leur démarche, c’est l’observation d’animaux libres dans leur milieu. À Nyons, le film s’inscrit dans la soirée montagne : pense à réserver l’ensemble de la soirée.",
+      "end_date": "2026-12-07",
+      "date_label": "Séances datées du 30 novembre 2026 au 7 décembre 2026 — voir les horaires",
+      "summary": "Après la soirée montagne de novembre, le documentaire revient avec plusieurs rendez-vous en décembre. Il invite à suivre les loups dans les Alpes, en regardant autant les animaux que le milieu dont ils dépendent. Une proposition pour qui aime découvrir la montagne par ses habitants sauvages.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -6691,12 +6934,42 @@
           "time": "21:30",
           "version": "VF · soirée montagne",
           "price": 20
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "15:15",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "21:15",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "15:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:30",
+          "version": "Version non précisée"
         }
       ],
       "poster": "/assets/cinema/net-nov2026-louve-une-vie-dans-les-alpes.jpg",
       "film": {
         "title": "Louve, une vie dans les Alpes",
-        "description": "Pour une soirée où l’on regarde la montagne autrement, cette louve a de quoi éveiller la curiosité. Les avis d’avant-première apprécient les images et la patience des réalisateurs. Ce qui m’intéresse dans leur démarche, c’est l’observation d’animaux libres dans leur milieu. À Nyons, le film s’inscrit dans la soirée montagne : pense à réserver l’ensemble de la soirée.",
+        "description": "Après la soirée montagne de novembre, le documentaire revient avec plusieurs rendez-vous en décembre. Il invite à suivre les loups dans les Alpes, en regardant autant les animaux que le milieu dont ils dépendent. Une proposition pour qui aime découvrir la montagne par ses habitants sauvages.",
         "duration": "1 h 10",
         "sessions": [
           {
@@ -6704,30 +6977,82 @@
             "time": "21:30",
             "version": "VF · soirée montagne",
             "price": 20
+          },
+          {
+            "date": "2026-12-02",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "15:15",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "21:15",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "15:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "17:30",
+            "version": "Version non précisée"
           }
         ],
         "poster": "/assets/cinema/net-nov2026-louve-une-vie-dans-les-alpes.jpg",
-        "price_note": "20 € pour toute la soirée, pas par film. Réservation indispensable au cinéma avant le dimanche 29 novembre à 21 h.",
-        "special_note": "Programme du 30 novembre : 18 h 30 Le Temps des animaux ; 20 h échange avec la productrice Florence Adam ; 20 h 30 repas par Sucre et Sel par Julie ; 21 h 30 Louve, une vie dans les Alpes.",
-        "programme": {
-          "source": "https://www.cinema-arlequin.fr/",
-          "source_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf",
-          "period_start": "2026-11-11",
-          "period_end": "2026-12-01",
-          "verified_on": "2026-11-06"
-        },
         "poster_alt": "Affiche de Louve, une vie dans les Alpes",
         "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur.",
-        "editorial_detail": {
-          "title": "Des loups libres, au cœur des Écrins",
-          "text": "L’ASPAS soutient ce film de Baptiste Deturche et Corentin Esmieu. L’association explique que les images montrent des animaux libres et sauvages, observés pendant plusieurs années, sans pièges photographiques. Le choix d’une femelle permet de suivre les liens familiaux et les adaptations de la meute à son environnement.",
-          "sources": [
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-11-11",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30",
+          "archive_sources": [
             {
-              "label": "Présentation et soutien de l’ASPAS",
-              "url": "https://www.aspas-nature.org/louve-une-vie-dans-les-alpes-un-film-100-sauvage-soutenu-par-laspas/"
+              "label": "Programme précédent — séances de novembre",
+              "url": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf"
             }
           ]
-        }
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Ce documentaire est réalisé par Baptiste Deturche et Corentin Esmieu. Françoise Cadol figure également au générique annoncé par le cinéma.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "special_note": "La séance du 30 novembre à 21 h 30 appartient à la soirée montagne du programme précédent : le forfait de 20 € et sa date limite de réservation concernaient uniquement cette soirée. Les séances de décembre relèvent des tarifs habituels.",
+        "faq": [
+          [
+            "Où voir Louve, une vie dans les Alpes à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "La séance du 30 novembre à 21 h 30 appartient à la soirée montagne du programme précédent : le forfait de 20 € et sa date limite de réservation concernaient uniquement cette soirée. Les séances de décembre relèvent des tarifs habituels."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 5 décembre 2026, 6 décembre 2026, 7 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
       }
     },
     {
@@ -6797,6 +7122,621 @@
       "start_time": "13:00",
       "end_time": "17:00",
       "date_label": "Mercredi 02 décembre 2026 de 13h00 à 17h00"
+    },
+    {
+      "title": "Cinéma — Congo Boy",
+      "film_title": "Congo Boy",
+      "kind": "cinema",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_label": "Séances datées du 2 décembre 2026 au 8 décembre 2026 — voir les horaires",
+      "summary": "À Bangui, Robert a 17 ans et un projet : faire de la musique. L’arrestation de ses parents lui impose pourtant une autre responsabilité, celle de s’occuper de ses quatre frères et sœurs. Le récit met ainsi face à face les envies d’un adolescent et une vie familiale devenue urgente.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-congo-boy-2026-12-02/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-congo-boy-2026-12-02/",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "20:30",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-congo-boy.jpg",
+      "film": {
+        "title": "Congo Boy",
+        "description": "À Bangui, Robert a 17 ans et un projet : faire de la musique. L’arrestation de ses parents lui impose pourtant une autre responsabilité, celle de s’occuper de ses quatre frères et sœurs. Le récit met ainsi face à face les envies d’un adolescent et une vie familiale devenue urgente.",
+        "duration": "1 h 30",
+        "sessions": [
+          {
+            "date": "2026-12-02",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "20:30",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-congo-boy.jpg",
+        "poster_alt": "Affiche du film Congo Boy",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Rafiki Fariala réalise ce film avec Bradley Fiomona, Dieufera Sana et Hubert Ngbolo. Le programme mentionne une sélection Un Certain Regard au Festival de Cannes 2026.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Congo Boy à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 30."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 5 décembre 2026, 6 décembre 2026, 7 décembre 2026, 8 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Demain je tombe amoureux",
+      "film_title": "Demain je tombe amoureux",
+      "kind": "cinema",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_label": "Séances datées du 2 décembre 2026 au 8 décembre 2026 — voir les horaires",
+      "summary": "Une dernière journée de classe peut-elle ouvrir une nouvelle vie ? Émile quitte son métier de professeur de lettres à Dieppe. Pour ses élèves, il choisit de parler de liberté et de poésie. Une comédie qui place les mots et la transmission au centre de cette fin de carrière.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-demain-je-tombe-amoureux-2026-12-02/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-demain-je-tombe-amoureux-2026-12-02/",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "16:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "20:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "16:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "15:15",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "20:30",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-demain-je-tombe-amoureux.jpg",
+      "film": {
+        "title": "Demain je tombe amoureux",
+        "description": "Une dernière journée de classe peut-elle ouvrir une nouvelle vie ? Émile quitte son métier de professeur de lettres à Dieppe. Pour ses élèves, il choisit de parler de liberté et de poésie. Une comédie qui place les mots et la transmission au centre de cette fin de carrière.",
+        "duration": "1 h 47",
+        "sessions": [
+          {
+            "date": "2026-12-02",
+            "time": "16:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-02",
+            "time": "20:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "16:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "15:15",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "20:30",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-demain-je-tombe-amoureux.jpg",
+        "poster_alt": "Affiche du film Demain je tombe amoureux",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Martin Provost signe cette comédie avec Fabrice Luchini, Emmanuelle Devos et Chiara Mastroianni. Le programme présente Émile au moment de son départ à la retraite.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Demain je tombe amoureux à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 47."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 5 décembre 2026, 6 décembre 2026, 7 décembre 2026, 8 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Le Noël d’Ernest et Célestine",
+      "film_title": "Le Noël d’Ernest et Célestine",
+      "kind": "cinema",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-21",
+      "date_label": "Séances datées du 2 décembre 2026 au 21 décembre 2026 — voir les horaires",
+      "summary": "Ernest et Célestine préparent les fêtes entre cuisine, cadeaux et idées de spectacle. Cette animation est proposée dès 3 ans, avec des séances au début du mois puis un rendez-vous particulier le 21 décembre. Ce jour-là, la projection s’accompagne d’un goûter pour les enfants, sur réservation.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-le-noel-dernest-et-celestine-2026-12-02/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-le-noel-dernest-et-celestine-2026-12-02/",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "17:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "17:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "17:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "17:00",
+          "version": "Ciné goûter Noël · version non précisée",
+          "price": 5
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-le-noel-dernest-et-celestine.jpg",
+      "film": {
+        "title": "Le Noël d’Ernest et Célestine",
+        "description": "Ernest et Célestine préparent les fêtes entre cuisine, cadeaux et idées de spectacle. Cette animation est proposée dès 3 ans, avec des séances au début du mois puis un rendez-vous particulier le 21 décembre. Ce jour-là, la projection s’accompagne d’un goûter pour les enfants, sur réservation.",
+        "duration": "1 h 11",
+        "sessions": [
+          {
+            "date": "2026-12-02",
+            "time": "17:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "17:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "14:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "17:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "17:00",
+            "version": "Ciné goûter Noël · version non précisée",
+            "price": 5
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-le-noel-dernest-et-celestine.jpg",
+        "poster_alt": "Affiche du film Le Noël d’Ernest et Célestine",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Aurélie Raphaël réalise ce film d’animation consacré aux préparatifs de Noël d’Ernest et Célestine. La séance du 21 décembre est organisée en partenariat avec la municipalité de Nyons.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "age": "À partir de 3 ans",
+        "special_note": "Ciné goûter Noël le lundi 21 décembre à 17 h : accueil avec goûter pour les enfants, tarif unique de 5 € sur réservation au cinéma. Pour les séances du 2 au 6 décembre, tarifs habituels.",
+        "faq": [
+          [
+            "Où voir Le Noël d’Ernest et Célestine à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "Ciné goûter Noël le lundi 21 décembre à 17 h : accueil avec goûter pour les enfants, tarif unique de 5 € sur réservation au cinéma. Pour les séances du 2 au 6 décembre, tarifs habituels."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 5 décembre 2026, 6 décembre 2026, 21 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Si tu tends l’oreille",
+      "film_title": "Si tu tends l’oreille",
+      "kind": "cinema",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_label": "Séances datées du 2 décembre 2026 au 8 décembre 2026 — voir les horaires",
+      "summary": "Shizuku aime les livres. Un détail l’intrigue : quelqu’un semble avoir emprunté les mêmes ouvrages avant elle. Cette curiosité donne son départ au film d’animation de Yoshifumi Kondo. Le cinéma le conseille à partir de 8 ans ; regarde la durée et choisis tranquillement ta séance en famille.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-si-tu-tends-loreille-2026-12-02/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-si-tu-tends-loreille-2026-12-02/",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "15:15",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "18:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:00",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-si-tu-tends-loreille.jpg",
+      "film": {
+        "title": "Si tu tends l’oreille",
+        "description": "Shizuku aime les livres. Un détail l’intrigue : quelqu’un semble avoir emprunté les mêmes ouvrages avant elle. Cette curiosité donne son départ au film d’animation de Yoshifumi Kondo. Le cinéma le conseille à partir de 8 ans ; regarde la durée et choisis tranquillement ta séance en famille.",
+        "duration": "1 h 50",
+        "sessions": [
+          {
+            "date": "2026-12-02",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "15:15",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "18:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "16:00",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-si-tu-tends-loreille.jpg",
+        "poster_alt": "Affiche du film Si tu tends l’oreille",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "L’animation de Yoshifumi Kondo suit Shizuku, une lectrice de 14 ans. Le programme cite Youko Honna et Keiju Kobayashi parmi les voix du film.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "age": "À partir de 8 ans",
+        "faq": [
+          [
+            "Où voir Si tu tends l’oreille à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 50."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 5 décembre 2026, 7 décembre 2026, 8 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Un bon petit soldat",
+      "film_title": "Un bon petit soldat",
+      "kind": "cinema",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_label": "Séances datées du 2 décembre 2026 au 8 décembre 2026 — voir les horaires",
+      "summary": "Carla Moretti arrive aux ressources humaines d’une compagnie d’assurances. Son travail la place entre deux exigences : prendre soin des salariés et répondre aux objectifs de l’entreprise. Si les histoires qui interrogent le monde du travail t’intéressent, voilà le point de départ de cette séance.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-un-bon-petit-soldat-2026-12-02/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-un-bon-petit-soldat-2026-12-02/",
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "time": "20:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "17:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "14:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "20:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "16:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "16:00",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-un-bon-petit-soldat.jpg",
+      "film": {
+        "title": "Un bon petit soldat",
+        "description": "Carla Moretti arrive aux ressources humaines d’une compagnie d’assurances. Son travail la place entre deux exigences : prendre soin des salariés et répondre aux objectifs de l’entreprise. Si les histoires qui interrogent le monde du travail t’intéressent, voilà le point de départ de cette séance.",
+        "duration": "1 h 42",
+        "sessions": [
+          {
+            "date": "2026-12-02",
+            "time": "20:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-04",
+            "time": "17:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "14:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-05",
+            "time": "20:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-06",
+            "time": "16:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "16:00",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-un-bon-petit-soldat.jpg",
+        "poster_alt": "Affiche du film Un bon petit soldat",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Stéphane Brizé réalise le film. Alba Rohrwacher, Vincent Lindon et Sharif Andoura sont les interprètes mentionnés dans le programme.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Un bon petit soldat à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 42."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "2 décembre 2026, 4 décembre 2026, 5 décembre 2026, 6 décembre 2026, 7 décembre 2026, 8 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
     },
     {
       "title": "Le combat continue… 50 ans de Planning Familial à Nyons",
@@ -7089,6 +8029,98 @@
       "date_label": "Samedi 05 décembre 2026 de 14h00 à 16h30"
     },
     {
+      "title": "Cinéma — Marie Antoinette",
+      "film_title": "Marie Antoinette",
+      "kind": "cinema",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-08",
+      "date_label": "Séances datées du 5 décembre 2026 au 8 décembre 2026 — voir les horaires",
+      "summary": "L’Arlequin remet à l’affiche le film de Sofia Coppola. Cette évocation de Marie-Antoinette permet de retrouver Kirsten Dunst dans le rôle de la reine, avec trois séances en version originale sous-titrée. Un rendez-vous de reprise pour découvrir le film en salle ou y revenir vingt ans après sa réalisation.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-marie-antoinette-2026-12-05/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-marie-antoinette-2026-12-05/",
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "time": "16:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "18:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-marie-antoinette.jpg",
+      "film": {
+        "title": "Marie Antoinette",
+        "description": "L’Arlequin remet à l’affiche le film de Sofia Coppola. Cette évocation de Marie-Antoinette permet de retrouver Kirsten Dunst dans le rôle de la reine, avec trois séances en version originale sous-titrée. Un rendez-vous de reprise pour découvrir le film en salle ou y revenir vingt ans après sa réalisation.",
+        "duration": "2 h 03",
+        "sessions": [
+          {
+            "date": "2026-12-05",
+            "time": "16:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-07",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-08",
+            "time": "18:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-marie-antoinette.jpg",
+        "poster_alt": "Affiche du film Marie Antoinette",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Réalisé par Sofia Coppola en 2006, le film réunit notamment Kirsten Dunst, Jason Schwartzman et Rip Torn. Cette programmation accompagne une ressortie nationale.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Marie Antoinette à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 2 h 03."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "5 décembre 2026, 7 décembre 2026, 8 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
       "title": "Concours de pétanque du Téléthon",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
@@ -7292,6 +8324,80 @@
       "date_label": "Dimanche 06 décembre 2026 de 15h00 à 18h00"
     },
     {
+      "title": "Cinéma — Projection surprise — avant-première du 7 décembre",
+      "film_title": "Projection surprise — avant-première du 7 décembre",
+      "kind": "cinema",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "date_label": "Séances datées du 7 décembre 2026 au 7 décembre 2026 — voir les horaires",
+      "summary": "Ici, le choix se fait avant de connaître le titre. L’Arlequin propose de découvrir en avant-première un coup de cœur des cinémas art et essai. Si tu aimes te laisser surprendre, garde simplement le lundi 7 décembre à 18 h 45 : le programme ne révèle pas le nom du film.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-projection-surprise-avant-premiere-du-7-decembre-2026-12-07/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-projection-surprise-avant-premiere-du-7-decembre-2026-12-07/",
+      "sessions": [
+        {
+          "date": "2026-12-07",
+          "time": "18:45",
+          "version": "Avant-première surprise · version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-projection-surprise-avant-premiere-du-7-decembre.png",
+      "film": {
+        "title": "Projection surprise — avant-première du 7 décembre",
+        "description": "Ici, le choix se fait avant de connaître le titre. L’Arlequin propose de découvrir en avant-première un coup de cœur des cinémas art et essai. Si tu aimes te laisser surprendre, garde simplement le lundi 7 décembre à 18 h 45 : le programme ne révèle pas le nom du film.",
+        "duration": "",
+        "sessions": [
+          {
+            "date": "2026-12-07",
+            "time": "18:45",
+            "version": "Avant-première surprise · version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-projection-surprise-avant-premiere-du-7-decembre.png",
+        "poster_alt": "Visuel Coup de cœur surprise des cinémas art et essai",
+        "poster_credit": "Visuel du rendez-vous surprise reproduit dans le programme de L’Arlequin.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Cette séance est annoncée comme une projection surprise en avant-première. Ni le titre ni la durée du film ne sont communiqués ; l’illustration est celle du rendez-vous art et essai, et non l’affiche d’un film identifié.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "duration_note": "La durée n’est pas annoncée.",
+        "anonymous": true,
+        "faq": [
+          [
+            "Où voir Projection surprise — avant-première du 7 décembre à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "Le titre et la durée restent secrets avant la projection."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "7 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
       "title": "Conférence de l’UNTL sur « Des mythes aux modèles ou la recherche d’une représentation du monde »",
       "start_date": "2026-12-07",
       "end_date": "2026-12-07",
@@ -7313,6 +8419,921 @@
       "start_time": "15:00",
       "end_time": "17:00",
       "date_label": "Lundi 07 décembre 2026 de 15h00 à 17h00"
+    },
+    {
+      "title": "Cinéma — Changer l’eau des fleurs",
+      "film_title": "Changer l’eau des fleurs",
+      "kind": "cinema",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-22",
+      "date_label": "Séances datées du 8 décembre 2026 au 22 décembre 2026 — voir les horaires",
+      "summary": "Violette travaille dans un cimetière de Bourgogne. Autour d’elle passent des visiteurs dont les confidences entrent peu à peu dans son quotidien. Le cinéma propose une avant-première le 8 décembre, puis plusieurs séances à partir du 16. Les deux rendez-vous figurent sur cette même fiche pour choisir sans se tromper de semaine.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-changer-leau-des-fleurs-2026-12-08/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-changer-leau-des-fleurs-2026-12-08/",
+      "sessions": [
+        {
+          "date": "2026-12-08",
+          "time": "18:00",
+          "version": "Avant-première · version non précisée"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "16:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "20:30",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-changer-leau-des-fleurs.jpg",
+      "film": {
+        "title": "Changer l’eau des fleurs",
+        "description": "Violette travaille dans un cimetière de Bourgogne. Autour d’elle passent des visiteurs dont les confidences entrent peu à peu dans son quotidien. Le cinéma propose une avant-première le 8 décembre, puis plusieurs séances à partir du 16. Les deux rendez-vous figurent sur cette même fiche pour choisir sans se tromper de semaine.",
+        "duration": "2 h 12",
+        "sessions": [
+          {
+            "date": "2026-12-08",
+            "time": "18:00",
+            "version": "Avant-première · version non précisée"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-18",
+            "time": "16:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-18",
+            "time": "20:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "15:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "20:30",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-changer-leau-des-fleurs.jpg",
+        "poster_alt": "Affiche du film Changer l’eau des fleurs",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Jean-Pierre Jeunet réalise ce film avec Leïla Bekhti, Matthias Schoenaerts et Melvil Poupaud. Violette, le personnage principal, est une garde-cimetière d’une quarantaine d’années.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "special_note": "Avant-première le mardi 8 décembre à 18 h. La programmation régulière reprend du 16 au 22 décembre.",
+        "faq": [
+          [
+            "Où voir Changer l’eau des fleurs à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "Avant-première le mardi 8 décembre à 18 h. La programmation régulière reprend du 16 au 22 décembre."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "8 décembre 2026, 16 décembre 2026, 18 décembre 2026, 19 décembre 2026, 20 décembre 2026, 21 décembre 2026, 22 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Ardèche",
+      "film_title": "Ardèche",
+      "kind": "cinema",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 9 décembre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "Qu’est-ce qui fait que l’on se sent chez soi quelque part ? John et Gabriel parcourent l’Ardèche avec cette question en tête. Leurs parcours commencent au Brésil et en Inde ; l’Ardèche est devenue leur terre d’adoption. Ils partent y rencontrer les habitants, pour cette proposition documentaire toute proche de chez nous.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "16:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "14:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "17:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "14:45",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-ardeche.jpg",
+      "film": {
+        "title": "Ardèche",
+        "description": "Qu’est-ce qui fait que l’on se sent chez soi quelque part ? John et Gabriel parcourent l’Ardèche avec cette question en tête. Leurs parcours commencent au Brésil et en Inde ; l’Ardèche est devenue leur terre d’adoption. Ils partent y rencontrer les habitants, pour cette proposition documentaire toute proche de chez nous.",
+        "duration": "1 h 30",
+        "sessions": [
+          {
+            "date": "2026-12-09",
+            "time": "16:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "14:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "17:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "14:45",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-ardeche.jpg",
+        "poster_alt": "Affiche du film Ardèche",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Ce documentaire est signé Gabriel Campina et John Dauvin. Leur parcours personnel nourrit une traversée du département et une réflexion sur l’appartenance à un territoire.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Ardèche à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 30."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 11 décembre 2026, 12 décembre 2026, 13 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Behemoth!",
+      "film_title": "Behemoth!",
+      "kind": "cinema",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 9 décembre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "Alex Serian retrouve Los Angeles après de longues années sur les routes. Violoncelliste, il ne peut guère séparer ce retour de la musique qui occupe sa vie. Le film est annoncé comme un musical : un choix à regarder du côté de ses envies de récit autant que de ses envies de cinéma musical.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-behemoth-2026-12-09/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-behemoth-2026-12-09/",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "14:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "18:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "20:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "16:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "14:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "20:15",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-behemoth.jpg",
+      "film": {
+        "title": "Behemoth!",
+        "description": "Alex Serian retrouve Los Angeles après de longues années sur les routes. Violoncelliste, il ne peut guère séparer ce retour de la musique qui occupe sa vie. Le film est annoncé comme un musical : un choix à regarder du côté de ses envies de récit autant que de ses envies de cinéma musical.",
+        "duration": "2 h 07",
+        "sessions": [
+          {
+            "date": "2026-12-09",
+            "time": "14:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "18:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "20:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "16:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "14:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "20:15",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-behemoth.jpg",
+        "poster_alt": "Affiche du film Behemoth!",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Tony Gilroy signe ce musical avec Pedro Pascal, Will Arnett et Eva Victor. Le programme situe le retour d’Alex Serian après vingt années de voyages.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Behemoth! à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 2 h 07."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 11 décembre 2026, 12 décembre 2026, 13 décembre 2026, 14 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Claude",
+      "film_title": "Claude",
+      "kind": "cinema",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 9 décembre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "À 75 ans, Claude doit à nouveau changer de toit. Ses enfants vont cette fois se partager son accueil. La comédie prend cette organisation familiale pour terrain de jeu : comment faire une place à ce père qui, pendant longtemps, n’a pas été très présent pour eux ?",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-claude-2026-12-09/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-claude-2026-12-09/",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "14:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "17:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "15:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "17:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "21:00",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-claude.jpg",
+      "film": {
+        "title": "Claude",
+        "description": "À 75 ans, Claude doit à nouveau changer de toit. Ses enfants vont cette fois se partager son accueil. La comédie prend cette organisation familiale pour terrain de jeu : comment faire une place à ce père qui, pendant longtemps, n’a pas été très présent pour eux ?",
+        "duration": "1 h 30",
+        "sessions": [
+          {
+            "date": "2026-12-09",
+            "time": "14:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "17:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "15:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "17:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "21:00",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-claude.jpg",
+        "poster_alt": "Affiche du film Claude",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Clément Michel réalise cette comédie avec André Dussollier, Valérie Donzelli et Kyan Khojandi. Le personnage de Claude se retrouve accueilli à tour de rôle par ses enfants.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Claude à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 30."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 11 décembre 2026, 12 décembre 2026, 13 décembre 2026, 14 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Fatherland",
+      "film_title": "Fatherland",
+      "kind": "cinema",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 9 décembre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "En 1949, Thomas Mann revient en Allemagne avec sa fille Erika. Ce voyage d’après-guerre constitue le cadre du film, entre retour dans un pays et histoire familiale. Les séances de L’Arlequin sont toutes annoncées en version originale sous-titrée : prends le temps de choisir celle qui te convient.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09/",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "16:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "14:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "19:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "16:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:30",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-fatherland.jpg",
+      "film": {
+        "title": "Fatherland",
+        "description": "En 1949, Thomas Mann revient en Allemagne avec sa fille Erika. Ce voyage d’après-guerre constitue le cadre du film, entre retour dans un pays et histoire familiale. Les séances de L’Arlequin sont toutes annoncées en version originale sous-titrée : prends le temps de choisir celle qui te convient.",
+        "duration": "1 h 22",
+        "sessions": [
+          {
+            "date": "2026-12-09",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "16:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "14:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "19:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "16:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "18:30",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-fatherland.jpg",
+        "poster_alt": "Affiche du film Fatherland",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Pawel Pawlikowski dirige Hanns Zischler, Sandra Hüller et August Diehl. Le programme mentionne la sélection officielle du Festival de Cannes 2026 et rappelle que Thomas Mann est lauréat du prix Nobel de littérature.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Fatherland à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 22."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 11 décembre 2026, 12 décembre 2026, 13 décembre 2026, 14 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Mon fils président",
+      "film_title": "Mon fils président",
+      "kind": "cinema",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 9 décembre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "Manolo souhaite se présenter à l’élection présidentielle. Encore faut-il réunir les parrainages nécessaires ! Son père Mathias et Bob prennent la route avec lui. Cette aventure à travers la France suit une candidature qui se construit d’abord au fil des rencontres, avant même l’ouverture d’une campagne.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-mon-fils-president-2026-12-09/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-mon-fils-president-2026-12-09/",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "14:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "21:15",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "18:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "14:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "21:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "16:45",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-mon-fils-president.jpg",
+      "film": {
+        "title": "Mon fils président",
+        "description": "Manolo souhaite se présenter à l’élection présidentielle. Encore faut-il réunir les parrainages nécessaires ! Son père Mathias et Bob prennent la route avec lui. Cette aventure à travers la France suit une candidature qui se construit d’abord au fil des rencontres, avant même l’ouverture d’une campagne.",
+        "duration": "1 h 19",
+        "sessions": [
+          {
+            "date": "2026-12-09",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "14:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "21:15",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "18:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "14:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "21:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "16:45",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-mon-fils-president.jpg",
+        "poster_alt": "Affiche du film Mon fils président",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Mathias Mlekuz réalise cette comédie et apparaît aux côtés de Philippe Rebbot et Manolo Mlekuz. Le voyage raconté par le film vise à réunir 500 parrainages.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Mon fils président à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 19."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 11 décembre 2026, 12 décembre 2026, 14 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Un peu avant minuit",
+      "film_title": "Un peu avant minuit",
+      "kind": "cinema",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Séances datées du 9 décembre 2026 au 15 décembre 2026 — voir les horaires",
+      "summary": "Léo traverse une séparation lorsqu’il apprend la mort d’un père qu’il n’a jamais rencontré. À 49 ans, ce nouvel événement vient déplacer les questions de sa vie. Le film mêle ainsi une rupture présente à une histoire familiale encore inconnue, avec plusieurs horaires pour le découvrir dans la semaine.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-un-peu-avant-minuit-2026-12-09/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-un-peu-avant-minuit-2026-12-09/",
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "time": "18:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "14:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "20:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "16:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "19:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "14:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "18:30",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-un-peu-avant-minuit.jpg",
+      "film": {
+        "title": "Un peu avant minuit",
+        "description": "Léo traverse une séparation lorsqu’il apprend la mort d’un père qu’il n’a jamais rencontré. À 49 ans, ce nouvel événement vient déplacer les questions de sa vie. Le film mêle ainsi une rupture présente à une histoire familiale encore inconnue, avec plusieurs horaires pour le découvrir dans la semaine.",
+        "duration": "1 h 50",
+        "sessions": [
+          {
+            "date": "2026-12-09",
+            "time": "18:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "14:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "20:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-12",
+            "time": "16:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-13",
+            "time": "19:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "14:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "18:30",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-un-peu-avant-minuit.jpg",
+        "poster_alt": "Affiche du film Un peu avant minuit",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Nicolas Pariser signe cette comédie dramatique. Melvil Poupaud, Chiara Mastroianni et Golshifteh Farahani composent la distribution annoncée ; le récit commence à Nancy.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Un peu avant minuit à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 50."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "9 décembre 2026, 11 décembre 2026, 12 décembre 2026, 13 décembre 2026, 14 décembre 2026, 15 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
     },
     {
       "title": "Tournoi de basket 3×3 du Téléthon",
@@ -7563,6 +9584,158 @@
       "date_label": "Dimanche 13 décembre 2026 de 17h00 à 18h30"
     },
     {
+      "title": "Cinéma — Low Expectations",
+      "film_title": "Low Expectations",
+      "kind": "cinema",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_label": "Séances datées du 14 décembre 2026 au 14 décembre 2026 — voir les horaires",
+      "summary": "La soirée Norvège commence avec Maja, une musicienne dont la carrière s’interrompt brusquement. Elle rejoint sa mère à Oslo et trouve un poste de surveillante dans son lycée. Ce premier film de la soirée sera suivi d’un repas, puis de Sukkwan Island. Pense à réserver le forfait avant la date limite.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-low-expectations-2026-12-14/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-low-expectations-2026-12-14/",
+      "sessions": [
+        {
+          "date": "2026-12-14",
+          "time": "18:30",
+          "version": "VO sous-titrée · soirée Norvège",
+          "price": 20
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-low-expectations.jpg",
+      "film": {
+        "title": "Low Expectations",
+        "description": "La soirée Norvège commence avec Maja, une musicienne dont la carrière s’interrompt brusquement. Elle rejoint sa mère à Oslo et trouve un poste de surveillante dans son lycée. Ce premier film de la soirée sera suivi d’un repas, puis de Sukkwan Island. Pense à réserver le forfait avant la date limite.",
+        "duration": "1 h 45",
+        "sessions": [
+          {
+            "date": "2026-12-14",
+            "time": "18:30",
+            "version": "VO sous-titrée · soirée Norvège",
+            "price": 20
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-low-expectations.jpg",
+        "poster_alt": "Affiche du film Low Expectations",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Eivind Landsvik réalise le film avec Marie Ulven, Anders Danielsen Lie et Tone Beate Mostraum. La projection est annoncée en version originale sous-titrée.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "price_note": "20 € pour toute la soirée Norvège du 14 décembre, repas compris. Ce montant est le forfait de la soirée, pas le prix d’un seul film.",
+        "special_note": "Soirée 100 % Norvège le lundi 14 décembre : Low Expectations à 18 h 30, repas à 20 h 15 préparé par Sucre et Sel par Julie, puis Sukkwan Island à 21 h 15. Forfait de 20 € pour toute la soirée. Réservation indispensable au cinéma avant le dimanche 13 décembre à 21 h.",
+        "faq": [
+          [
+            "Où voir Low Expectations à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "Soirée 100 % Norvège le lundi 14 décembre : Low Expectations à 18 h 30, repas à 20 h 15 préparé par Sucre et Sel par Julie, puis Sukkwan Island à 21 h 15. Forfait de 20 € pour toute la soirée. Réservation indispensable au cinéma avant le dimanche 13 décembre à 21 h."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "14 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Sukkwan Island",
+      "film_title": "Sukkwan Island",
+      "kind": "cinema",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "date_label": "Séances datées du 14 décembre 2026 au 14 décembre 2026 — voir les horaires",
+      "summary": "Pour la seconde partie de la soirée Norvège, un père emmène son fils de 13 ans vivre loin de tout pendant un an. Cette tentative de rapprochement se déroule sur une île du Grand Nord. Le repas précède cette projection ; la réservation porte sur le rendez-vous complet du 14 décembre.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-sukkwan-island-2026-12-14/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-sukkwan-island-2026-12-14/",
+      "sessions": [
+        {
+          "date": "2026-12-14",
+          "time": "21:15",
+          "version": "Soirée Norvège · version non précisée",
+          "price": 20
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-sukkwan-island.jpg",
+      "film": {
+        "title": "Sukkwan Island",
+        "description": "Pour la seconde partie de la soirée Norvège, un père emmène son fils de 13 ans vivre loin de tout pendant un an. Cette tentative de rapprochement se déroule sur une île du Grand Nord. Le repas précède cette projection ; la réservation porte sur le rendez-vous complet du 14 décembre.",
+        "duration": "1 h 55",
+        "sessions": [
+          {
+            "date": "2026-12-14",
+            "time": "21:15",
+            "version": "Soirée Norvège · version non précisée",
+            "price": 20
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-sukkwan-island.jpg",
+        "poster_alt": "Affiche du film Sukkwan Island",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Le film de Vladimir de Fontenay réunit Swann Arlaud, Woody Norman et Alma Pöysti. Le programme présente un séjour en milieu sauvage qui met à l’épreuve le lien entre un père et son fils.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "price_note": "20 € pour toute la soirée Norvège du 14 décembre, repas compris. Ce montant est le forfait de la soirée, pas le prix d’un seul film.",
+        "special_note": "Soirée 100 % Norvège le lundi 14 décembre : Low Expectations à 18 h 30, repas à 20 h 15 préparé par Sucre et Sel par Julie, puis Sukkwan Island à 21 h 15. Forfait de 20 € pour toute la soirée. Réservation indispensable au cinéma avant le dimanche 13 décembre à 21 h.",
+        "faq": [
+          [
+            "Où voir Sukkwan Island à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "Soirée 100 % Norvège le lundi 14 décembre : Low Expectations à 18 h 30, repas à 20 h 15 préparé par Sucre et Sel par Julie, puis Sukkwan Island à 21 h 15. Forfait de 20 € pour toute la soirée. Réservation indispensable au cinéma avant le dimanche 13 décembre à 21 h."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "14 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
       "title": "Conférence de l’UNTL sur Louis XI ou « l’Universelle Aragne »",
       "start_date": "2026-12-14",
       "end_date": "2026-12-14",
@@ -7584,6 +9757,674 @@
       "start_time": "15:00",
       "end_time": "17:00",
       "date_label": "Lundi 14 décembre 2026 de 15h00 à 17h00"
+    },
+    {
+      "title": "Cinéma — Astérix – Le Royaume de Nubie",
+      "film_title": "Astérix – Le Royaume de Nubie",
+      "kind": "cinema",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_label": "Séances datées du 16 décembre 2026 au 22 décembre 2026 — voir les horaires",
+      "summary": "La potion magique réserve cette fois une drôle de surprise au village gaulois : ses habitants se retrouvent transformés en enfants. Cette aventure animée est annoncée dès 6 ans. Le dimanche 20 décembre à 11 h, une séance avec petit déjeuner complète les autres horaires de la semaine ; elle se réserve au cinéma.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-asterix-le-royaume-de-nubie-2026-12-16/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-asterix-le-royaume-de-nubie-2026-12-16/",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "14:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "11:00",
+          "version": "Ciné gourmand · version non précisée",
+          "price": 5
+        },
+        {
+          "date": "2026-12-20",
+          "time": "17:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "15:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:30",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-asterix-le-royaume-de-nubie.jpg",
+      "film": {
+        "title": "Astérix – Le Royaume de Nubie",
+        "description": "La potion magique réserve cette fois une drôle de surprise au village gaulois : ses habitants se retrouvent transformés en enfants. Cette aventure animée est annoncée dès 6 ans. Le dimanche 20 décembre à 11 h, une séance avec petit déjeuner complète les autres horaires de la semaine ; elle se réserve au cinéma.",
+        "duration": "1 h 28",
+        "sessions": [
+          {
+            "date": "2026-12-16",
+            "time": "14:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "16:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-18",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "16:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "11:00",
+            "version": "Ciné gourmand · version non précisée",
+            "price": 5
+          },
+          {
+            "date": "2026-12-20",
+            "time": "17:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "15:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "16:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "18:30",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-asterix-le-royaume-de-nubie.jpg",
+        "poster_alt": "Affiche du film Astérix – Le Royaume de Nubie",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Alexandre Heboyan réalise cette animation avec les voix de Christian Clavier, François-Xavier Demaison et Bernard Alane. L’élixir de jouvence est au départ de la nouvelle aventure.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "age": "À partir de 6 ans",
+        "special_note": "Ciné gourmand le dimanche 20 décembre à 11 h : accueil avec buffet petit déjeuner, tarif unique de 5 € sur réservation au cinéma. Les autres séances suivent les tarifs habituels.",
+        "faq": [
+          [
+            "Où voir Astérix – Le Royaume de Nubie à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "Ciné gourmand le dimanche 20 décembre à 11 h : accueil avec buffet petit déjeuner, tarif unique de 5 € sur réservation au cinéma. Les autres séances suivent les tarifs habituels."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "16 décembre 2026, 18 décembre 2026, 19 décembre 2026, 20 décembre 2026, 21 décembre 2026, 22 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Le Chat chapeauté",
+      "film_title": "Le Chat chapeauté",
+      "kind": "cinema",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_label": "Séances datées du 16 décembre 2026 au 22 décembre 2026 — voir les horaires",
+      "summary": "Deux enfants viennent de changer de ville. Le Chat chapeauté entre dans leur histoire avec une mission : leur redonner de la joie. Cette animation est proposée à partir de 6 ans. Parmi les séances, celle du dimanche 20 décembre à 11 h prévoit un buffet petit déjeuner et nécessite une réservation.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-le-chat-chapeaute-2026-12-16/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-le-chat-chapeaute-2026-12-16/",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "14:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "18:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "20:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "14:15",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "18:45",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "11:00",
+          "version": "Ciné gourmand · version non précisée",
+          "price": 5
+        },
+        {
+          "date": "2026-12-20",
+          "time": "15:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "18:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "16:30",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-le-chat-chapeaute.jpg",
+      "film": {
+        "title": "Le Chat chapeauté",
+        "description": "Deux enfants viennent de changer de ville. Le Chat chapeauté entre dans leur histoire avec une mission : leur redonner de la joie. Cette animation est proposée à partir de 6 ans. Parmi les séances, celle du dimanche 20 décembre à 11 h prévoit un buffet petit déjeuner et nécessite une réservation.",
+        "duration": "1 h 54",
+        "sessions": [
+          {
+            "date": "2026-12-16",
+            "time": "14:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "18:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-18",
+            "time": "20:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "14:15",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "18:45",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "11:00",
+            "version": "Ciné gourmand · version non précisée",
+            "price": 5
+          },
+          {
+            "date": "2026-12-20",
+            "time": "15:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "18:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "16:30",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-le-chat-chapeaute.jpg",
+        "poster_alt": "Affiche du film Le Chat chapeauté",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Alessandro Carloni et Erica Rivinoja réalisent le film. Bill Hader, Xochitl Gomez et Matt Berry sont mentionnés au générique vocal du programme.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "age": "À partir de 6 ans",
+        "special_note": "Ciné gourmand le dimanche 20 décembre à 11 h : buffet petit déjeuner, tarif unique de 5 € sur réservation au cinéma. Tarifs habituels pour les autres séances.",
+        "faq": [
+          [
+            "Où voir Le Chat chapeauté à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quel rendez-vous particulier faut-il réserver ?",
+            "Ciné gourmand le dimanche 20 décembre à 11 h : buffet petit déjeuner, tarif unique de 5 € sur réservation au cinéma. Tarifs habituels pour les autres séances."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "16 décembre 2026, 18 décembre 2026, 19 décembre 2026, 20 décembre 2026, 21 décembre 2026, 22 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Mariage au goût d’orange",
+      "film_title": "Mariage au goût d’orange",
+      "kind": "cinema",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_label": "Séances datées du 16 décembre 2026 au 22 décembre 2026 — voir les horaires",
+      "summary": "Un mariage rassemble les sept enfants de la famille Puig. Nous sommes en mars 1978, près de Nantes, et Jacques, le plus jeune, se marie. L’absence de leur père pèse sur cette réunion familiale. Une comédie dramatique qui prend une journée de fête comme point de rencontre avec le passé.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-mariage-au-gout-dorange-2026-12-16/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-mariage-au-gout-dorange-2026-12-16/",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "18:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:30",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "16:00",
+          "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "14:00",
+          "version": "Version non précisée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-mariage-au-gout-dorange.jpg",
+      "film": {
+        "title": "Mariage au goût d’orange",
+        "description": "Un mariage rassemble les sept enfants de la famille Puig. Nous sommes en mars 1978, près de Nantes, et Jacques, le plus jeune, se marie. L’absence de leur père pèse sur cette réunion familiale. Une comédie dramatique qui prend une journée de fête comme point de rencontre avec le passé.",
+        "duration": "1 h 55",
+        "sessions": [
+          {
+            "date": "2026-12-16",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-18",
+            "time": "18:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "21:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "19:30",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "16:00",
+            "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "14:00",
+            "version": "Version non précisée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-mariage-au-gout-dorange.jpg",
+        "poster_alt": "Affiche du film Mariage au goût d’orange",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Christophe Honoré signe le film avec Adèle Exarchopoulos, Vincent Lacoste et Paul Kircher. Le programme indique une présentation à Cannes Première en 2026.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Mariage au goût d’orange à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 55."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "16 décembre 2026, 18 décembre 2026, 19 décembre 2026, 20 décembre 2026, 21 décembre 2026, 22 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Paper Tiger",
+      "film_title": "Paper Tiger",
+      "kind": "cinema",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_label": "Séances datées du 16 décembre 2026 au 22 décembre 2026 — voir les horaires",
+      "summary": "Deux frères s’engagent dans une affaire qui les rapproche de la mafia russe. Ce projet commun va mettre leurs liens à l’épreuve. Le thriller de James Gray dispose de trois séances seulement dans ce programme ; toutes sont annoncées en version originale sous-titrée, les 16, 19 et 22 décembre.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-paper-tiger-2026-12-16/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-paper-tiger-2026-12-16/",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "16:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "18:45",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-paper-tiger.jpg",
+      "film": {
+        "title": "Paper Tiger",
+        "description": "Deux frères s’engagent dans une affaire qui les rapproche de la mafia russe. Ce projet commun va mettre leurs liens à l’épreuve. Le thriller de James Gray dispose de trois séances seulement dans ce programme ; toutes sont annoncées en version originale sous-titrée, les 16, 19 et 22 décembre.",
+        "duration": "1 h 55",
+        "sessions": [
+          {
+            "date": "2026-12-16",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "16:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "18:45",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-paper-tiger.jpg",
+        "poster_alt": "Affiche du film Paper Tiger",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "James Gray dirige Adam Driver, Scarlett Johansson et Miles Teller. Le programme indique une sélection officielle à Cannes en 2026.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Paper Tiger à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 55."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "16 décembre 2026, 19 décembre 2026, 22 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Cinéma — Viendra la révolution",
+      "film_title": "Viendra la révolution",
+      "kind": "cinema",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "date_label": "Séances datées du 16 décembre 2026 au 22 décembre 2026 — voir les horaires",
+      "summary": "Cinq proches, cinq portraits : Pegah Ahangarani construit son documentaire à partir des personnes qui l’entourent. Ces trajectoires donnent une entrée dans plus de quarante ans d’histoire de l’Iran. Pour cette programmation, des séances en journée s’ajoutent aux rendez-vous du soir, tous en version originale sous-titrée.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-viendra-la-revolution-2026-12-16/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-viendra-la-revolution-2026-12-16/",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "12:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "16:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "19:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-viendra-la-revolution.jpg",
+      "film": {
+        "title": "Viendra la révolution",
+        "description": "Cinq proches, cinq portraits : Pegah Ahangarani construit son documentaire à partir des personnes qui l’entourent. Ces trajectoires donnent une entrée dans plus de quarante ans d’histoire de l’Iran. Pour cette programmation, des séances en journée s’ajoutent aux rendez-vous du soir, tous en version originale sous-titrée.",
+        "duration": "1 h 35",
+        "sessions": [
+          {
+            "date": "2026-12-16",
+            "time": "12:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-16",
+            "time": "16:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-19",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-20",
+            "time": "19:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-21",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-22",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "poster": "/assets/cinema/dec2026-viendra-la-revolution.jpg",
+        "poster_alt": "Affiche du film Viendra la révolution",
+        "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
+          "period_start": "2026-12-02",
+          "period_end": "2026-12-22",
+          "next_check_date": "2026-12-23",
+          "verified_on": "2026-11-30"
+        },
+        "editorial_detail": {
+          "title": "Le film en quelques repères",
+          "text": "Ce documentaire de Pegah Ahangarani est annoncé dans la sélection Séance spéciale de Cannes 2026. Le récit relie le parcours de la réalisatrice à celui de ses proches.",
+          "sources": [
+            {
+              "label": "Programme du cinéma L’Arlequin — 2 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ],
+          "verified_on": "2026-11-30"
+        },
+        "faq": [
+          [
+            "Où voir Viendra la révolution à Nyons ?",
+            "À L’Arlequin, 28 place de la Libération, 26110 Nyons."
+          ],
+          [
+            "Quelle durée prévoir pour ce film ?",
+            "La durée annoncée est de 1 h 35."
+          ],
+          [
+            "Quelles dates sont proposées dans ce programme ?",
+            "16 décembre 2026, 19 décembre 2026, 20 décembre 2026, 21 décembre 2026, 22 décembre 2026. Les horaires précis et les versions annoncées figurent dans le tableau."
+          ]
+        ]
+      }
     },
     {
       "title": "Conseil municipal",
