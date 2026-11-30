@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:illumination-de-la-ville-2026-12-04@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:illumination-de-la-ville-2026-12-04-20261204@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261204T180000
 DTEND;TZID=Europe/Paris:20261204T200000
 SUMMARY:Illumination de la Ville
-DESCRIPTION:Lancement des illuminations de Noël sur la place de la Libération à partir de 18h\, défilé en musique\, vin chaud et chocolat chaud offerts.\nhttps://agenda.vivreanyons.fr/evenements/illumination-de-la-ville-2026-12-04/
-LOCATION:Place de la Libération - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/illumination-de-la-ville-2026-12-04/
+LOCATION:Départ : place de la Libération — Place de la Libération\, 26
+ 110 Nyons
+DESCRIPTION:Nyons lance ses illuminations de Noël le vendredi 4 décembre 
+ à 18 h\, place de la Libération. Les enfants sont invités à rejoindre 
+ une déambulation lumineuse accompagnée en musique.\nVendredi 04 décembr
+ e 2026 de 18h00 à 20h00
+URL:https://agenda.vivreanyons.fr/evenements/illumination-de-la-ville-2026-
+ 12-04/
 END:VEVENT
 END:VCALENDAR

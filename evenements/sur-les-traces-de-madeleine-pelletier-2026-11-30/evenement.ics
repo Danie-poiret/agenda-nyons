@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sur-les-traces-de-madeleine-pelletier-2026-11-30@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:sur-les-traces-de-madeleine-pelletier-2026-11-30-20261130@agenda.vivrea
+ nyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261130T190000
 DTEND;TZID=Europe/Paris:20261130T220000
 SUMMARY:Sur les traces de Madeleine Pelletier
-DESCRIPTION:Projection\nhttps://agenda.vivreanyons.fr/evenements/sur-les-traces-de-madeleine-pelletier-2026-11-30/
-LOCATION:Salle de l'ancien tribunal — 4 place Jacques Martin Deydier
-URL:https://agenda.vivreanyons.fr/evenements/sur-les-traces-de-madeleine-pelletier-2026-11-30/
+LOCATION:Salle de l’ancien Tribunal — rez-de-chaussée — 4 place Jacq
+ ues Martin Deydier\, 26110 Nyons
+DESCRIPTION:Ce lundi 30 novembre à 19 h\, la salle de l’ancien Tribunal 
+ accueille « Sur les traces de Madeleine Pelletier ». La projection du do
+ cu-fiction de Florence Dorrer-Sitoleux sera suivie d’une discussion.\nLu
+ ndi 30 novembre 2026 de 19h00 à 22h00
+URL:https://agenda.vivreanyons.fr/evenements/sur-les-traces-de-madeleine-pe
+ lletier-2026-11-30/
 END:VEVENT
 END:VCALENDAR

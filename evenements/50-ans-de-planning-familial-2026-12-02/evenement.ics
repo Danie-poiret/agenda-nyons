@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:50-ans-de-planning-familial-2026-12-02@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:50-ans-de-planning-familial-2026-12-02-20261202@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261202T130000
 DTEND;TZID=Europe/Paris:20261202T170000
 SUMMARY:50 ans de Planning Familial
-DESCRIPTION:Journée portes ouvertes\nhttps://agenda.vivreanyons.fr/evenements/50-ans-de-planning-familial-2026-12-02/
-LOCATION:4 Place Jacques Martin Deydier
-URL:https://agenda.vivreanyons.fr/evenements/50-ans-de-planning-familial-2026-12-02/
+LOCATION:Planning familial de Nyons — 1er étage — 4 place Jacques Mart
+ in Deydier\, 26110 Nyons
+DESCRIPTION:Le Planning familial de Nyons ouvre ses locaux le mercredi 2 d
+ écembre\, de 13 h à 17 h. Une occasion de rencontrer l’équipe pendant
+  la semaine qui célèbre les cinquante ans de l’association locale.\nMe
+ rcredi 02 décembre 2026 de 13h00 à 17h00
+URL:https://agenda.vivreanyons.fr/evenements/50-ans-de-planning-familial-20
+ 26-12-02/
 END:VEVENT
 END:VCALENDAR

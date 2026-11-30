@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:constellations-familiales-2026-12-12@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:constellations-familiales-2026-12-12-20261212@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261212T133000
 DTEND;TZID=Europe/Paris:20261212T193000
 SUMMARY:Constellations familiales
-DESCRIPTION:Nous n'héritons pas uniquement des traits physiques de nos ancêtres\, mais également de leurs histoires\, schémas et bagages émotionnels. C'est un moment de libération\, mais aussi d'hommage à nos ancêtres...\nhttps://agenda.vivreanyons.fr/evenements/constellations-familiales-2026-12-12/
 LOCATION:Le collectif le Papillon — 10 Avenue Jules Bernard - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/constellations-familiales-2026-12-12/
+DESCRIPTION:Asma annonce une séance de constellations familiales au collec
+ tif Le Papillon\, le samedi 12 décembre. Le rendez-vous est prévu de 13 
+ h 30 à 19 h 30\, au 10\, avenue Jules-Bernard.\nSamedi 12 décembre 2026 
+ de 13h30 à 19h30
+URL:https://agenda.vivreanyons.fr/evenements/constellations-familiales-2026
+ -12-12/
 END:VEVENT
 END:VCALENDAR

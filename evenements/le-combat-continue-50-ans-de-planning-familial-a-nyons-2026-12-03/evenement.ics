@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:le-combat-continue-50-ans-de-planning-familial-a-nyons-2026-12-03@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:le-combat-continue-50-ans-de-planning-familial-a-nyons-2026-12-03-20261
+ 203@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261203T190000
 DTEND;TZID=Europe/Paris:20261203T230000
 SUMMARY:Le combat continue… 50 ans de Planning Familial à Nyons
-DESCRIPTION:Soirée de clôture en présence de la Présidente Nationale du Planning Sarah Durocher\nhttps://agenda.vivreanyons.fr/evenements/le-combat-continue-50-ans-de-planning-familial-a-nyons-2026-12-03/
-LOCATION:
-URL:https://agenda.vivreanyons.fr/evenements/le-combat-continue-50-ans-de-planning-familial-a-nyons-2026-12-03/
+LOCATION:Maison de Pays — salle Coline Serreau — Nyons\, 26110
+DESCRIPTION:Le jeudi 3 décembre\, une soirée revient sur un demi-siècle 
+ de Planning familial à Nyons. Le documentaire de Catherine Benzoni et Jea
+ n Franco sera projeté à 19 h\, salle Coline-Serreau à la Maison de Pays
+ .\nJeudi 03 décembre 2026 de 19h00 à 23h00
+URL:https://agenda.vivreanyons.fr/evenements/le-combat-continue-50-ans-de-p
+ lanning-familial-a-nyons-2026-12-03/
 END:VEVENT
 END:VCALENDAR

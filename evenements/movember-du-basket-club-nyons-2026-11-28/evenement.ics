@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:movember-du-basket-club-nyons-2026-11-28@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
-DTSTART;TZID=Europe/Paris:20261128T140000
-DTEND;TZID=Europe/Paris:20261129T170000
+UID:movember-du-basket-club-nyons-2026-11-28-20261128@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
 SUMMARY:« Movember » du Basket Club Nyons
-DESCRIPTION:Le Basket Club Nyons se mobilise durant tout le week-end des 28 &\nhttps://agenda.vivreanyons.fr/evenements/movember-du-basket-club-nyons-2026-11-28/
-LOCATION:Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00 — Maison des sports Jean Monpeyssen - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/movember-du-basket-club-nyons-2026-11-28/
+LOCATION:Maison des sports Jean Monpeyssen — Maison des sports Jean Monpe
+ yssen\, 26110 Nyons
+DESCRIPTION:Quatre matchs et plusieurs animations composaient le week-end M
+ ovember du Basket Club Nyons\, les 28 et 29 novembre. Le rendez-vous se te
+ nait à la Maison des sports Jean-Monpeyssen pour soutenir la sensibilisat
+ ion aux cancers masculins.\n28 novembre 2026 : matchs à 14 h et 18 h\, da
+ nse à 17 h. 29 novembre : matchs à 13 h et 15 h\, animation à 14 h 30.
+URL:https://agenda.vivreanyons.fr/evenements/movember-du-basket-club-nyons-
+ 2026-11-28/
 END:VEVENT
 END:VCALENDAR

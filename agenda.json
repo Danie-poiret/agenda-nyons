@@ -6524,24 +6524,22 @@
       "title": "Exposition « libre d’être »",
       "start_date": "2026-11-27",
       "end_date": "2026-12-03",
-      "summary": "14 artistes s'engagent avec le Planning Familial de Nyons",
+      "summary": "Au Préau des Arts, l’exposition « Libre d’être » accompagne les cinquante ans du Planning familial de Nyons. Les œuvres sont présentées du 27 novembre au 3 décembre, avec des heures de visite différentes le dimanche et le jeudi.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/exposition-libre-detre/",
       "practical": {
-        "date_time": "Du vendredi 27 novembre 2026 de 16h00 au jeudi 03 décembre 2026 à 19h00",
+        "date_time": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
         "location_name": "Préau des Arts",
         "address": "8 rue Pierre Toesca - 26110 NYONS",
         "phone": "0475264326",
-        "email": "secretariatnyons@laplanningfamilial26.org",
+        "email": "secretariatnyons@leplanningfamilial26.org",
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-libre-detre-2026-11-27/",
-      "start_time": "16:00",
-      "end_time": "19:00",
-      "date_label": "Du vendredi 27 novembre 2026 de 16h00 au jeudi 03 décembre 2026 à 19h00"
+      "date_label": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h."
     },
     {
       "title": "Le Planning c’est aussi notre histoire",
@@ -6758,7 +6756,7 @@
       "title": "Sur les traces de Madeleine Pelletier",
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
-      "summary": "Projection",
+      "summary": "Ce lundi 30 novembre à 19 h, la salle de l’ancien Tribunal accueille « Sur les traces de Madeleine Pelletier ». La projection du docu-fiction de Florence Dorrer-Sitoleux sera suivie d’une discussion.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -6766,8 +6764,8 @@
       "url": "https://www.nyons.com/agenda/sur-les-traces-de-madeleine-pelletier/",
       "practical": {
         "date_time": "Lundi 30 novembre 2026 de 19h00 à 22h00",
-        "location_name": "Salle de l'ancien tribunal",
-        "address": "4 place Jacques Martin Deydier",
+        "location_name": "Salle de l’ancien Tribunal — rez-de-chaussée",
+        "address": "4 place Jacques Martin Deydier, 26110 Nyons",
         "phone": "0475264326",
         "email": "secretariatnyons@leplanningfamilial26.org",
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
@@ -6781,7 +6779,7 @@
       "title": "50 ans de Planning Familial",
       "start_date": "2026-12-02",
       "end_date": "2026-12-02",
-      "summary": "Journée portes ouvertes",
+      "summary": "Le Planning familial de Nyons ouvre ses locaux le mercredi 2 décembre, de 13 h à 17 h. Une occasion de rencontrer l’équipe pendant la semaine qui célèbre les cinquante ans de l’association locale.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -6789,8 +6787,8 @@
       "url": "https://www.nyons.com/agenda/50-ans-de-planning-familial/",
       "practical": {
         "date_time": "Mercredi 02 décembre 2026 de 13h00 à 17h00",
-        "location_name": "",
-        "address": "4 Place Jacques Martin Deydier",
+        "location_name": "Planning familial de Nyons — 1er étage",
+        "address": "4 place Jacques Martin Deydier, 26110 Nyons",
         "phone": "0475264326",
         "email": "secretariatnyons@leplanningfamilial26.org",
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
@@ -6804,7 +6802,7 @@
       "title": "Le combat continue… 50 ans de Planning Familial à Nyons",
       "start_date": "2026-12-03",
       "end_date": "2026-12-03",
-      "summary": "Soirée de clôture en présence de la Présidente Nationale du Planning Sarah Durocher",
+      "summary": "Le jeudi 3 décembre, une soirée revient sur un demi-siècle de Planning familial à Nyons. Le documentaire de Catherine Benzoni et Jean Franco sera projeté à 19 h, salle Coline-Serreau à la Maison de Pays.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -6812,8 +6810,8 @@
       "url": "https://www.nyons.com/agenda/le-combat-continue-50-ans-de-planning-familial-a-nyons/",
       "practical": {
         "date_time": "Jeudi 03 décembre 2026 de 19h00 à 23h00",
-        "location_name": "",
-        "address": "",
+        "location_name": "Maison de Pays — salle Coline Serreau",
+        "address": "Nyons, 26110",
         "phone": "0475264326",
         "email": "secretariatnyons@leplanningfamilial26.org",
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
@@ -6893,7 +6891,7 @@
       "title": "Apéro Book avec Françoise Bourdon",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "C'est toujours un grand plaisir de retrouver Françoise Bourdon à la librairie ! Ses romans sont très attendus par ses nombreux lecteurs et fidèles admirateurs.",
+      "summary": "Deux régions et deux romans seront au cœur de la rencontre avec Françoise Bourdon, le 4 décembre à la Librairie de l’Olivier. L’autrice y présentera ses nouvelles parutions entre 18 h et 20 h.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
@@ -6915,15 +6913,15 @@
       "title": "Illumination de la Ville",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Lancement des illuminations de Noël sur la place de la Libération à partir de 18h, défilé en musique, vin chaud et chocolat chaud offerts.",
+      "summary": "Nyons lance ses illuminations de Noël le vendredi 4 décembre à 18 h, place de la Libération. Les enfants sont invités à rejoindre une déambulation lumineuse accompagnée en musique.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
       "url": "https://www.nyons.com/agenda/illumination-de-la-ville/",
       "practical": {
         "date_time": "Vendredi 04 décembre 2026 de 18h00 à 20h00",
-        "location_name": "",
-        "address": "Place de la Libération - 26110 NYONS",
+        "location_name": "Départ : place de la Libération",
+        "address": "Place de la Libération, 26110 Nyons",
         "phone": "0475265000",
         "email": "",
         "website": ""
@@ -7071,7 +7069,7 @@
       "title": "Atelier Culinaire – Tarte Sucrée Festive à Clémentine",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "En décembre, Muriel vous invite à mettre les agrumes à l’honneur! Façonnez une tarte sucrée gourmande à l’huile d’olive avec un croustillant praliné et la fraîcheur de la clémentine dans une mousse légère.",
+      "summary": "Une tarte à la clémentine sera préparée le samedi 5 décembre, de 14 h à 16 h 30. Cet atelier de Muriel associe le travail de la pâte, une mousse aux agrumes et une finition chocolatée.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Sport / Loisirs"
@@ -7208,14 +7206,14 @@
       "title": "Noël des 3 Platanes",
       "start_date": "2026-12-05",
       "end_date": "2026-12-06",
-      "summary": "12 artistes et artisans seront présents et vous proposerons des cadeaux originaux, uniques, dans une ambiance chaleureuse.",
+      "summary": "Les 3 Platanes réunissent artistes et artisans les 5 et 6 décembre au 63, rue de la Maladrerie. Le programme associe des stands de créateurs, des pauses gourmandes et un atelier de décorations de Noël.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/noel-des-3-platanes/",
       "practical": {
-        "date_time": "Du samedi 05 décembre 2026 de 10h00 au dimanche 06 décembre 2026 à 18h30",
+        "date_time": "Samedi 5 et dimanche 6 décembre 2026. Début annoncé samedi à 10 h ; fin dimanche à 18 h 30.",
         "location_name": "Les 3 Platanes",
         "address": "63 rue de la Maladrerie - 26110 NYONS",
         "phone": "0620046099",
@@ -7223,9 +7221,7 @@
         "website": "https://www.les3platanes.com/"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/noel-des-3-platanes-2026-12-05/",
-      "start_time": "10:00",
-      "end_time": "18:30",
-      "date_label": "Du samedi 05 décembre 2026 de 10h00 au dimanche 06 décembre 2026 à 18h30"
+      "date_label": "Samedi 5 et dimanche 6 décembre 2026. Début annoncé samedi à 10 h ; fin dimanche à 18 h 30."
     },
     {
       "title": "Samedi, ça me dit !",
@@ -7345,7 +7341,7 @@
       "title": "Atelier Culinaire – Accompagnements de Fêtes salés",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Sublimez vos entrées de fin d’année avec des créations 100% maison : pain d’épices à l’huile d’olive, confits d’oignons à la tapenade, blinis et chantilly citronnée à l’aneth !",
+      "summary": "Le samedi 12 décembre, Muriel consacre un atelier aux préparations qui accompagnent les entrées de fête. La séance se déroule de 14 h à 16 h 30 à la Maison des Huiles d’Olive et Olives de France.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Sport / Loisirs"
@@ -7389,7 +7385,7 @@
       "title": "Concert de Noël de l’École de Musique de Nyons",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Concert de Noël par les élèves de l'école de musique",
+      "summary": "Les élèves de l’École de musique de Nyons jouent pour Noël le samedi 12 décembre au matin. Le concert est annoncé de 10 h 30 à midi dans la salle de l’ancien Tribunal.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"
@@ -7397,8 +7393,8 @@
       "url": "https://www.nyons.com/agenda/concert-de-noel-de-lecole-de-musique-de-nyons-2/",
       "practical": {
         "date_time": "Samedi 12 décembre 2026 de 10h30 à 12h00",
-        "location_name": "",
-        "address": "École de Musique de Nyons (salle de l'ancien Tribunal), place Jacques Martin Deydier - 26110 NYONS",
+        "location_name": "Salle de l’ancien Tribunal — École de musique",
+        "address": "Place Jacques Martin Deydier, 26110 Nyons",
         "phone": "0686832900",
         "email": "secretariat.assoc.e2mn@gmail.com",
         "website": "https://www.ecoledemusiquedenyons.com/"
@@ -7412,7 +7408,7 @@
       "title": "Constellations familiales",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Nous n'héritons pas uniquement des traits physiques de nos ancêtres, mais également de leurs histoires, schémas et bagages émotionnels. C'est un moment de libération, mais aussi d'hommage à nos ancêtres...",
+      "summary": "Asma annonce une séance de constellations familiales au collectif Le Papillon, le samedi 12 décembre. Le rendez-vous est prévu de 13 h 30 à 19 h 30, au 10, avenue Jules-Bernard.",
       "categories": [
         "Vie associative"
       ],
@@ -7593,7 +7589,7 @@
       "title": "Conseil municipal",
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
-      "summary": "À l'occasion du conseil municipal, l'assemblée délibérante élue est chargée de gérer les affaires...",
+      "summary": "Le conseil municipal de Nyons se réunit le jeudi 17 décembre à l’Hôtel de Ville. La séance, annoncée de 18 h 30 à 20 h, est accessible au public.",
       "categories": [
         "Administratif"
       ],
@@ -7773,7 +7769,7 @@
       "title": "Ciné-goûter de Noël",
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
-      "summary": "Projection du film d'animation \"Le Noël d'Ernest et Célestine\".",
+      "summary": "Le lundi 21 décembre, l’Arlequin propose de commencer l’après-midi par un goûter à 16 h 30, avant la séance de 17 h. Le film annoncé est « Le Noël d’Ernest et Célestine ».",
       "categories": [
         "Enfance / Jeunesse",
         "Patrimoine / Culture vivante"
@@ -7796,14 +7792,14 @@
       "title": "Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu",
       "start_date": "2026-12-23",
       "end_date": "2026-12-23",
-      "summary": "Surprenez vos convives avec un entremet de fête aussi élégant qu’original, qui fusionne la magie de Noël et la gourmandise irrésistible du Tiramisu !",
+      "summary": "Le tiramisu prend la forme d’une bûche ronde lors de l’atelier du 23 décembre. Muriel accueille les participants à 14 h pour trois heures de pâtisserie à la Maison des Huiles d’Olive et Olives de France.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Sport / Loisirs"
       ],
       "url": "https://www.nyons.com/agenda/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu/",
       "practical": {
-        "date_time": "Mercredi 23 décembre 2026 de 14h00 à 16h30",
+        "date_time": "Mercredi 23 décembre 2026 de 14h00 à 17h00",
         "location_name": "Maison des Huiles d'Olive et Olives de France",
         "address": "40 Pl. de la Libération",
         "phone": "0475269090",
@@ -7812,8 +7808,8 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23/",
       "start_time": "14:00",
-      "end_time": "16:30",
-      "date_label": "Mercredi 23 décembre 2026 de 14h00 à 16h30"
+      "end_time": "17:00",
+      "date_label": "Mercredi 23 décembre 2026 de 14h00 à 17h00"
     },
     {
       "title": "Balade en calèche",

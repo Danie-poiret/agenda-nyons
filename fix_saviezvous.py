@@ -224,6 +224,7 @@ def render_fact(page, fact):
     return False
 
 def main():
+    from event_review import reviewed_record
     event_cache = json.loads(EVENT_CACHE.read_text(encoding="utf-8"))
     fact_cache = load_fact_cache()
     cached_facts = fact_cache.get("entries", {})
@@ -232,6 +233,15 @@ def main():
     active = json.loads(agenda_file.read_text(encoding='utf8')).get('events', []) if agenda_file.exists() else []
     for item in preferred_event_entries(event_cache, active):
         slug = clean(item.get("slug", ""))
+        reviewed = reviewed_record(item.get('event') or {})
+        if reviewed and reviewed.get('omit_programme_anecdote'):
+            page = EVENTS_DIR / slug / 'index.html'
+            if page.exists():
+                render_fact(page, None)
+            cached_facts.pop(slug, None)
+            item.pop('anecdote_id', None)
+            item.pop('anecdote_assignment_version', None)
+            continue
         if slug and item.get("event") and item.get("editorial"):
             entries.append((slug, item))
     entries.sort(key=lambda row: (clean((row[1].get("event") or {}).get("start_date", "")), row[0]))

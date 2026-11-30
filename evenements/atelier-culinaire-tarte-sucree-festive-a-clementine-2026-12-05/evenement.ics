@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:atelier-culinaire-tarte-sucree-festive-a-clementine-2026-12-05@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:atelier-culinaire-tarte-sucree-festive-a-clementine-2026-12-05-20261205
+ @agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261205T140000
 DTEND;TZID=Europe/Paris:20261205T163000
 SUMMARY:Atelier Culinaire – Tarte Sucrée Festive à Clémentine
-DESCRIPTION:En décembre\, Muriel vous invite à mettre les agrumes à l’honneur! Façonnez une tarte sucrée gourmande à l’huile d’olive avec un croustillant praliné et la fraîcheur de la clémentine dans une mousse légère.\nhttps://agenda.vivreanyons.fr/evenements/atelier-culinaire-tarte-sucree-festive-a-clementine-2026-12-05/
-LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Libération
-URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-tarte-sucree-festive-a-clementine-2026-12-05/
+LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Lib
+ ération
+DESCRIPTION:Une tarte à la clémentine sera préparée le samedi 5 décemb
+ re\, de 14 h à 16 h 30. Cet atelier de Muriel associe le travail de la p
+ âte\, une mousse aux agrumes et une finition chocolatée.\nSamedi 05 déc
+ embre 2026 de 14h00 à 16h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-tarte-sucree
+ -festive-a-clementine-2026-12-05/
 END:VEVENT
 END:VCALENDAR

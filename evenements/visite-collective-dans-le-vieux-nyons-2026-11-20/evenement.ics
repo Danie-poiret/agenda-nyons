@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:visite-collective-dans-le-vieux-nyons-2026-11-20@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:visite-collective-dans-le-vieux-nyons-2026-11-20-20261120@agenda.vivrea
+ nyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261120T100000
 DTEND;TZID=Europe/Paris:20261120T113000
 SUMMARY:Visite collective dans le vieux Nyons
-DESCRIPTION:Une promenade commentée dans le vieux Nyons pour parler de la nature en ville et de la végétalisation du centre ancien.\nhttps://agenda.vivreanyons.fr/evenements/visite-collective-dans-le-vieux-nyons-2026-11-20/
-LOCATION:RDV place du Dr Bourdongle\, à l’angle de la pharmacie des plantes (prévoyez d’arriver 5' avant au plus tard) - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/visite-collective-dans-le-vieux-nyons-2026-11-20/
+LOCATION:Départ : place du Dr Bourdongle\, angle de la pharmacie des Plant
+ es — Place du Dr Bourdongle\, 26110 Nyons
+DESCRIPTION:Une promenade du 20 novembre proposait aux habitants d’observ
+ er la place de la nature dans le vieux Nyons. Le Parc naturel régional de
+ s Baronnies provençales organisait cet échange en marchant\, de 10 h à 
+ 11 h 30.\nVendredi 20 novembre 2026 de 10h00 à 11h30
+URL:https://agenda.vivreanyons.fr/evenements/visite-collective-dans-le-vieu
+ x-nyons-2026-11-20/
 END:VEVENT
 END:VCALENDAR

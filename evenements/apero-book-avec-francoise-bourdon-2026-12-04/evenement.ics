@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:apero-book-avec-francoise-bourdon-2026-12-04@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:apero-book-avec-francoise-bourdon-2026-12-04-20261204@agenda.vivreanyon
+ s.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261204T180000
 DTEND;TZID=Europe/Paris:20261204T200000
 SUMMARY:Apéro Book avec Françoise Bourdon
-DESCRIPTION:C'est toujours un grand plaisir de retrouver Françoise Bourdon à la librairie ! Ses romans sont très attendus par ses nombreux lecteurs et fidèles admirateurs.\nhttps://agenda.vivreanyons.fr/evenements/apero-book-avec-francoise-bourdon-2026-12-04/
 LOCATION:Librairie de l'olivier — 8 place de la Libération
-URL:https://agenda.vivreanyons.fr/evenements/apero-book-avec-francoise-bourdon-2026-12-04/
+DESCRIPTION:Deux régions et deux romans seront au cœur de la rencontre av
+ ec Françoise Bourdon\, le 4 décembre à la Librairie de l’Olivier. L
+ ’autrice y présentera ses nouvelles parutions entre 18 h et 20 h.\nVend
+ redi 04 décembre 2026 de 18h00 à 20h00
+URL:https://agenda.vivreanyons.fr/evenements/apero-book-avec-francoise-bour
+ don-2026-12-04/
 END:VEVENT
 END:VCALENDAR

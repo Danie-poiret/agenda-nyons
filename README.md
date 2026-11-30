@@ -85,3 +85,5 @@ Les nouveaux encadrés peuvent aussi provenir de `saviezvous_facts.json`, une pe
 
 Les règles permanentes figurent dans [AGENTS.md](AGENTS.md). La reprise d’un long descriptif source est interdite, y compris en l’absence de service de rédaction. Le générateur contrôle la similarité avant d’enregistrer ses sorties et s’arrête pour relecture lorsqu’une reprise substantielle est détectée. Ce contrôle ne remplace pas la lecture éditoriale : les faits, citations et programmes doivent être examinés dans leur contexte.
 
+Les 24 fiches relues le 30 novembre sont conservées dans `reviewed_events.json`. La réutilisation exige la même URL officielle et les mêmes dates de début et de fin : une nouvelle édition ne récupère pas automatiquement un ancien texte. Les corrections pratiques, liens vers les programmes et horaires de visite restent appliqués après une nouvelle collecte. Les blocs facultatifs qui ne faisaient que recopier une annonce sont omis. Les tests `test_reviewed*.py` vérifient cette conservation et les calendriers, notamment la durée de trois heures de l’atelier tiramisu et les visites quotidiennes de l’exposition « Libre d’être ».
+

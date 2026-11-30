@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:concert-de-noel-de-lecole-de-musique-de-nyons-2026-12-12@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:concert-de-noel-de-lecole-de-musique-de-nyons-2026-12-12-20261212@agend
+ a.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261212T103000
 DTEND;TZID=Europe/Paris:20261212T120000
 SUMMARY:Concert de Noël de l’École de Musique de Nyons
-DESCRIPTION:Concert de Noël par les élèves de l'école de musique\nhttps://agenda.vivreanyons.fr/evenements/concert-de-noel-de-lecole-de-musique-de-nyons-2026-12-12/
-LOCATION:École de Musique de Nyons (salle de l'ancien Tribunal)\, place Jacques Martin Deydier - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/concert-de-noel-de-lecole-de-musique-de-nyons-2026-12-12/
+LOCATION:Salle de l’ancien Tribunal — École de musique — Place Jacqu
+ es Martin Deydier\, 26110 Nyons
+DESCRIPTION:Les élèves de l’École de musique de Nyons jouent pour Noë
+ l le samedi 12 décembre au matin. Le concert est annoncé de 10 h 30 à m
+ idi dans la salle de l’ancien Tribunal.\nSamedi 12 décembre 2026 de 10h
+ 30 à 12h00
+URL:https://agenda.vivreanyons.fr/evenements/concert-de-noel-de-lecole-de-m
+ usique-de-nyons-2026-12-12/
 END:VEVENT
 END:VCALENDAR

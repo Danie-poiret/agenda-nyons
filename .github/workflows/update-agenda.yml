@@ -9,6 +9,9 @@ on:
       - 'fix_saviezvous.py'
       - 'update_agenda.py'
       - 'event_editorial.py'
+      - 'event_review.py'
+      - 'reviewed_events.json'
+      - 'event_selection.py'
       - 'event_cache.py'
       - 'audit_event_pages.py'
       - 'saviezvous_facts.json'
@@ -42,6 +45,9 @@ jobs:
 
       - name: Verifier les programmes officiels et le nettoyage des fiches
         run: python -m unittest discover -s tests -p test_event_editorial.py -v
+
+      - name: Conserver les 24 fiches relues et leurs horaires
+        run: python -m unittest discover -s tests -p 'test_reviewed*.py' -v
 
       - name: Recuperer agenda et generer les pages SEO
         env:

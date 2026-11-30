@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:journee-mondiale-de-lutte-contre-le-bpco-2026-11-19@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:journee-mondiale-de-lutte-contre-le-bpco-2026-11-19-20261119@agenda.viv
+ reanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261119T083000
 DTEND;TZID=Europe/Paris:20261119T120000
 SUMMARY:Journée mondiale de lutte contre le BPCO
-DESCRIPTION:Ateliers de prévention et d’information !\nhttps://agenda.vivreanyons.fr/evenements/journee-mondiale-de-lutte-contre-le-bpco-2026-11-19/
 LOCATION:Place Buffaven — Nyons
-URL:https://agenda.vivreanyons.fr/evenements/journee-mondiale-de-lutte-contre-le-bpco-2026-11-19/
+DESCRIPTION:Le 19 novembre\, les soignants de l’Orsac-Atrir annonçaient 
+ une matinée d’information sur la BPCO place Buffaven. Le stand était p
+ révu pendant le marché\, entre 8 h 30 et midi.\nJeudi 19 novembre 2026 d
+ e 08h30 à 12h00
+URL:https://agenda.vivreanyons.fr/evenements/journee-mondiale-de-lutte-cont
+ re-le-bpco-2026-11-19/
 END:VEVENT
 END:VCALENDAR

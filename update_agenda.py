@@ -29,7 +29,7 @@ from cinema_agenda import merge_cinema_events, generate_cinema_pages, paris_toda
 from rollover_pages import install_live_agenda
 from event_editorial import clean_source_text, local_editorial, render_event_story, event_copy_issues
 from event_cache import preferred_event_entries
-from event_review import reviewed_editorial, reviewed_practical, reviewed_calendar, reviewed_sessions, PROGRAMME_URL
+from event_review import reviewed_editorial, reviewed_practical, reviewed_calendar, reviewed_sessions, reviewed_sources
 
 try:
     from openai import OpenAI
@@ -1649,8 +1649,9 @@ def render_event_page(event, editorial, related_events=None, practical=None):
             {'@type': 'Schedule', 'startDate': day.isoformat(), 'endDate': day.isoformat(),
              'startTime': start + ':00', 'endTime': end + ':00', 'scheduleTimezone': 'Europe/Paris'}
             for day, start, end in sessions]
-        source_html += (f' · <a href="{esc(PROGRAMME_URL)}" target="_blank" rel="noopener noreferrer">'
-                        'Programme du Planning familial — horaires de visite (PDF)</a>')
+    for source in reviewed_sources(event):
+        source_html += (f' · <a href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">'
+                        f'{esc(source["label"])}</a>')
     breadcrumb_ld = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

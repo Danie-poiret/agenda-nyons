@@ -1,16 +1,18 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:conseil-municipal-2026-12-17@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:conseil-municipal-2026-12-17-20261217@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261217T183000
 DTEND;TZID=Europe/Paris:20261217T200000
 SUMMARY:Conseil municipal
-DESCRIPTION:À l'occasion du conseil municipal\, l'assemblée délibérante élue est chargée de gérer les affaires...\nhttps://agenda.vivreanyons.fr/evenements/conseil-municipal-2026-12-17/
 LOCATION:Hôtel de ville — Nyons
+DESCRIPTION:Le conseil municipal de Nyons se réunit le jeudi 17 décembre 
+ à l’Hôtel de Ville. La séance\, annoncée de 18 h 30 à 20 h\, est ac
+ cessible au public.\nJeudi 17 décembre 2026 de 18h30 à 20h00
 URL:https://agenda.vivreanyons.fr/evenements/conseil-municipal-2026-12-17/
 END:VEVENT
 END:VCALENDAR

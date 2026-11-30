@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:marche-de-noel-du-clos-des-ruynes-2026-11-28@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
-DTSTART;TZID=Europe/Paris:20261128T100000
-DTEND;TZID=Europe/Paris:20261129T180000
+UID:marche-de-noel-du-clos-des-ruynes-2026-11-28-20261128@agenda.vivreanyon
+ s.fr
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
 SUMMARY:Marché de Noël du Clos des Rûynes
-DESCRIPTION:Un marché de Noël chaleureux et créatif au cœur de Nyons ! Claire et Vincent Boutonnet vous invitent au Clos des Rûynes pour un marché de Noël placé sous le signe de la création\, de l'artisanat et des belles découvertes.\nhttps://agenda.vivreanyons.fr/evenements/marche-de-noel-du-clos-des-ruynes-2026-11-28/
 LOCATION:Clos des Rûynes — 56 avenue Paul Laurens - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/marche-de-noel-du-clos-des-ruynes-2026-11-28/
+DESCRIPTION:Le Clos des Rûynes accueillait un marché de créateurs les 28
+  et 29 novembre. Claire et Vincent Boutonnet ouvraient ce rendez-vous au 5
+ 6\, avenue Paul-Laurens\, à Nyons.\nSamedi 28 et dimanche 29 novembre 202
+ 6. Début annoncé samedi à 10 h \; fin dimanche à 18 h.
+URL:https://agenda.vivreanyons.fr/evenements/marche-de-noel-du-clos-des-ruy
+ nes-2026-11-28/
 END:VEVENT
 END:VCALENDAR

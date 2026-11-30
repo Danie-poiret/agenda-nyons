@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:atelier-culinaire-duo-de-choux-sales-festifs-2026-11-27@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:atelier-culinaire-duo-de-choux-sales-festifs-2026-11-27-20261127@agenda
+ .vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261127T140000
 DTEND;TZID=Europe/Paris:20261127T163000
 SUMMARY:Atelier Culinaire – Duo de Choux Salés festifs
-DESCRIPTION:Atelier gourmand autour de la Pâte à Choux avec Muriel ! Apprenez à réaliser de délicieux choux salés avec leurs craquelins aux tapenades et garnis aux saveurs gourmandes du foie gras et du saumon.\nhttps://agenda.vivreanyons.fr/evenements/atelier-culinaire-duo-de-choux-sales-festifs-2026-11-27/
-LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Libération
-URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-duo-de-choux-sales-festifs-2026-11-27/
+LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Lib
+ ération
+DESCRIPTION:La pâte à choux était au programme du vendredi 27 novembre\,
+  de 14 h à 16 h 30. À Nyons\, Muriel proposait de la travailler en versi
+ on salée pour préparer les repas de fin d’année.\nVendredi 27 novembr
+ e 2026 de 14h00 à 16h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-duo-de-choux
+ -sales-festifs-2026-11-27/
 END:VEVENT
 END:VCALENDAR

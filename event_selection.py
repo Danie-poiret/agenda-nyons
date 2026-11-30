@@ -47,17 +47,25 @@ def week_key(e,start):
 
 def enrich(events,detail_cache,event_cache):
     import re
+    from event_review import reviewed_editorial, reviewed_practical, reviewed_sessions, reviewed_record
     months={'janvier':1,'février':2,'mars':3,'avril':4,'mai':5,'juin':6,'juillet':7,'août':8,'septembre':9,'octobre':10,'novembre':11,'décembre':12}
     pattern=r'(\d{1,2}) ('+'|'.join(months)+r') (20\d{2})'
     for e in events:
         if 'summary' in e:e['summary']=clean_summary(e['summary'])
         if e.get('kind')=='cinema':continue
         cached=event_cache.get(e.get('url'),{});p=detail_cache.get(e.get('url'),{}).get('practical') or cached.get('practical') or {}
+        p=reviewed_practical(e,p)
+        editorial=reviewed_editorial(e)
+        if editorial:e['summary']=editorial['intro']
         e['practical']=p
         if cached.get('slug'):e['page_url']='https://agenda.vivreanyons.fr/evenements/'+cached['slug']+'/'
         times=re.findall(r'(\d{1,2})\s*h\s*(\d{2})',p.get('date_time',''))
         if times:e['start_time']=times[0][0].zfill(2)+':'+times[0][1]
         if len(times)>1:e['end_time']=times[-1][0].zfill(2)+':'+times[-1][1]
+        if reviewed_record(e) and e['start_date'] != e.get('end_date'):
+            e.pop('start_time',None);e.pop('end_time',None)
+            visits=reviewed_sessions(e)
+            if visits:e.update(start_time=visits[0][1],end_time=visits[-1][2])
         if p.get('date_time'):e['date_label']=p['date_time']
         e.pop('date_warning',None)
         m=re.search(pattern,p.get('date_time',''),re.I)

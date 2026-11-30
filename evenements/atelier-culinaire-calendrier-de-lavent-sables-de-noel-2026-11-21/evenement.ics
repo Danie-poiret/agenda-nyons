@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:atelier-culinaire-calendrier-de-lavent-sables-de-noel-2026-11-21@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:atelier-culinaire-calendrier-de-lavent-sables-de-noel-2026-11-21-202611
+ 21@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261121T100000
 DTEND;TZID=Europe/Paris:20261121T120000
 SUMMARY:Atelier Culinaire – Calendrier de l’Avent : Sablés de Noël
-DESCRIPTION:Les petits gourmands sont attendus pour réaliser et décorer de délicieux petits biscuits à l’huile d’olive pour patienter jusqu’au 25 décembre !\nhttps://agenda.vivreanyons.fr/evenements/atelier-culinaire-calendrier-de-lavent-sables-de-noel-2026-11-21/
-LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Libération
-URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-calendrier-de-lavent-sables-de-noel-2026-11-21/
+LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Lib
+ ération
+DESCRIPTION:Des biscuits à préparer pour le calendrier de l’Avent : c
+ ’était le thème de l’atelier du 21 novembre à Nyons. Muriel proposa
+ it deux heures en cuisine\, à partir de 10 h\, autour des sablés à l’
+ huile d’olive.\nSamedi 21 novembre 2026 de 10h00 à 12h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-calendrier-d
+ e-lavent-sables-de-noel-2026-11-21/
 END:VEVENT
 END:VCALENDAR

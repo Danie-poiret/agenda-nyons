@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cueillette-solidaire-des-olives-de-nyons-2026-11-28@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:cueillette-solidaire-des-olives-de-nyons-2026-11-28-20261128@agenda.viv
+ reanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261128T073000
 DTEND;TZID=Europe/Paris:20261128T120000
 SUMMARY:Cueillette solidaire des olives de Nyons
-DESCRIPTION:Organisée par la municipalité avec le concours d’associations locales et de tous les bénévoles désireux de contribuer à une œuvre sociale.\nhttps://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-28/
-LOCATION:Centre Technique Municipal — 66 avenue Frédéric Mistral - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-28/
+LOCATION:Centre Technique Municipal — 66 avenue Frédéric Mistral - 2611
+ 0 NYONS
+DESCRIPTION:La matinée du 28 novembre clôturait la série de cueillettes 
+ solidaires dans les oliveraies communales. Le rendez-vous des bénévoles 
+ était fixé à 7 h 30 au Centre technique municipal.\nSamedi 28 novembre 
+ 2026 de 07h30 à 12h00
+URL:https://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olive
+ s-de-nyons-2026-11-28/
 END:VEVENT
 END:VCALENDAR

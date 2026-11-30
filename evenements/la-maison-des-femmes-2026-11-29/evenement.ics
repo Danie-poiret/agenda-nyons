@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:la-maison-des-femmes-2026-11-29@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:la-maison-des-femmes-2026-11-29-20261129@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261129T190000
 DTEND;TZID=Europe/Paris:20261129T220000
 SUMMARY:La Maison des femmes
-DESCRIPTION:Projection\nhttps://agenda.vivreanyons.fr/evenements/la-maison-des-femmes-2026-11-29/
-LOCATION:
-URL:https://agenda.vivreanyons.fr/evenements/la-maison-des-femmes-2026-11-29/
+LOCATION:Cinéma l’Arlequin — 28 place de la Libération\, 26110 Nyons
+DESCRIPTION:Une projection suivie d’un échange était annoncée le 29 no
+ vembre à l’Arlequin autour de « La Maison des femmes ». La séance de
+  19 h s’inscrivait dans la semaine anniversaire du Planning familial de 
+ Nyons.\nDimanche 29 novembre 2026 de 19h00 à 22h00
+URL:https://agenda.vivreanyons.fr/evenements/la-maison-des-femmes-2026-11-2
+ 9/
 END:VEVENT
 END:VCALENDAR

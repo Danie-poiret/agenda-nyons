@@ -1,16 +1,23 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23-2026
+ 1223@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261223T140000
-DTEND;TZID=Europe/Paris:20261223T163000
-SUMMARY:Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu
-DESCRIPTION:Surprenez vos convives avec un entremet de fête aussi élégant qu’original\, qui fusionne la magie de Noël et la gourmandise irrésistible du Tiramisu !\nhttps://agenda.vivreanyons.fr/evenements/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23/
-LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Libération
-URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23/
+DTEND;TZID=Europe/Paris:20261223T170000
+SUMMARY:Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramis
+ u
+LOCATION:Maison des Huiles d'Olive et Olives de France — 40 Pl. de la Lib
+ ération
+DESCRIPTION:Le tiramisu prend la forme d’une bûche ronde lors de l’ate
+ lier du 23 décembre. Muriel accueille les participants à 14 h pour trois
+  heures de pâtisserie à la Maison des Huiles d’Olive et Olives de Fran
+ ce.\nMercredi 23 décembre 2026 de 14h00 à 17h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-buche-de-noe
+ l-facon-entremet-tiramisu-2026-12-23/
 END:VEVENT
 END:VCALENDAR

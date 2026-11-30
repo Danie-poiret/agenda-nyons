@@ -10810,15 +10810,15 @@
       "url": "https://www.nyons.com/agenda/journee-mondiale-de-lutte-contre-le-bpco/"
     },
     "editorial": {
+      "intro": "Le 19 novembre, les soignants de l’Orsac-Atrir annonçaient une matinée d’information sur la BPCO place Buffaven. Le stand était prévu pendant le marché, entre 8 h 30 et midi.",
+      "story": "Les professionnels présents devaient proposer des échanges de prévention ainsi que des ateliers et un dépistage. L’annonce réunissait plusieurs métiers : kinésithérapie, activité physique adaptée, tabacologie, pratique avancée et éducation thérapeutique. La rencontre s’adressait aux personnes souhaitant se renseigner pour elles-mêmes ou pour un proche. Pour une question concernant ce rendez-vous passé, le contact communiqué par l’établissement reste le 04 75 26 55 00.",
+      "why_it_matters": "Ce stand plaçait l’information de santé sur le parcours du marché. Les explications et le dépistage relevaient des professionnels de l’Orsac-Atrir présents sur place.",
+      "reader_question": "Avez-vous rencontré l’équipe lors de cette matinée place Buffaven ?",
       "seo_title": "Journée mondiale de lutte contre le BPCO à Nyons",
-      "meta_description": "Journée mondiale de lutte contre le BPCO : Jeudi 19 novembre 2026 de 08h30 à 12h00. Place Buffaven",
-      "intro": "Journée mondiale de lutte contre le BPCO : rendez-vous à Nyons le 19 novembre 2026. Ateliers de prévention et d’information !",
-      "story": "Des ateliers de prévention et d’information sur cette maladie sont organisés à l’occasion du marché hebdomadaire. 👉 Vous avez un doute ou vous connaissez quelqu’un susceptible d’être concernés par cette maladie ? Cette journée est l’occasion pour vous ou votre proche de se faire dépister. Ce n’est pas une fatalité, venez en parler avec l’équipe pluriprofessionnelle des soignants de l’Orsac-Atrir (kinésithérapeute, enseignant(e) en activité physique adaptée, infirmière en tabacologie, IPA (Infirmière en Pratiques Avancées), ETP (Education thérapeutique du Patient) ! 😊",
-      "why_it_matters": "Ce rendez-vous d’information se tient pendant le marché hebdomadaire. Les professionnels de l’Orsac-Atrir annoncés sur place peuvent expliquer le déroulement des ateliers et du dépistage proposé.",
-      "practical": "Jeudi 19 novembre 2026 de 08h30 à 12h00, Place Buffaven, Nyons. Renseignements : 04 75 26 55 00 ou communication@orsac-atrir.fr.",
-      "reader_question": "Quelles informations souhaiteriez-vous demander aux professionnels présents sur le stand ?",
-      "_fallback": true,
-      "verified_at": "2026-11-17"
+      "meta_description": "Le 19 novembre, les soignants de l’Orsac-Atrir annonçaient une matinée d’information sur la BPCO place Buffaven. Le stand était prévu pendant le marché,…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Jeudi 19 novembre 2026 de 08h30 à 12h00. Place Buffaven. Nyons."
     },
     "practical": {
       "date_time": "Jeudi 19 novembre 2026 de 08h30 à 12h00",
@@ -10828,8 +10828,8 @@
       "email": "communication@orsac-atrir.fr",
       "website": "https://www.orsac-atrir.fr/"
     },
-    "generated_at": "2026-11-18T15:43:33.049133+00:00",
-    "model": "gpt-5.6-terra",
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
     "prompt_version": 10,
     "anecdote_id": "topic-19ae412f1ef3adea",
     "anecdote_assignment_version": 101
@@ -10884,26 +10884,26 @@
       "url": "https://www.nyons.com/agenda/illumination-de-la-ville/"
     },
     "editorial": {
+      "intro": "Nyons lance ses illuminations de Noël le vendredi 4 décembre à 18 h, place de la Libération. Les enfants sont invités à rejoindre une déambulation lumineuse accompagnée en musique.",
+      "story": "Le trio Misters Noël accompagne le défilé. Le programme conduit ensuite vers la place du Dr-Bourdongle, où sont annoncés chocolat chaud et vin chaud offerts. La Ville propose aussi de préparer une lanterne en papier à partir du modèle joint à son annonce. Ce petit travail peut être réalisé avant de venir pour participer au cortège avec sa propre lumière. La plage d’accueil municipale va de 18 h à 20 h.",
+      "why_it_matters": "Le départ et les boissons ne sont pas annoncés sur la même place. Repérer ces deux points permet de suivre le parcours de la soirée sans les confondre.",
+      "reader_question": "Quel décor ou motif choisiriez-vous pour votre lanterne de Noël ?",
       "seo_title": "Illumination de la Ville à Nyons",
-      "meta_description": "Illumination de la Ville : Vendredi 04 décembre 2026 de 18h00 à 20h00. Place de la Libération - 26110 NYONS",
-      "intro": "Illumination de la Ville : rendez-vous à Nyons le 4 décembre 2026. Lancement des illuminations de Noël sur la place de la Libération à partir de 18h, défilé en musique, vin chaud et chocolat chaud offerts.",
-      "story": "Lancement des illuminations de Noël sur la place de la Libération à partir de 18h. Déambulation lumineuses des enfants, défilé en musique avec le trio « Misters Noël », vin chaud et chocolat chaud offerts place du Dr Bourdongle. Pour cette occasion, nous vous invitons à confectionner votre propre lanterne de Noël en papier à l’aide du patron en bas de page. Téléchargez le programme 2026 de \"Nyons en Fêtes\"",
-      "why_it_matters": "Le lancement des lumières se prolonge par une déambulation en musique. La Ville propose de préparer sa propre lanterne en papier : un petit projet à faire avant de rejoindre le cortège.",
-      "practical": "Vendredi 04 décembre 2026 de 18h00 à 20h00, Place de la Libération - 26110 NYONS. Renseignements : 04 75 26 50 00.",
-      "reader_question": "Avez-vous déjà fabriqué une lanterne pour accompagner les illuminations de Noël ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Nyons lance ses illuminations de Noël le vendredi 4 décembre à 18 h, place de la Libération. Les enfants sont invités à rejoindre une déambulation lumineuse…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Vendredi 04 décembre 2026 de 18h00 à 20h00. Départ : place de la Libération. Place de la Libération, 26110 Nyons."
     },
     "practical": {
       "date_time": "Vendredi 04 décembre 2026 de 18h00 à 20h00",
-      "location_name": "",
-      "address": "Place de la Libération - 26110 NYONS",
+      "location_name": "Départ : place de la Libération",
+      "address": "Place de la Libération, 26110 Nyons",
       "phone": "0475265000",
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-11-30T07:01:05.570966+00:00",
-    "model": "gpt-5.6-terra",
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
     "prompt_version": 10,
     "anecdote_id": "topic-4547265b252c08b9",
     "anecdote_assignment_version": 101
@@ -10961,26 +10961,26 @@
       "url": "https://www.nyons.com/agenda/exposition-libre-detre/"
     },
     "editorial": {
+      "intro": "Au Préau des Arts, l’exposition « Libre d’être » accompagne les cinquante ans du Planning familial de Nyons. Les œuvres sont présentées du 27 novembre au 3 décembre, avec des heures de visite différentes le dimanche et le jeudi.",
+      "story": "Quatorze artistes participent à ce rendez-vous, qui fait également écho aux soixante-dix ans du mouvement national. Leurs créations se rattachent aux questions et aux valeurs portées par le Planning. L’engagement prend aussi une forme financière : au moins la moitié du montant des ventes doit revenir à l’association. Le vernissage était prévu le 27 novembre à 18 h. Le programme annonce également des intermèdes musicaux avec Mesica le 28 novembre et Peace Maker le 2 décembre, à 18 h.",
+      "why_it_matters": "La visite et l’achat d’une œuvre sont deux manières distinctes d’aborder cette exposition. La part des ventes destinée au Planning est explicitement indiquée dans le programme.",
+      "reader_question": "Une exposition vous a-t-elle déjà fait découvrir le travail d’une association locale ?",
       "seo_title": "Exposition « libre d’être » à Nyons",
-      "meta_description": "Exposition « libre d’être » : Du vendredi 27 novembre 2026 de 16h00 au jeudi 03 décembre 2026 à 19h00. Préau des Arts",
-      "intro": "Exposition « libre d’être » : rendez-vous à Nyons du 27 novembre 2026 au 3 décembre 2026. 14 artistes s'engagent avec le Planning Familial de Nyons",
-      "story": "À l’occasion des 50 ans du Planning Familial de Nyons et des 70 ans du Planning National , des artistes exposent leurs œuvres en lien avec les valeurs du Planning Familial. Au moins 50% du prix des œuvres vendues seront reversé à l’association. Le vernissage aura lieu le vendredi 27 novembre à 18h au",
-      "why_it_matters": "Cette exposition associe la découverte d’œuvres au soutien du Planning Familial. Le programme précise la part des ventes reversée à l’association et le rendez-vous du vernissage.",
-      "practical": "Du vendredi 27 novembre 2026 de 16h00 au jeudi 03 décembre 2026 à 19h00, Préau des Arts, 8 rue Pierre Toesca - 26110 NYONS. Renseignements : 04 75 26 43 26 ou secretariatnyons@laplanningfamilial26.org.",
-      "reader_question": "Quelle place accordez-vous aux expositions qui soutiennent une association locale ?",
-      "_fallback": true,
-      "verified_at": "2026-11-29"
+      "meta_description": "Au Préau des Arts, l’exposition « Libre d’être » accompagne les cinquante ans du Planning familial de Nyons. Les œuvres sont présentées du 27 novembre au 3…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h. Préau des Arts. 8 rue Pierre Toesca - 26110 NYONS. Visites de 16 h à 18 h 30 ; dimanche et jeudi de 10 h à 14 h. Le programme distingue ces horaires du vernissage et des intermèdes musicaux."
     },
     "practical": {
-      "date_time": "Du vendredi 27 novembre 2026 de 16h00 au jeudi 03 décembre 2026 à 19h00",
+      "date_time": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
       "location_name": "Préau des Arts",
       "address": "8 rue Pierre Toesca - 26110 NYONS",
       "phone": "0475264326",
-      "email": "secretariatnyons@laplanningfamilial26.org",
+      "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-11-30T07:01:02.431762+00:00",
-    "model": "gpt-5.6-terra",
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
     "prompt_version": 10,
     "anecdote_id": "topic-b4a0415b95d07d7f",
     "anecdote_assignment_version": 101
@@ -13984,15 +13984,15 @@
       "url": "https://www.nyons.com/agenda/apero-book-avec-roger-fajnzylberg/"
     },
     "editorial": {
+      "intro": "Le 20 novembre, la Librairie de l’Olivier annonçait une rencontre avec Roger Fajnzylberg autour de « Ce que j’ai vu à Auschwitz ». Cette fiche conserve les repères de cette soirée consacrée à la transmission du témoignage de son père.",
+      "story": "Quatre carnets rédigés en 1947 étaient restés dans une boîte à chaussures. Roger Fajnzylberg en connaissait l’existence, alors que son père parlait peu de sa déportation. Il les a ouverts en 2015, après la mort de ses parents et sous l’effet des questions de son fils. Le travail de publication a ensuite bénéficié de l’expertise de l’historien Alban Perrin. Le témoignage a été diffusé au Seuil, chez Points, avec notamment une édition destinée aux élèves, puis en bande dessinée chez Dupuis. Le rendez-vous nyonsais proposait de revenir sur ce passage des archives familiales au livre.",
+      "why_it_matters": "Cette histoire donne à comprendre les étapes d’une transmission : conserver un document, décider de le lire, puis trouver comment le rendre accessible à d’autres générations.",
+      "reader_question": "Conservez-vous des carnets ou des lettres dont vous aimeriez transmettre l’histoire ?",
       "seo_title": "Apéro Book avec Roger Fajnzylberg à Nyons",
-      "meta_description": "Apéro Book avec Roger Fajnzylberg : Vendredi 20 novembre 2026 de 18h00 à 20h00. Librairie de l'olivier",
-      "intro": "Apéro Book avec Roger Fajnzylberg : rendez-vous à Nyons le 20 novembre 2026. Une rencontre exceptionnelle autour de la mémoire, de l'histoire familiale et de la transmission.",
-      "story": "Une rencontre exceptionnelle autour de la mémoire, de l’histoire familiale et de la transmission. Roger Fajnzylberg viendra nous présenter « Ce que j’ai vu à Auschwitz », le témoignage de son père, déporté à Auschwitz pendant la Seconde Guerre mondiale. Au sortir de la guerre, son père a très peu parlé de cette période. Roger savait pourtant qu’une boîte à chaussures contenait quatre carnets écrits en 1947. Il les conservera pendant des années, au fil des déménagements, avant de se décider à ouvrir cette boîte en 2015, bien après le décès de ses parents, notamment poussé par les questions de son propre fils. De ces quatre carnets est né un témoignage historique exceptionnel, validé par l’historien Alban Perrin. Pour le rendre accessible au plus grand nombre, Roger a choisi de le faire publier sous quatre formes : un beau livre aux éditions du Seuil, deux éditions de poche chez Points, dont une destinée au public scolaire, et une bande dessinée chez Dupuis. Un témoignage bouleversant, une histoire de transmission et un moment d’échange précieux autour d’un verre.",
-      "why_it_matters": "La rencontre porte sur la transmission d’un témoignage familial écrit après la déportation. Roger Fajnzylberg explique le parcours des carnets de son père et leur publication : prenez le temps de lire la présentation avant l’échange.",
-      "practical": "Vendredi 20 novembre 2026 de 18h00 à 20h00, Librairie de l'olivier, 8 place de la Libération. Renseignements : 04 75 26 04 91 ou librairie.olivier@club-internet.fr.",
-      "reader_question": "Comment transmettez-vous les récits et les documents conservés dans votre famille ?",
-      "_fallback": true,
-      "verified_at": "2026-11-17"
+      "meta_description": "Le 20 novembre, la Librairie de l’Olivier annonçait une rencontre avec Roger Fajnzylberg autour de « Ce que j’ai vu à Auschwitz ». Cette fiche conserve les…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Vendredi 20 novembre 2026 de 18h00 à 20h00. Librairie de l'olivier. 8 place de la Libération."
     },
     "practical": {
       "date_time": "Vendredi 20 novembre 2026 de 18h00 à 20h00",
@@ -14002,11 +14002,9 @@
       "email": "librairie.olivier@club-internet.fr",
       "website": "https://librairiedelolivier.fr"
     },
-    "generated_at": "2026-11-18T15:43:33.049678+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-59d674c9262fc59e",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/apero-book-avec-francoise-bourdon/": {
     "hash": "7300baf7e68ae3a84706e7fd66be5aa44ee986aa0abea41a24a4279a94ff1dd3",
@@ -14022,15 +14020,15 @@
       "url": "https://www.nyons.com/agenda/apero-book-avec-francoise-bourdon/"
     },
     "editorial": {
+      "intro": "Deux régions et deux romans seront au cœur de la rencontre avec Françoise Bourdon, le 4 décembre à la Librairie de l’Olivier. L’autrice y présentera ses nouvelles parutions entre 18 h et 20 h.",
+      "story": "La Provence sert de décor à « Un hiver pour tout recommencer », publié aux Presses de la Cité. À la bastide des Glycines, Lily tente de maintenir les traditions de Noël tandis que les membres de sa famille affrontent leurs blessures et leurs retrouvailles. Avec « Ce que dit le silence », également chez cet éditeur, le récit relie la Sicile aux Ardennes : Cosima et Paul se rencontrent après le séisme de Messine de 1908, avant d’être confrontés aux violences de l’Histoire. La rencontre permettra d’aborder ces deux livres, leurs personnages et les territoires auxquels la romancière est attachée.",
+      "why_it_matters": "Mettre ces deux publications en regard donne un point de départ précis à la conversation : la famille, les lieux et la manière dont les événements historiques entrent dans une fiction.",
+      "reader_question": "Quel décor des romans de Françoise Bourdon aimeriez-vous évoquer avec elle ?",
       "seo_title": "Apéro Book avec Françoise Bourdon à Nyons",
-      "meta_description": "Apéro Book avec Françoise Bourdon : Vendredi 04 décembre 2026 de 18h00 à 20h00. Librairie de l'olivier",
-      "intro": "Apéro Book avec Françoise Bourdon : rendez-vous à Nyons le 4 décembre 2026. C'est toujours un grand plaisir de retrouver Françoise Bourdon à la librairie ! Ses romans sont très attendus par ses nombreux lecteurs et fidèles admirateurs.",
-      "story": "Cette année, elle nous offre deux nouveaux romans aux éditions Presses de la Cité, publiés à seulement un mois d’intervalle, pour rendre hommage à deux régions qui lui sont chères : la Provence et les Ardennes. « Un hiver pour tout recommencer » – Presses de la Cité À l’approche de Noël, Lily veille sur les traditions familiales dans sa bastide provençale des Glycines. Autour d’elle, une famille attachante, mais cabossée par la vie, traverse ses joies, ses peines et ses retrouvailles. Entre secrets, blessures et nouveaux départs, la maison devient un refuge où les liens se renouent. Un roman chaleureux et lumineux, empreint de traditions provençales, de tendresse et de l’esprit de Noël. « Ce que dit le silence » – Presses de la Cité De la Sicile aux Ardennes, Françoise Bourdon nous entraîne au début du XXe siècle dans le destin de Cosima et Paul. Après le terrible séisme de Messine en 1908, leur rencontre donnera naissance à un amour profond, bientôt confronté aux tourments de l’Histoire, des massacres contre les Arméniens à la Première Guerre mondiale. Une magnifique histoire d’amour et de courage, qui met en lumière le destin des femmes, la force des liens et la résistance face aux épreuves. Deux romans, deux régions, et toujours le plaisir de retrouver la belle plume de Françoise Bourdon !",
-      "why_it_matters": "Rencontrer une romancière permet de parler des personnages, des lieux et du travail d’écriture. Les ouvrages présentés dans l’annonce donnent un point de départ à la discussion.",
-      "practical": "Vendredi 04 décembre 2026 de 18h00 à 20h00, Librairie de l'olivier, 8 place de la Libération. Renseignements : 04 75 26 04 91 ou librairie.olivier@club-internet.fr.",
-      "reader_question": "Quel lieu ou quel personnage d’un roman vous reste longtemps en mémoire ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Deux régions et deux romans seront au cœur de la rencontre avec Françoise Bourdon, le 4 décembre à la Librairie de l’Olivier. L’autrice y présentera ses…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Vendredi 04 décembre 2026 de 18h00 à 20h00. Librairie de l'olivier. 8 place de la Libération."
     },
     "practical": {
       "date_time": "Vendredi 04 décembre 2026 de 18h00 à 20h00",
@@ -14040,11 +14038,9 @@
       "email": "librairie.olivier@club-internet.fr",
       "website": "https://librairiedelolivier.fr"
     },
-    "generated_at": "2026-11-30T07:01:05.133294+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-fd981040c7eb0b97",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/concert-de-noel-de-lecole-de-musique-de-nyons-2/": {
     "hash": "bb329180cbc61f305502948e39dc1221073e2f8c6f930e8b95f22294a0ee3a32",
@@ -14061,26 +14057,26 @@
       "url": "https://www.nyons.com/agenda/concert-de-noel-de-lecole-de-musique-de-nyons-2/"
     },
     "editorial": {
+      "intro": "Les élèves de l’École de musique de Nyons jouent pour Noël le samedi 12 décembre au matin. Le concert est annoncé de 10 h 30 à midi dans la salle de l’ancien Tribunal.",
+      "story": "Ce rendez-vous de Nyons en Fêtes permet d’entendre les élèves après les premiers mois de cours de l’année. L’école et ses adhérents y présentent une partie du travail réalisé depuis la rentrée. La salle se trouve place Jacques-Martin-Deydier. Pour les renseignements concernant l’accueil, l’établissement indique son secrétariat et le 06 86 83 29 00 ; aucun programme instrumental détaillé n’est donné dans l’annonce.",
+      "why_it_matters": "Il s’agit d’un concert d’élèves : on vient y écouter ceux qui apprennent la musique à Nyons et suivre le travail qu’ils partagent avec leurs enseignants.",
+      "reader_question": "Quel instrument aimeriez-vous entendre lors de ce concert d’élèves ?",
       "seo_title": "Concert de Noël de l’École de Musique de Nyons",
-      "meta_description": "Concert de Noël de l’École de Musique de Nyons : Samedi 12 décembre 2026 de 10h30 à 12h00. École de Musique de Nyons (salle de l'ancien Tribunal), place Jacques Martin Deydier - 26110 NYONS",
-      "intro": "À Nyons, le concert de Noël de l’École de Musique de Nyons a lieu le 12 décembre 2026. Concert de Noël par les élèves de l'école de musique",
-      "story": "Concert proposé par l’École de musique de Nyons pour mettre en lumière les élèves de l’école et le travail accompli par toute l’équipe et les adhérents depuis la rentrée, dans le cadre de « Nyons en Fêtes 2026 ».",
-      "why_it_matters": "Ce rendez-vous permet d’écouter les élèves et de découvrir le travail mené depuis la rentrée. Une autre manière de connaître l’école de musique, à travers ceux qui y apprennent et ceux qui les accompagnent.",
-      "practical": "Samedi 12 décembre 2026 de 10h30 à 12h00, École de Musique de Nyons (salle de l'ancien Tribunal), place Jacques Martin Deydier - 26110 NYONS. Renseignements : 06 86 83 29 00 ou secretariat.assoc.e2mn@gmail.com.",
-      "reader_question": "Avez-vous déjà assisté à un concert de cette école de musique ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Les élèves de l’École de musique de Nyons jouent pour Noël le samedi 12 décembre au matin. Le concert est annoncé de 10 h 30 à midi dans la salle de…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 12 décembre 2026 de 10h30 à 12h00. Salle de l’ancien Tribunal — École de musique. Place Jacques Martin Deydier, 26110 Nyons."
     },
     "practical": {
       "date_time": "Samedi 12 décembre 2026 de 10h30 à 12h00",
-      "location_name": "",
-      "address": "École de Musique de Nyons (salle de l'ancien Tribunal), place Jacques Martin Deydier - 26110 NYONS",
+      "location_name": "Salle de l’ancien Tribunal — École de musique",
+      "address": "Place Jacques Martin Deydier, 26110 Nyons",
       "phone": "0686832900",
       "email": "secretariat.assoc.e2mn@gmail.com",
       "website": "https://www.ecoledemusiquedenyons.com/"
     },
-    "generated_at": "2026-11-30T07:01:15.917332+00:00",
-    "model": "gpt-5.6-terra",
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
     "prompt_version": 10,
     "anecdote_id": "topic-9c65f5e9dd3c5ee8",
     "anecdote_assignment_version": 101
@@ -14253,29 +14249,27 @@
       "url": "https://www.nyons.com/agenda/noel-des-3-platanes/"
     },
     "editorial": {
+      "intro": "Les 3 Platanes réunissent artistes et artisans les 5 et 6 décembre au 63, rue de la Maladrerie. Le programme associe des stands de créateurs, des pauses gourmandes et un atelier de décorations de Noël.",
+      "story": "La sélection annoncée comprend les cyanotypes et bijoux de Christèle Ogano, les sculptures de Patrick Mathon, les livres des Éditions Chemins de la Liberté, le bois tourné de Didier Haas et les vitraux de Gaëlle David. S’y ajoutent les peintures de David Galbiati et du fonds d’atelier de Pierre Dupont, le textile de Cocalicowax, les bijoux de Francis Bienfait et de Linda Arditi, ainsi que les images de Gaïa du Rivau. Dans la cour, Toma Café, Véro Local et le salon de thé mobile Oui-Oui proposent boissons, plats mijotés et douceurs autour du brasero. Un atelier ouvert à tous permet de fabriquer ses décorations avec des papiers, rubans, éléments de récupération et matériaux naturels ; la participation commence à 5 € par personne.",
+      "why_it_matters": "L’entrée au marché est libre, tandis que l’atelier créatif a sa propre participation. Cette distinction permet de venir simplement rencontrer les exposants ou de prévoir aussi un temps de fabrication.",
+      "reader_question": "Pour une décoration de Noël faite à la main, choisiriez-vous le papier, le textile ou des matériaux naturels ?",
       "seo_title": "Noël des 3 Platanes à Nyons",
-      "meta_description": "Noël des 3 Platanes : Du samedi 05 décembre 2026 de 10h00 au dimanche 06 décembre 2026 à 18h30. Les 3 Platanes",
-      "intro": "Noël des 3 Platanes : rendez-vous à Nyons du 5 décembre 2026 au 6 décembre 2026. 12 artistes et artisans seront présents et vous proposerons des cadeaux originaux, uniques, dans une ambiance chaleureuse.",
-      "story": "Noël des 3 Platanes , au 63 rue de la Maladrerie, samedi 5 et dimanche 6 décembre. Entrée libre. 12 artistes et artisans seront présents et vous proposerons des cadeaux originaux, uniques, dans une ambiance chaleureuse : Christèle Ogano (cyanotypes, bijoux) Patrick Mathon (sculpteur) Éditions Chemins de la Liberté (maison édition) Didier Haas (tourneur sur bois) Gaëlle David (vitrailliste) David Galbiati (peintre) Cocalicowax (création textile) Francis Bienfait (bijoux) Linda Arditi (bijoux) Fond d’atelier du peintre Pierre Dupont Gaïa du Rivau (photographiste) Une déco de Noël sera installée dans la cour, venez prendre un Café chez Toma Café autour d’un brasero, choisir un des 3 plats chaud et mijotés de Véro Local (food-truck), ou un peu de douceurs sucrés et vin chaud au salon de thé mobile Oui-Oui. Il y aura aussi un atelier « Do It Yourself » tout public. L’idée proposée : Une ou 2 grandes tables avec dessus tout un tas de matériaux pour fabriquer vous-même vos décorations de Noël : Pastels, crayons, encre, ciseaux, colle, paillettes, rubans, coton, bouchons en lièges, boites d’œufs, écorces de platanes… toutes ces choses avec lesquelles nous pouvons imaginer et créer. Des idées / tutos vous seront proposés. Participation à partir de 5 € / personne. Téléchargez le programme 2026 de \"Nyons en Fêtes\"",
-      "why_it_matters": "Ces rendez-vous de fin d’année permettent de découvrir les propositions des exposants et des organisateurs locaux. Le programme distingue les animations, les stands et leurs horaires : gardez ces repères pour organiser votre passage.",
-      "practical": "Du samedi 05 décembre 2026 de 10h00 au dimanche 06 décembre 2026 à 18h30, Les 3 Platanes, 63 rue de la Maladrerie - 26110 NYONS. Renseignements : 06 20 04 60 99 ou gaia.durivau@wanadoo.fr.",
-      "reader_question": "Pour les fêtes, cherchez-vous plutôt un cadeau d’artisan ou une spécialité gourmande ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Les 3 Platanes réunissent artistes et artisans les 5 et 6 décembre au 63, rue de la Maladrerie. Le programme associe des stands de créateurs, des pauses…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 5 et dimanche 6 décembre 2026. Début annoncé samedi à 10 h ; fin dimanche à 18 h 30. Les 3 Platanes. 63 rue de la Maladrerie - 26110 NYONS. Entrée libre au marché ; atelier à partir de 5 € par personne. La fiche annonce un début samedi à 10 h et une fin dimanche à 18 h 30 ; demander les horaires de chaque journée au 06 20 04 60 99."
     },
     "practical": {
-      "date_time": "Du samedi 05 décembre 2026 de 10h00 au dimanche 06 décembre 2026 à 18h30",
+      "date_time": "Samedi 5 et dimanche 6 décembre 2026. Début annoncé samedi à 10 h ; fin dimanche à 18 h 30.",
       "location_name": "Les 3 Platanes",
       "address": "63 rue de la Maladrerie - 26110 NYONS",
       "phone": "0620046099",
       "email": "gaia.durivau@wanadoo.fr",
       "website": "https://www.les3platanes.com/"
     },
-    "generated_at": "2026-11-30T07:01:11.079587+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-7617a4cbdada9363",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/expositions-les-heures-douces/": {
     "hash": "c98bf61d0a888e4c066378568f4b7488b845874e30e0568f17613cb142363e09",
@@ -14329,15 +14323,15 @@
       "url": "https://www.nyons.com/agenda/conseil-municipal/"
     },
     "editorial": {
+      "intro": "Le conseil municipal de Nyons se réunit le jeudi 17 décembre à l’Hôtel de Ville. La séance, annoncée de 18 h 30 à 20 h, est accessible au public.",
+      "story": "Les élus y examinent les affaires de la commune et prennent leurs décisions par délibération. Les habitants peuvent assister à la séance. La fiche municipale annonce ce rendez-vous sans en détailler l’ordre du jour : les sujets précis devront être consultés dans les documents de la Ville lorsqu’ils seront disponibles.",
+      "why_it_matters": "Assister à la séance permet de suivre les échanges qui précèdent les décisions municipales, au-delà du seul compte rendu publié ensuite.",
+      "reader_question": "Avez-vous déjà suivi une délibération du conseil municipal de Nyons ?",
       "seo_title": "Conseil municipal à Nyons",
-      "meta_description": "Conseil municipal : Jeudi 17 décembre 2026 de 18h30 à 20h00. Hôtel de ville",
-      "intro": "Conseil municipal : rendez-vous à Nyons le 17 décembre 2026. À l'occasion du conseil municipal, l'assemblée délibérante élue est chargée de gérer les affaires...",
-      "story": "À l’occasion du conseil municipal, l’assemblée délibérante élue est chargée de gérer les affaires de la Commune par ses délibérations. Séance ouverte à tous.",
-      "why_it_matters": "La séance est annoncée ouverte à tous. Assister aux délibérations permet de suivre directement les affaires de la commune ; ce rendez-vous se distingue d’une permanence ou d’un entretien individuel.",
-      "practical": "Jeudi 17 décembre 2026 de 18h30 à 20h00, Hôtel de ville, Nyons. Renseignements : 04 75 26 50 06 ou a.schneider@nyons.com.",
-      "reader_question": "Avez-vous déjà assisté à une séance du conseil municipal de Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Le conseil municipal de Nyons se réunit le jeudi 17 décembre à l’Hôtel de Ville. La séance, annoncée de 18 h 30 à 20 h, est accessible au public.",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Jeudi 17 décembre 2026 de 18h30 à 20h00. Hôtel de ville. Nyons."
     },
     "practical": {
       "date_time": "Jeudi 17 décembre 2026 de 18h30 à 20h00",
@@ -14347,11 +14341,9 @@
       "email": "a.schneider@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-11-30T07:01:20.669005+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-989d54a17c6770a4",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/atelier-culinaire-calendrier-de-lavent-sables-de-noel/": {
     "hash": "9195d7c57d9c7d154dfe8a87e6fc0af7a2173eefb566958f850a468e9c78ccac",
@@ -14368,15 +14360,15 @@
       "url": "https://www.nyons.com/agenda/atelier-culinaire-calendrier-de-lavent-sables-de-noel/"
     },
     "editorial": {
+      "intro": "Des biscuits à préparer pour le calendrier de l’Avent : c’était le thème de l’atelier du 21 novembre à Nyons. Muriel proposait deux heures en cuisine, à partir de 10 h, autour des sablés à l’huile d’olive.",
+      "story": "Les familles étaient invitées à confectionner de petits biscuits destinés aux cases du calendrier de décembre. L’huile d’olive apportait le lien avec les produits du territoire et servait d’ingrédient aux sablés. Le site de la Maison précisait un accueil des enfants dès 6 ans avec un adulte. Les participants devaient apporter une boîte hermétique pour rapporter leur production. Le tarif annoncé était de 25 €, ou de 20 € pour les adhérents.",
+      "why_it_matters": "Le calendrier devenait ici un prétexte pour cuisiner ensemble et préparer soi-même ce qui serait dégusté pendant l’Avent.",
+      "reader_question": "Avez-vous déjà garni un calendrier de l’Avent avec des biscuits faits à la maison ?",
       "seo_title": "Atelier Culinaire – Calendrier de l’Avent : Sablés de Noël à Nyons",
-      "meta_description": "Atelier Culinaire – Calendrier de l’Avent : Sablés de Noël : Samedi 21 novembre 2026 de 10h00 à 12h00. Maison des Huiles d'Olive et Olives de France",
-      "intro": "À Nyons, l’atelier Culinaire – Calendrier de l’Avent : Sablés de Noël est proposé le 21 novembre 2026. Les petits gourmands sont attendus pour réaliser et décorer de délicieux petits biscuits à l’huile d’olive pour patienter jusqu’au 25 décembre !",
-      "story": "Atelier Calendrier de l’Avent : Les Sablés de l’Olivier ! Venez en famille confectionner de délicieux mini-sablés à l’huile d’olive pour remplir votre calendrier de l’avent, tout en découvrant le terroir local avec Muriel. Pensez bien à apporter votre boite hermétique ! Rendez-vous le Samedi 21 Novembre 2026 à 10h Durée : 2h Public : A partir 6 ans Prix : 25€ (*20€ pour les adhérents)",
-      "why_it_matters": "Cet atelier permet de passer à la préparation : les recettes et les gestes annoncés sont détaillés dans le programme. Pensez à la boîte hermétique si l’organisation vous demande d’en apporter une pour emporter vos réalisations.",
-      "practical": "Samedi 21 novembre 2026 de 10h00 à 12h00, Maison des Huiles d'Olive et Olives de France, 40 Pl. de la Libération. Renseignements : 04 75 26 90 90 ou oliveetsens@gmail.com.",
-      "reader_question": "Quelle préparation aimeriez-vous apprendre à refaire chez vous ?",
-      "_fallback": true,
-      "verified_at": "2026-11-17"
+      "meta_description": "Des biscuits à préparer pour le calendrier de l’Avent : c’était le thème de l’atelier du 21 novembre à Nyons. Muriel proposait deux heures en cuisine, à…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 21 novembre 2026 de 10h00 à 12h00. Maison des Huiles d'Olive et Olives de France. 40 Pl. de la Libération. Atelier du 21 novembre terminé. Durée : 2 h. Dès 6 ans avec un adulte. Tarif annoncé : 25 €, adhérents 20 €."
     },
     "practical": {
       "date_time": "Samedi 21 novembre 2026 de 10h00 à 12h00",
@@ -14386,11 +14378,9 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-11-18T15:43:33.541473+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-b42db0a74ed3ebc7",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/atelier-culinaire-duo-de-choux-sales-festifs/": {
     "hash": "e40d8583f2c315a2c52ac7f2dcff826ee6fbb37b59fa58e61c5af7a2ed2cca38",
@@ -14407,15 +14397,15 @@
       "url": "https://www.nyons.com/agenda/atelier-culinaire-duo-de-choux-sales-festifs/"
     },
     "editorial": {
+      "intro": "La pâte à choux était au programme du vendredi 27 novembre, de 14 h à 16 h 30. À Nyons, Muriel proposait de la travailler en version salée pour préparer les repas de fin d’année.",
+      "story": "La séance associait le pochage des choux à la fabrication de leur craquelin. Deux tapenades, noire et verte, intervenaient dans cette partie de la recette. Les garnitures prévues faisaient ensuite appel au foie gras et au saumon, avec des huiles d’olive AOP de France. Le prix indiqué était de 30 €, ou 25 € pour les adhérents. L’organisateur demandait une boîte hermétique afin d’emporter les préparations. Son calendrier présentait cette séance pour adultes ; l’annonce municipale mentionnait aussi des jeunes de 12 ans accompagnés, une condition qui nécessitait confirmation lors de l’inscription.",
+      "why_it_matters": "Réunir la pâte, le craquelin et la garniture dans un même atelier permettait de suivre les différentes étapes de ces bouchées salées.",
+      "reader_question": "Avez-vous déjà essayé un craquelin parfumé à la tapenade ?",
       "seo_title": "Atelier Culinaire – Duo de Choux Salés festifs à Nyons",
-      "meta_description": "Atelier Culinaire – Duo de Choux Salés festifs : Vendredi 27 novembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France",
-      "intro": "À Nyons, l’atelier Culinaire – Duo de Choux Salés festifs est proposé le 27 novembre 2026. Atelier gourmand autour de la Pâte à Choux avec Muriel ! Apprenez à réaliser de délicieux choux salés avec leurs craquelins aux tapenades et garnis aux saveurs gourmandes du foie gras et du saumon.",
-      "story": "Envie de bluffer vos convives lors des repas de fin d’année? Venez percer tous les secrets de la pâte à choux avec Muriel ! Au Programme: Maîtriser la pâte à choux, les craquelins et les garnitures de fête : – Réalisation et découpe des craquelins à la tapenade noire et à la tapenade verte. – Confection et pochage de la pâte à choux maison – Préparation de garnitures festives : foie gras, saumon sans oublier les huiles d’olive AOP de France Pensez bien à apporter votre boite hermétique ! Rendez-vous le Vendredi 27 Novembre 2026 à 14h Durée : 2h30 Public : Adultes et Enfant à partir de 12 ans bienvenu, accompagné d’un adulte Prix : 30€ (*25€ pour les adhérents)",
-      "why_it_matters": "Cet atelier permet de passer à la préparation : les recettes et les gestes annoncés sont détaillés dans le programme. Pensez à la boîte hermétique si l’organisation vous demande d’en apporter une pour emporter vos réalisations.",
-      "practical": "Vendredi 27 novembre 2026 de 14h00 à 16h30, Maison des Huiles d'Olive et Olives de France, 40 Pl. de la Libération. Renseignements : 04 75 26 90 90 ou oliveetsens@gmail.com.",
-      "reader_question": "Quelle préparation aimeriez-vous apprendre à refaire chez vous ?",
-      "_fallback": true,
-      "verified_at": "2026-11-26"
+      "meta_description": "La pâte à choux était au programme du vendredi 27 novembre, de 14 h à 16 h 30. À Nyons, Muriel proposait de la travailler en version salée pour préparer les…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Vendredi 27 novembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France. 40 Pl. de la Libération. Séance du 27 novembre terminée. Durée : 2 h 30. Tarif : 30 €, adhérents 25 €. Public adulte sur le calendrier de l’organisateur ; accueil des mineurs à confirmer."
     },
     "practical": {
       "date_time": "Vendredi 27 novembre 2026 de 14h00 à 16h30",
@@ -14425,11 +14415,9 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-11-27T16:43:03.532504+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-886110e01caa83ec",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/concert-george-sand-contemporaine/": {
     "hash": "73a4253de03d83389d185fff042905e62e61f7a425def9209554bf08c614fe59",
@@ -14484,15 +14472,15 @@
       "url": "https://www.nyons.com/agenda/atelier-culinaire-tarte-sucree-festive-a-clementine/"
     },
     "editorial": {
+      "intro": "Une tarte à la clémentine sera préparée le samedi 5 décembre, de 14 h à 16 h 30. Cet atelier de Muriel associe le travail de la pâte, une mousse aux agrumes et une finition chocolatée.",
+      "story": "Les participants réaliseront un fond de tarte de 20 cm dont la pâte contient de l’huile d’olive. Viendront ensuite un croustillant au praliné et aux crêpes dentelles, une mousse à la clémentine et un nappage préparé avec son jus. La décoration fera appel au chocolat. La séance est ouverte aux adultes ainsi qu’aux jeunes à partir de 12 ans accompagnés d’un adulte. Le coût est de 25 €, ou 20 € pour les adhérents. Une boîte hermétique est demandée pour transporter la réalisation.",
+      "why_it_matters": "Cette tarte permet de travailler plusieurs textures dans un seul dessert : le fond de pâte, le croustillant et la mousse. La clémentine y intervient aussi bien dans la garniture que dans le nappage.",
+      "reader_question": "Dans une tarte aux agrumes, préférez-vous une garniture mousseuse ou une crème plus dense ?",
       "seo_title": "Atelier Culinaire – Tarte Sucrée Festive à Clémentine à Nyons",
-      "meta_description": "Atelier Culinaire – Tarte Sucrée Festive à Clémentine : Samedi 05 décembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France",
-      "intro": "À Nyons, l’atelier Culinaire – Tarte Sucrée Festive à Clémentine est proposé le 5 décembre 2026. En décembre, Muriel vous invite à mettre les agrumes à l’honneur! Façonnez une tarte sucrée gourmande à l’huile d’olive avec un croustillant praliné et la fraîcheur de la clémentine dans une mousse légère.",
-      "story": "Mettez la Clémentine à l’honneur pour illuminer vos tables de fin d’année et venez façonner votre tarte sucrée avec Muriel ! Associez la gourmandise d’un croustillant praliné à la fraîcheur des clémentines de saison et à l’élégance d’un décor en chocolat! Au programme : – Préparez et foncez une pâte sucrée de 20 cm aux saveurs d’une de nos huiles d’olive de France – Préparez un praliné feuillantine aux crêpes dentelles – Réalisez une belle mousse légère à la clémentine – Elaborez d’un sirop de nappage au jus de clémentine – Décorez avec un motif festif en chocolat Pensez bien à apporter votre boite hermétique ! Rendez-vous le Samedi 05 Décembre 2026 à 14h Durée : 2h30 Public : Adultes et Enfant à partir de 12 ans, accompagné d’un adulte Prix : 25€ (*20€ pour les adhérents) Téléchargez le programme 2026 de \"Nyons en Fêtes\"",
-      "why_it_matters": "Cet atelier permet de passer à la préparation : les recettes et les gestes annoncés sont détaillés dans le programme. Pensez à la boîte hermétique si l’organisation vous demande d’en apporter une pour emporter vos réalisations.",
-      "practical": "Samedi 05 décembre 2026 de 14h00 à 16h30, Maison des Huiles d'Olive et Olives de France, 40 Pl. de la Libération. Renseignements : 04 75 26 90 90 ou oliveetsens@gmail.com.",
-      "reader_question": "Quelle préparation aimeriez-vous apprendre à refaire chez vous ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Une tarte à la clémentine sera préparée le samedi 5 décembre, de 14 h à 16 h 30. Cet atelier de Muriel associe le travail de la pâte, une mousse aux agrumes…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 05 décembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France. 40 Pl. de la Libération. Durée : 2 h 30. Dès 12 ans avec un adulte. 25 €, adhérents 20 €. Prévoir une boîte hermétique."
     },
     "practical": {
       "date_time": "Samedi 05 décembre 2026 de 14h00 à 16h30",
@@ -14502,11 +14490,9 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-11-30T07:01:08.432081+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-08337fc681128d91",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/atelier-culinaire-accompagnements-de-fetes-sales/": {
     "hash": "43d27d520e0dd482816266c401ea7d9792ca3a7d027184c8b3c94faf8a22f13c",
@@ -14523,15 +14509,15 @@
       "url": "https://www.nyons.com/agenda/atelier-culinaire-accompagnements-de-fetes-sales/"
     },
     "editorial": {
+      "intro": "Le samedi 12 décembre, Muriel consacre un atelier aux préparations qui accompagnent les entrées de fête. La séance se déroule de 14 h à 16 h 30 à la Maison des Huiles d’Olive et Olives de France.",
+      "story": "Deux associations seront travaillées en cuisine. Pour le foie gras, le programme prévoit un pain d’épices à l’huile d’olive de Nyons et des oignons confits avec de la tapenade. Du côté du poisson, des blinis faits sur place seront associés à une chantilly parfumée au citron et à l’aneth frais, à servir avec du saumon ou de la truite. L’atelier s’adresse aux adultes. Il est proposé à 30 €, ou 25 € pour les adhérents ; une boîte fermant hermétiquement est à prévoir pour repartir avec les réalisations.",
+      "why_it_matters": "L’accent porte sur les éléments que l’on achète parfois déjà prêts : pain d’épices, blinis et garnitures. La séance permet de travailler ces différentes préparations dans une même recette de fête.",
+      "reader_question": "Pour vos entrées de fête, aimeriez-vous surtout apprendre les blinis ou le pain d’épices ?",
       "seo_title": "Atelier Culinaire – Accompagnements de Fêtes salés à Nyons",
-      "meta_description": "Atelier Culinaire – Accompagnements de Fêtes salés : Samedi 12 décembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France",
-      "intro": "À Nyons, l’atelier Culinaire – Accompagnements de Fêtes salés est proposé le 12 décembre 2026. Sublimez vos entrées de fin d’année avec des créations 100% maison : pain d’épices à l’huile d’olive, confits d’oignons à la tapenade, blinis et chantilly citronnée à l’aneth !",
-      "story": "Pour sublimer vos tables du Réveillon, Muriel vous invite à réaliser vos accompagnements salés gourmands et faits maison ! Faîtes la différence sur vos tables de fin d’année en confectionnant vous-même des accompagnements salés raffinés et 100% maison ! Cet atelier salé vous guidera dans la réalisation : – d’un pain d’épices moelleux avec une subtile saveur de l’huile d’olive de Nyons et d’un confit d’oignons caramélisés à la tapenade pour accompagner le foie gras,… – de blinis maison légers et d’une chantilly citronnée à l’aneth frais pour accompagner le saumon ou la truite en filets,… Pensez bien à apporter votre boite hermertique ! Rendez-vous le Samedi 12 Décembre 2026 à 14h Durée : 2h30 Public : Adultes Prix : 30€ (*25€ pour les adhérents) Téléchargez le programme 2026 de \"Nyons en Fêtes\"",
-      "why_it_matters": "L’intérêt de cet atelier est de préparer soi-même les accompagnements, au lieu de se limiter à choisir le plat principal. Regardez les recettes au programme pour choisir ce que vous aimeriez apprendre à refaire chez vous.",
-      "practical": "Samedi 12 décembre 2026 de 14h00 à 16h30, Maison des Huiles d'Olive et Olives de France, 40 Pl. de la Libération. Renseignements : 04 75 26 90 90 ou oliveetsens@gmail.com.",
-      "reader_question": "Quel accompagnement aimeriez-vous préparer vous-même pour les fêtes ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Le samedi 12 décembre, Muriel consacre un atelier aux préparations qui accompagnent les entrées de fête. La séance se déroule de 14 h à 16 h 30 à la Maison…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 12 décembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France. 40 Pl. de la Libération. Adultes. Durée : 2 h 30. Tarif : 30 €, adhérents 25 €. Apporter une boîte hermétique."
     },
     "practical": {
       "date_time": "Samedi 12 décembre 2026 de 14h00 à 16h30",
@@ -14541,8 +14527,8 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-11-30T07:01:14.643303+00:00",
-    "model": "gpt-5.6-terra",
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
     "prompt_version": 10,
     "anecdote_id": "topic-960d70c89f80c6bc",
     "anecdote_assignment_version": 101
@@ -14562,29 +14548,27 @@
       "url": "https://www.nyons.com/agenda/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu/"
     },
     "editorial": {
+      "intro": "Le tiramisu prend la forme d’une bûche ronde lors de l’atelier du 23 décembre. Muriel accueille les participants à 14 h pour trois heures de pâtisserie à la Maison des Huiles d’Olive et Olives de France.",
+      "story": "La préparation passe par plusieurs éléments : biscuit cuillère incorporant de l’huile d’olive de Nyons, sirop destiné à l’imbiber, chantilly au mascarpone et à la vanille, puis ganache chocolatée. L’assemblage se fait dans un cercle, à l’envers, avant la finition à la poche et la décoration en chocolat. Les adultes et les jeunes dès 12 ans accompagnés d’un adulte peuvent participer. Le prix annoncé est de 35 €, ramené à 30 € pour les membres de l’association. Prévoir un contenant hermétique pour emporter le dessert.",
+      "why_it_matters": "Cette séance ne se limite pas aux saveurs du tiramisu : elle aborde aussi le montage d’un entremets et sa finition. Le site de l’organisateur indique une durée de trois heures, soit une fin prévue vers 17 h.",
+      "reader_question": "Quelle étape du montage d’un entremets aimeriez-vous apprendre à maîtriser ?",
       "seo_title": "Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu à Nyons",
-      "meta_description": "Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu : Mercredi 23 décembre 2026 de 14h00 à 16h30. Maison des Huiles d'Olive et Olives de France",
-      "intro": "À Nyons, l’atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu est proposé le 23 décembre 2026. Surprenez vos convives avec un entremet de fête aussi élégant qu’original, qui fusionne la magie de Noël et la gourmandise irrésistible du Tiramisu !",
-      "story": "Revisitez le grand classique italien en un entremet de fête élégant : Tiramisu de Noël ! Venez découvrir les techniques de l’entremet moderne à travers une « bûche ronde » Tiramisu ! Durant cet atelier, Muriel vous apprendra à : – réaliser un biscuit cuillère maison aux douces saveurs de l’huile d’olive de Nyons, – un sirop d’imbibage, – une crème chantilly mascarpone à la vanille, – une ganache au chocolat, – un montage à l’envers en cercle. Et pour finir, un beau pochage et un décor en chocolat ! Pensez bien à apporter votre boite hermétique ! Rendez-vous le Mercredi 23 Décembre 2026 à 14h Durée : 3h Public : Adultes et Enfant à partir de 12 ans bienvenu, accompagné d’un adulte Prix : 35€ (*30€ pour les adhérents) Téléchargez le programme 2026 de \"Nyons en Fêtes\"",
-      "why_it_matters": "Cet atelier permet de passer à la préparation : les recettes et les gestes annoncés sont détaillés dans le programme. Pensez à la boîte hermétique si l’organisation vous demande d’en apporter une pour emporter vos réalisations.",
-      "practical": "Mercredi 23 décembre 2026 de 14h00 à 16h30, Maison des Huiles d'Olive et Olives de France, 40 Pl. de la Libération. Renseignements : 04 75 26 90 90 ou oliveetsens@gmail.com.",
-      "reader_question": "Quelle préparation aimeriez-vous apprendre à refaire chez vous ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Le tiramisu prend la forme d’une bûche ronde lors de l’atelier du 23 décembre. Muriel accueille les participants à 14 h pour trois heures de pâtisserie à la…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Mercredi 23 décembre 2026 de 14h00 à 17h00. Maison des Huiles d'Olive et Olives de France. 40 Pl. de la Libération. Durée confirmée par l’organisateur : 3 h, à partir de 14 h. Adultes et jeunes dès 12 ans accompagnés. 35 €, adhérents 30 €. Boîte hermétique à apporter."
     },
     "practical": {
-      "date_time": "Mercredi 23 décembre 2026 de 14h00 à 16h30",
+      "date_time": "Mercredi 23 décembre 2026 de 14h00 à 17h00",
       "location_name": "Maison des Huiles d'Olive et Olives de France",
       "address": "40 Pl. de la Libération",
       "phone": "0475269090",
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-11-30T07:01:24.737460+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-b0cca246a8ca45f1",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/constellations-familiales-3/": {
     "hash": "b2dc33666d98abfa45602b61b9cd09c9c118cbc6d9804a1b14d7ad1bce596ec3",
@@ -14600,15 +14584,15 @@
       "url": "https://www.nyons.com/agenda/constellations-familiales-3/"
     },
     "editorial": {
+      "intro": "Asma annonce une séance de constellations familiales au collectif Le Papillon, le samedi 12 décembre. Le rendez-vous est prévu de 13 h 30 à 19 h 30, au 10, avenue Jules-Bernard.",
+      "story": "L’organisatrice présente cet atelier comme un travail autour des récits familiaux et de la place des générations précédentes dans les expériences personnelles. Elle décrit sa démarche à travers les notions de reconnexion, d’apaisement et d’hommage aux ancêtres. Pour connaître le déroulement, le coût et les modalités de participation, le contact donné est le 06 47 18 92 87.",
+      "why_it_matters": "Le titre seul ne précise pas comment la séance est organisée. Les renseignements concrets sur le cadre et la participation sont à demander directement à Asma.",
+      "reader_question": "Quels détails sur le déroulement souhaiteriez-vous connaître avant de participer ?",
       "seo_title": "Constellations familiales à Nyons",
-      "meta_description": "Constellations familiales : Samedi 12 décembre 2026 de 13h30 à 19h30. Le collectif le Papillon",
-      "intro": "Constellations familiales : rendez-vous à Nyons le 12 décembre 2026. Nous n'héritons pas uniquement des traits physiques de nos ancêtres, mais également de leurs histoires, schémas et bagages émotionnels. C'est un moment de libération, mais aussi d'hommage à nos ancêtres...",
-      "story": "Asma vous donne rendez-vous le 12 Décembre au local du collectif « le Papillon » à Nyons pour des constellations familiales . La constellation familiale est une approche thérapeutique. Nous n’héritons pas uniquement des traits physiques de nos ancêtres, mais également de leurs histoires, schémas et bagages émotionnels. C’est un moment de libération, mais aussi d’hommage à nos ancêtres… Un temps pour se reconnecter, comprendre, apaiser et honorer ce qui nous a précédés. Soyez les bienvenu.es !",
-      "why_it_matters": "L’annonce présente une séance animée par Asma au collectif Le Papillon. Pour connaître le déroulement, la participation demandée et les modalités d’accueil, contactez directement l’organisatrice au numéro indiqué.",
-      "practical": "Samedi 12 décembre 2026 de 13h30 à 19h30, Le collectif le Papillon, 10 Avenue Jules Bernard - 26110 NYONS. Renseignements : 06 47 18 92 87.",
-      "reader_question": "Quels renseignements souhaitez-vous obtenir auprès de l’organisatrice avant de vous inscrire ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Asma annonce une séance de constellations familiales au collectif Le Papillon, le samedi 12 décembre. Le rendez-vous est prévu de 13 h 30 à 19 h 30, au 10,…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 12 décembre 2026 de 13h30 à 19h30. Le collectif le Papillon. 10 Avenue Jules Bernard - 26110 NYONS."
     },
     "practical": {
       "date_time": "Samedi 12 décembre 2026 de 13h30 à 19h30",
@@ -14618,11 +14602,9 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-11-30T07:01:16.368174+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-02bd675fc62b9523",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/apres-midi-de-noel/": {
     "hash": "e5f0e78ede31f63f96408feab6dbd29ef7e2f55c1f9b51cb71e77a0daed6b55a",
@@ -14945,29 +14927,27 @@
       "url": "https://www.nyons.com/agenda/visite-collective-dans-le-vieux-nyons/"
     },
     "editorial": {
+      "intro": "Une promenade du 20 novembre proposait aux habitants d’observer la place de la nature dans le vieux Nyons. Le Parc naturel régional des Baronnies provençales organisait cet échange en marchant, de 10 h à 11 h 30.",
+      "story": "Le parcours devait nourrir une réflexion collective sur les paysages à l’horizon 2045. Arbres, végétation et aménagement du centre ancien étaient au cœur de cette discussion. Le départ était fixé place du Dr-Bourdongle, à l’angle de la pharmacie des Plantes, avec une arrivée demandée cinq minutes avant 10 h. L’inscription était recommandée auprès du Parc en donnant son nom et le nombre de participants. Cette fiche conserve les informations de cette visite désormais terminée.",
+      "why_it_matters": "Observer directement les rues permettait de relier les idées des participants aux lieux concernés par les futurs choix paysagers.",
+      "reader_question": "Dans le centre ancien, quel emplacement aimeriez-vous voir davantage végétalisé ?",
       "seo_title": "Visite collective dans le vieux Nyons",
-      "meta_description": "Visite collective dans le vieux Nyons : Vendredi 20 novembre 2026 de 10h00 à 11h30. RDV place du Dr Bourdongle, à l’angle de la pharmacie des plantes (prévoyez d’arriver 5' avant au plus tard) - 26110 NYONS",
-      "intro": "Visite collective dans le vieux Nyons : rendez-vous à Nyons le 20 novembre 2026. Une promenade commentée dans le vieux Nyons pour parler de la nature en ville et de la végétalisation du centre ancien.",
-      "story": "Une promenade commentée dans le vieux Nyons pour parler de la nature en ville et de la végétalisation du centre ancien. Le Parc naturel régional des Baronnies provençales souhaite anticiper plutôt que subir l’évolution des paysages et en prendre soin. L’objectif est de construire ensemble une vision rêvée des paysages à l’horizon 2045. La visite collective est une promenade d’environ 1h30 pour parler ensemble de la nature en ville et la la végétation du centre ancien. Où et quand ? le 20 novembre à 10h, RDV place du Dr Bourdongle, à l’angle de la pharmacie des plantes (prévoyez d’arriver 5′ avant au plus tard). Inscriptions recommandées en précisant votre nom et le nombre de participants par mail :",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Vendredi 20 novembre 2026 de 10h00 à 11h30, RDV place du Dr Bourdongle, à l’angle de la pharmacie des plantes (prévoyez d’arriver 5' avant au plus tard) - 26110 NYONS. Renseignements : 04 75 26 79 05 ou smbp@baronnies-provencales.fr.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-18"
+      "meta_description": "Une promenade du 20 novembre proposait aux habitants d’observer la place de la nature dans le vieux Nyons. Le Parc naturel régional des Baronnies…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Vendredi 20 novembre 2026 de 10h00 à 11h30. Départ : place du Dr Bourdongle, angle de la pharmacie des Plantes. Place du Dr Bourdongle, 26110 Nyons."
     },
     "practical": {
       "date_time": "Vendredi 20 novembre 2026 de 10h00 à 11h30",
-      "location_name": "",
-      "address": "RDV place du Dr Bourdongle, à l’angle de la pharmacie des plantes (prévoyez d’arriver 5' avant au plus tard) - 26110 NYONS",
+      "location_name": "Départ : place du Dr Bourdongle, angle de la pharmacie des Plantes",
+      "address": "Place du Dr Bourdongle, 26110 Nyons",
       "phone": "04 75 26 79 05",
       "email": "smbp@baronnies-provencales.fr",
       "website": "https://www.baronnies-provencales.fr/"
     },
-    "generated_at": "2026-11-18T15:43:33.541010+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-bc9f552973bff54c",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/marche-de-noel-du-clos-des-ruynes/": {
     "hash": "12d4631eef31f2577d38109086a82bd26f87d286c3912f5be2883783c32600c8",
@@ -14983,29 +14963,27 @@
       "url": "https://www.nyons.com/agenda/marche-de-noel-du-clos-des-ruynes/"
     },
     "editorial": {
+      "intro": "Le Clos des Rûynes accueillait un marché de créateurs les 28 et 29 novembre. Claire et Vincent Boutonnet ouvraient ce rendez-vous au 56, avenue Paul-Laurens, à Nyons.",
+      "story": "Le programme associait plusieurs formes de création. Les Éditions Chemins de Liberté présentaient des livres et des photographies, Déborah Auclair ses aquarelles animalières, et Vincent Boutonnet son travail d’ébéniste. Huiles, parfums et bougies aromatiques figuraient aussi parmi les propositions de Mathilde B. L’annonce invitait à rencontrer ces créateurs pour préparer les cadeaux de fin d’année. Elle situait le début du marché au samedi à 10 h et sa fin au dimanche à 18 h, sans détailler séparément les plages de visite des deux journées.",
+      "why_it_matters": "Livres, peinture, bois et créations parfumées se retrouvaient dans un même lieu. Les visiteurs pouvaient ainsi découvrir des démarches de fabrication très différentes.",
+      "reader_question": "Avez-vous découvert l’un de ces créateurs pendant le marché du Clos des Rûynes ?",
       "seo_title": "Marché de Noël du Clos des Rûynes à Nyons",
-      "meta_description": "Marché de Noël du Clos des Rûynes : Du samedi 28 novembre 2026 de 10h00 au dimanche 29 novembre 2026 à 18h00. Clos des Rûynes",
-      "intro": "Marché de Noël du Clos des Rûynes : rendez-vous à Nyons du 28 novembre 2026 au 29 novembre 2026. Un marché de Noël chaleureux et créatif au cœur de Nyons ! Claire et Vincent Boutonnet vous invitent au Clos des Rûynes pour un marché de Noël placé sous le signe de la création, de l'artisanat et des belles découvertes.",
-      "story": "Un marché de Noël chaleureux et créatif au cœur de Nyons ! Claire et Vincent Boutonnet vous invitent au",
-      "why_it_matters": "Ces rendez-vous de fin d’année permettent de découvrir les propositions des exposants et des organisateurs locaux. Le programme distingue les animations, les stands et leurs horaires : gardez ces repères pour organiser votre passage.",
-      "practical": "Du samedi 28 novembre 2026 de 10h00 au dimanche 29 novembre 2026 à 18h00, Clos des Rûynes, 56 avenue Paul Laurens - 26110 NYONS. Renseignements : brigitte.albero@free.fr.",
-      "reader_question": "Pour les fêtes, cherchez-vous plutôt un cadeau d’artisan ou une spécialité gourmande ?",
-      "_fallback": true,
-      "verified_at": "2026-11-27"
+      "meta_description": "Le Clos des Rûynes accueillait un marché de créateurs les 28 et 29 novembre. Claire et Vincent Boutonnet ouvraient ce rendez-vous au 56, avenue…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 28 et dimanche 29 novembre 2026. Début annoncé samedi à 10 h ; fin dimanche à 18 h. Clos des Rûynes. 56 avenue Paul Laurens - 26110 NYONS."
     },
     "practical": {
-      "date_time": "Du samedi 28 novembre 2026 de 10h00 au dimanche 29 novembre 2026 à 18h00",
+      "date_time": "Samedi 28 et dimanche 29 novembre 2026. Début annoncé samedi à 10 h ; fin dimanche à 18 h.",
       "location_name": "Clos des Rûynes",
       "address": "56 avenue Paul Laurens - 26110 NYONS",
       "phone": "",
       "email": "brigitte.albero@free.fr",
       "website": ""
     },
-    "generated_at": "2026-11-29T15:37:01.757372+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-14f784652c5db9f0",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/george-sand-contemporaine/": {
     "hash": "070802c4ae545881848ab630d5c6bf36b4592cfc779b2a717649fd2dbf2a2ac8",
@@ -15022,29 +15000,27 @@
       "url": "https://www.nyons.com/agenda/george-sand-contemporaine/"
     },
     "editorial": {
+      "intro": "Des textes de George Sand et des pièces pour piano formaient le programme du 29 novembre dans la salle de l’ancien Tribunal. Brigitte Albero assurait les lectures et Jasper van Berkel la partie musicale.",
+      "story": "L’association Lire écrire créer – Voies d’émancipation annonçait ce spectacle de 16 h 30 à 18 h 30. La proposition rapprochait des passages de l’écrivaine et des compositions de son époque, pour faire dialoguer littérature et musique. Elle invitait à retrouver son univers au fil des voix et des notes, plutôt que dans le format d’une conférence biographique. Les informations publiées renvoyaient aux Éditions Chemins de Liberté pour en savoir davantage sur ce rendez-vous.",
+      "why_it_matters": "L’alternance de lecture et de piano permettait de découvrir les textes dans une forme scénique, avec une place donnée à l’écoute musicale.",
+      "reader_question": "Avez-vous déjà découvert une œuvre littéraire à travers une lecture accompagnée au piano ?",
       "seo_title": "George Sand contemporaine à Nyons",
-      "meta_description": "George Sand contemporaine : Dimanche 29 novembre 2026 de 16h30 à 18h30. Salle de l'ancien tribunal, place Jacques Martin Deydier - 26110 NYONS",
-      "intro": "George Sand contemporaine : rendez-vous à Nyons le 29 novembre 2026. George Sand, entre les mots et les notes… Et si, le temps d’un spectacle, nous entrions dans l’univers de George Sand ? Une femme libre, passionnée, audacieuse, dont les mots résonnent encore aujourd’hui.",
-      "story": "George Sand, entre les mots et les notes… Et si, le temps d’un spectacle, nous entrions dans l’univers de George Sand ? Une femme libre, passionnée, audacieuse, dont les mots résonnent encore aujourd’hui. Au fil de lectures choisies et d’œuvres pour piano de son époque, littérature et musique se répondent, faisant revivre toute la sensibilité, les élans et les passions du XIXe siècle. Piano : Jasper van Berkel Lecture : Brigitte Albero Évènement organisé par l’association Lire écrire créer – Voies d’émancipation",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Dimanche 29 novembre 2026 de 16h30 à 18h30, Salle de l'ancien tribunal, place Jacques Martin Deydier - 26110 NYONS. Renseignements : brigitte.albero@free.fr.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-27"
+      "meta_description": "Des textes de George Sand et des pièces pour piano formaient le programme du 29 novembre dans la salle de l’ancien Tribunal. Brigitte Albero assurait les…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Dimanche 29 novembre 2026 de 16h30 à 18h30. Salle de l’ancien Tribunal. Place Jacques Martin Deydier, 26110 Nyons."
     },
     "practical": {
       "date_time": "Dimanche 29 novembre 2026 de 16h30 à 18h30",
-      "location_name": "",
-      "address": "Salle de l'ancien tribunal, place Jacques Martin Deydier - 26110 NYONS",
+      "location_name": "Salle de l’ancien Tribunal",
+      "address": "Place Jacques Martin Deydier, 26110 Nyons",
       "phone": "",
       "email": "brigitte.albero@free.fr",
       "website": "https://www.editionscheminsdeliberte.fr/"
     },
-    "generated_at": "2026-11-29T15:37:01.757997+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-a14561785a632714",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/karaoke-de-noel/": {
     "hash": "f540c785164bfe9816e6b10bef644e99c94b29d3dcaf82338c9842d11c7133c6",
@@ -15800,15 +15776,15 @@
       "url": "https://www.nyons.com/agenda/cueillette-solidaire-des-olives-de-nyons-4/"
     },
     "editorial": {
+      "intro": "La matinée du 28 novembre clôturait la série de cueillettes solidaires dans les oliveraies communales. Le rendez-vous des bénévoles était fixé à 7 h 30 au Centre technique municipal.",
+      "story": "La Ville mobilisait les habitants et plusieurs associations pour récolter les olives de Nyons. Les quatre dates annoncées étaient les 7, 14, 21 et 28 novembre. Le produit de la vente de l’huile doit soutenir une association nyonsaise, avec une remise prévue pendant la Fête de l’Olive piquée. L’organisation associait notamment Lions Club, Rotary, Jardins Nyonsais Familiaux, Carrefour des habitants, Syndicat de l’Olive, Comité des fêtes et Confrérie des Chevaliers de l’Olivier. Café et croissants étaient prévus au départ, avant la cueillette. Les inscriptions passaient par l’accueil de la mairie.",
+      "why_it_matters": "Le geste agricole avait une destination solidaire : la récolte des arbres communaux devait devenir une ressource pour la vie associative locale.",
+      "reader_question": "Avez-vous participé à l’une des cueillettes communales de novembre ?",
       "seo_title": "Cueillette solidaire des olives de Nyons",
-      "meta_description": "Cueillette solidaire des olives de Nyons : Samedi 28 novembre 2026 de 07h30 à 12h00. Centre Technique Municipal",
-      "intro": "Cueillette solidaire des olives de Nyons : rendez-vous à Nyons le 28 novembre 2026. Organisée par la municipalité avec le concours d’associations locales et de tous les bénévoles désireux de contribuer à une œuvre sociale.",
-      "story": "Cueillette solidaire des olives de Nyons organisée par la municipalité avec le concours d’associations locales et de tous les bénévoles désireux de contribuer à une œuvre sociale. La Mairie organise une cueillette des oliveraies communales, avec le concours du Lions’club, du Rotary club, de l’association des Jardins Nyonsais Familiaux, du Carrefour des Habitants du nyonsais, du Syndicat de l’Olive, du Comité des Fêtes et des Loisirs, de la Confrérie des Chevaliers de l’Olivier et de tous les bénévoles désireux de contribuer à une œuvre sociale les samedis 7, 14, 21 et 28 novembre ! Une journée conviviale entre collègues, amis, en famille… pour cueillir les olives de notre commune ! Cette nouvelle édition des « cueillettes solidaires des olives de Nyons » permettra de soutenir une association nyonsaise. Les bénéfices de la vente des olives (sous forme d’huile) seront reversés à l’association à l’occasion de la Fête de l’Olive Piquée. Rendez-vous pour cette journée de plein air dans un esprit solidaire, au",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Samedi 28 novembre 2026 de 07h30 à 12h00, Centre Technique Municipal, 66 avenue Frédéric Mistral - 26110 NYONS. Renseignements : 04 75 26 50 00 ou r.viarsac@nyons.com.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-26"
+      "meta_description": "La matinée du 28 novembre clôturait la série de cueillettes solidaires dans les oliveraies communales. Le rendez-vous des bénévoles était fixé à 7 h 30 au…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Samedi 28 novembre 2026 de 07h30 à 12h00. Centre Technique Municipal. 66 avenue Frédéric Mistral - 26110 NYONS. Rendez-vous du 28 novembre terminé. Accueil à 7 h 30 au 66, avenue Frédéric-Mistral ; fin annoncée à midi."
     },
     "practical": {
       "date_time": "Samedi 28 novembre 2026 de 07h30 à 12h00",
@@ -15818,11 +15794,9 @@
       "email": "r.viarsac@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-11-28T15:35:17.173669+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-d410124b9fa19809",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/le-planning-cest-aussi-notre-histoire/": {
     "hash": "e558211e65c31e0e78d5d26ea128ddea8c75277d69adfebd6d390003a7e32035",
@@ -15878,29 +15852,27 @@
       "url": "https://www.nyons.com/agenda/la-maison-des-femmes/"
     },
     "editorial": {
+      "intro": "Une projection suivie d’un échange était annoncée le 29 novembre à l’Arlequin autour de « La Maison des femmes ». La séance de 19 h s’inscrivait dans la semaine anniversaire du Planning familial de Nyons.",
+      "story": "Le film présenté aborde l’accueil des femmes victimes de violences au sein d’un centre réunissant plusieurs professions. L’histoire de la Maison des femmes de Saint-Denis servait de point de départ à la présentation municipale. Après la projection, un échange avec la salle était prévu en présence d’Alice Bourgault ; le programme de la semaine mentionnait aussi Coline Cluzel, toutes deux en lien avec la Maison des femmes de Grenoble. La CCBDP était partenaire de cette soirée.",
+      "why_it_matters": "La rencontre associait la projection à une discussion avec des médecins. Il s’agissait d’aborder les questions d’accueil et d’accompagnement soulevées par le film.",
+      "reader_question": "Avez-vous assisté à l’échange organisé après cette projection à Nyons ?",
       "seo_title": "La Maison des femmes à Nyons",
-      "meta_description": "La Maison des femmes : Dimanche 29 novembre 2026 de 19h00 à 22h00. ",
-      "intro": "La Maison des femmes : rendez-vous à Nyons le 29 novembre 2026. Projection",
-      "story": "Projection de « La maison des femmes », film de Mélissa Collet (2025) au cinéma l’Arlequin, en collaboration avec la CCBDP, suivi d’échanges avec la salle en présence d’Alice Bourgault, jeune médecin, en lien avec la Maison des femme de Grenoble. Le récit se déroule dans un centre unique qui rassemble une équipe pluridisciplinaire pour prendre en charge les femmes victimes de violences. Histoire inspirée de la vraie histoire de la Maison des femmes de Saint-Denis. 2026-11_70-50Ans_Depliant-A4_Internet-1 [PDF] — 1 Mo",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Dimanche 29 novembre 2026 de 19h00 à 22h00. Renseignements : 04 75 26 43 26 ou secretariatnyons@leplanningfamilial26.org.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-29"
+      "meta_description": "Une projection suivie d’un échange était annoncée le 29 novembre à l’Arlequin autour de « La Maison des femmes ». La séance de 19 h s’inscrivait dans la…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Dimanche 29 novembre 2026 de 19h00 à 22h00. Cinéma l’Arlequin. 28 place de la Libération, 26110 Nyons. Soirée du 29 novembre terminée. Début à 19 h ; tarif habituel du cinéma selon le programme."
     },
     "practical": {
       "date_time": "Dimanche 29 novembre 2026 de 19h00 à 22h00",
-      "location_name": "",
-      "address": "",
+      "location_name": "Cinéma l’Arlequin",
+      "address": "28 place de la Libération, 26110 Nyons",
       "phone": "0475264326",
       "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-11-29T15:37:02.916103+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-ccf07fcab87d11be",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/sur-les-traces-de-madeleine-pelletier/": {
     "hash": "1dcfabe9f70b80b175f9b134723615da9523e66c74c46b34a9ac68e23a779e25",
@@ -15917,29 +15889,27 @@
       "url": "https://www.nyons.com/agenda/sur-les-traces-de-madeleine-pelletier/"
     },
     "editorial": {
+      "intro": "Ce lundi 30 novembre à 19 h, la salle de l’ancien Tribunal accueille « Sur les traces de Madeleine Pelletier ». La projection du docu-fiction de Florence Dorrer-Sitoleux sera suivie d’une discussion.",
+      "story": "Le film, daté de 2020 dans le programme, revient sur le parcours d’une médecin engagée dans les luttes féministes du début du XXe siècle. Il aborde ses combats pour la contraception, l’avortement, le vote des femmes et la liberté de mener sa vie en dehors du modèle familial traditionnel. La soirée fait partie des rendez-vous organisés autour des cinquante ans du Planning familial de Nyons. L’accueil se situe au rez-de-chaussée du 4, place Jacques-Martin-Deydier ; l’entrée est annoncée libre dans le programme.",
+      "why_it_matters": "Le docu-fiction propose d’aborder cette militante par un récit filmé, avant de prolonger les questions historiques avec la salle.",
+      "reader_question": "Connaissiez-vous le parcours de Madeleine Pelletier avant cette projection ?",
       "seo_title": "Sur les traces de Madeleine Pelletier à Nyons",
-      "meta_description": "Sur les traces de Madeleine Pelletier : Lundi 30 novembre 2026 de 19h00 à 22h00. Salle de l'ancien tribunal",
-      "intro": "Sur les traces de Madeleine Pelletier : rendez-vous à Nyons le 30 novembre 2026. Projection",
-      "story": "Projection du docu-fiction « Sur les traces de Madeleine Pelletier » de Florence Dorrer-Sitoleux (2020). Ce film retrace la vie extraordinaire de Madeleine Pelletier, première femme interne en psychiatrie en 1903. Engagée dans tous les combats pour les femmes : droit de vote, droit à l’avortement et à la contraception, liberté sexuelle, refus de l’organisation familiale traditionnelle, elle termine sa vie misérablement, enfermée dans un asile par les pouvoirs publics. Elle était sans doute née trop tôt. 2026-11_70-50Ans_Depliant-A4_Internet-2 [PDF] — 1 Mo",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Lundi 30 novembre 2026 de 19h00 à 22h00, Salle de l'ancien tribunal, 4 place Jacques Martin Deydier. Renseignements : 04 75 26 43 26 ou secretariatnyons@leplanningfamilial26.org.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-29"
+      "meta_description": "Ce lundi 30 novembre à 19 h, la salle de l’ancien Tribunal accueille « Sur les traces de Madeleine Pelletier ». La projection du docu-fiction de Florence…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Lundi 30 novembre 2026 de 19h00 à 22h00. Salle de l’ancien Tribunal — rez-de-chaussée. 4 place Jacques Martin Deydier, 26110 Nyons. Projection à 19 h, suivie d’échanges. Entrée libre. Salle de l’ancien Tribunal, au rez-de-chaussée."
     },
     "practical": {
       "date_time": "Lundi 30 novembre 2026 de 19h00 à 22h00",
-      "location_name": "Salle de l'ancien tribunal",
-      "address": "4 place Jacques Martin Deydier",
+      "location_name": "Salle de l’ancien Tribunal — rez-de-chaussée",
+      "address": "4 place Jacques Martin Deydier, 26110 Nyons",
       "phone": "0475264326",
       "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-11-30T07:01:02.880633+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-8515a1eb322e1a8b",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/50-ans-de-planning-familial/": {
     "hash": "b5784485787ae132b3f23b99dcbcfa0196653f89d9e39b4a3179a8986f91bcb6",
@@ -15956,29 +15926,27 @@
       "url": "https://www.nyons.com/agenda/50-ans-de-planning-familial/"
     },
     "editorial": {
+      "intro": "Le Planning familial de Nyons ouvre ses locaux le mercredi 2 décembre, de 13 h à 17 h. Une occasion de rencontrer l’équipe pendant la semaine qui célèbre les cinquante ans de l’association locale.",
+      "story": "Comment fonctionne le Planning et à qui s’adressent ses permanences ? L’équipe présentera ses activités et pourra expliquer les possibilités d’accueil, de consultation et d’accompagnement. Les échanges porteront notamment sur la gynécologie, les demandes d’IVG, le dépistage des infections sexuellement transmissibles et l’éducation à la vie affective et sexuelle. Des peintures de Camille Lévy consacrées à l’intimité féminine accompagneront cette journée. Le programme situe l’accueil au premier étage du 4, place Jacques-Martin-Deydier.",
+      "why_it_matters": "Les portes ouvertes permettent de faire connaissance avec l’équipe et de comprendre ses missions. Elles constituent un rendez-vous différent d’une consultation médicale individuelle.",
+      "reader_question": "Qu’aimeriez-vous demander à l’équipe sur l’accueil proposé à Nyons ?",
       "seo_title": "50 ans de Planning Familial à Nyons",
-      "meta_description": "50 ans de Planning Familial : Mercredi 02 décembre 2026 de 13h00 à 17h00. 4 Place Jacques Martin Deydier",
-      "intro": "50 ans de Planning Familial : rendez-vous à Nyons le 2 décembre 2026. Journée portes ouvertes",
-      "story": "L’équipe, du Planning Familial de Nyons, sera là pour vous accueillir et répondre à vos questions sur le fonctionnement de l’association, sur les missions d’un centre de santé sexuelle, tels que les rendez-vous gynécologiques, les demandes d’IVG, les dépistages des Infections Sexuellement Transmissibles, les interventions en Éducation à la Vie Affective, Relationnelle et Sexuelle… Exposition de tableaux de Camille Lévy, en lien avec les femmes. 2026-11_70-50Ans_Depliant-A4_Internet-3 [PDF] — 1 Mo",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Mercredi 02 décembre 2026 de 13h00 à 17h00, 4 Place Jacques Martin Deydier. Renseignements : 04 75 26 43 26 ou secretariatnyons@leplanningfamilial26.org.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-29"
+      "meta_description": "Le Planning familial de Nyons ouvre ses locaux le mercredi 2 décembre, de 13 h à 17 h. Une occasion de rencontrer l’équipe pendant la semaine qui célèbre…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Mercredi 02 décembre 2026 de 13h00 à 17h00. Planning familial de Nyons — 1er étage. 4 place Jacques Martin Deydier, 26110 Nyons."
     },
     "practical": {
       "date_time": "Mercredi 02 décembre 2026 de 13h00 à 17h00",
-      "location_name": "",
-      "address": "4 Place Jacques Martin Deydier",
+      "location_name": "Planning familial de Nyons — 1er étage",
+      "address": "4 place Jacques Martin Deydier, 26110 Nyons",
       "phone": "0475264326",
       "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-11-30T07:01:02.880853+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-42cc9c9de4422e99",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/le-combat-continue-50-ans-de-planning-familial-a-nyons/": {
     "hash": "6c474bc104c27a26c29201239eb6d1947f3f1f4fe9787034d7b430ab692044f0",
@@ -15995,29 +15963,27 @@
       "url": "https://www.nyons.com/agenda/le-combat-continue-50-ans-de-planning-familial-a-nyons/"
     },
     "editorial": {
+      "intro": "Le jeudi 3 décembre, une soirée revient sur un demi-siècle de Planning familial à Nyons. Le documentaire de Catherine Benzoni et Jean Franco sera projeté à 19 h, salle Coline-Serreau à la Maison de Pays.",
+      "story": "« Le combat continue… 50 ans de Planning Familial à Nyons » suit l’histoire de l’association, des premières militantes à l’équipe actuelle. Une discussion avec le public prolongera le film. Sarah Durocher, présidente nationale du mouvement, est annoncée à cette clôture de la semaine anniversaire. La soirée comprend aussi une intervention musicale de l’ensemble vocal féminin Monalisa et un apéritif proposé aux participants.",
+      "why_it_matters": "Le documentaire donne un ancrage local à cette histoire associative. Les échanges après la projection permettront de revenir sur ses missions et sur les parcours évoqués à l’écran.",
+      "reader_question": "Quel souvenir de l’histoire du Planning familial à Nyons aimeriez-vous retrouver dans ce film ?",
       "seo_title": "Le combat continue… 50 ans de Planning Familial à Nyons",
-      "meta_description": "Le combat continue… 50 ans de Planning Familial à Nyons : Jeudi 03 décembre 2026 de 19h00 à 23h00. ",
-      "intro": "Le combat continue… 50 ans de Planning Familial à Nyons : rendez-vous à Nyons le 3 décembre 2026. Soirée de clôture en présence de la Présidente Nationale du Planning Sarah Durocher",
-      "story": "Projection du documentaire, sur le Planning de Nyons : « Le combat continue… 50 ans de Planning Familial à Nyons ». Réalisé par Catherine Benzoni et Jean Franco, suivi d’échanges avec la salle. Intervention de la Présidente Nationale du Planning et conclusion en chansons avec l’Ensemble Vocal Féminin Monalisa. Apéritif convivial offert aux participant·es. 2026-11_70-50Ans_Depliant-A4_Internet-4 [PDF] — 1 Mo",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Jeudi 03 décembre 2026 de 19h00 à 23h00. Renseignements : 04 75 26 43 26 ou secretariatnyons@leplanningfamilial26.org.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Le jeudi 3 décembre, une soirée revient sur un demi-siècle de Planning familial à Nyons. Le documentaire de Catherine Benzoni et Jean Franco sera projeté à…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Jeudi 03 décembre 2026 de 19h00 à 23h00. Maison de Pays — salle Coline Serreau. Nyons, 26110."
     },
     "practical": {
       "date_time": "Jeudi 03 décembre 2026 de 19h00 à 23h00",
-      "location_name": "",
-      "address": "",
+      "location_name": "Maison de Pays — salle Coline Serreau",
+      "address": "Nyons, 26110",
       "phone": "0475264326",
       "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-11-30T07:01:03.352182+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-4d7fa7c09b76da94",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/vente-de-noel-de-la-paroisse-et-du-vestiaire/": {
     "hash": "77a78b8d7b6185dad5619c0c2a879f611b1dee1c3ec22cb493eee53f1cd44278",
@@ -16227,15 +16193,15 @@
       "url": "https://www.nyons.com/agenda/cine-gouter-de-noel/"
     },
     "editorial": {
+      "intro": "Le lundi 21 décembre, l’Arlequin propose de commencer l’après-midi par un goûter à 16 h 30, avant la séance de 17 h. Le film annoncé est « Le Noël d’Ernest et Célestine ».",
+      "story": "Les deux personnages préparent les fêtes à leur manière, entre recettes, recherche de cadeaux et spectacle sur la glace. Le programme réunit ainsi une animation autour du goûter et une projection de cinéma, dans le cadre de Nyons en Fêtes avec la Ville. L’ensemble est annoncé à 5 €, sur réservation auprès de l’Arlequin. La plage horaire publiée va de 16 h 30 à 18 h 15 : elle comprend l’accueil autour du goûter, et ne correspond pas à l’heure de début du film.",
+      "why_it_matters": "Les familles doivent distinguer les deux rendez-vous : 16 h 30 pour le goûter, 17 h pour la projection. Réserver au cinéma permet de préparer sa venue avec ce déroulement en tête.",
+      "reader_question": "Vous retrouvez Ernest et Célestine au cinéma ou les connaissez-vous d’abord par leurs albums ?",
       "seo_title": "Ciné-goûter de Noël à Nyons",
-      "meta_description": "Ciné-goûter de Noël : Lundi 21 décembre 2026 de 16h30 à 18h15. Cinéma l'Arlequin",
-      "intro": "Ciné-goûter de Noël : rendez-vous à Nyons le 21 décembre 2026. Projection du film d'animation \"Le Noël d'Ernest et Célestine\".",
-      "story": "Ciné-goûter de Noël en partenariat avec la Ville de Nyons dans le cadre de « Nyons en Fêtes ». Projection du film d’animation « Le Noël d’Ernest et Célestine » d’Aurélie Raphaël, au cinéma l’Arlequin, 17h. Goûter à 16h30. Réservation au cinéma. Tarif : 5€ Synopsis La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse ! Téléchargez le programme 2026 de \"Nyons en Fêtes\"",
-      "why_it_matters": "Ces rendez-vous de fin d’année permettent de découvrir les propositions des exposants et des organisateurs locaux. Le programme distingue les animations, les stands et leurs horaires : gardez ces repères pour organiser votre passage.",
-      "practical": "Lundi 21 décembre 2026 de 16h30 à 18h15, Cinéma l'Arlequin, 28 place de la Libération - 26110 NYONS. Renseignements : 04 75 26 01 41 ou l.flouret@nyons.com.",
-      "reader_question": "Pour les fêtes, cherchez-vous plutôt un cadeau d’artisan ou une spécialité gourmande ?",
-      "_fallback": true,
-      "verified_at": "2026-11-30"
+      "meta_description": "Le lundi 21 décembre, l’Arlequin propose de commencer l’après-midi par un goûter à 16 h 30, avant la séance de 17 h. Le film annoncé est « Le Noël d’Ernest…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "Lundi 21 décembre 2026 de 16h30 à 18h15. Cinéma l'Arlequin. 28 place de la Libération - 26110 NYONS. Goûter à 16 h 30 ; projection à 17 h. Tarif annoncé : 5 €. Réservation auprès du cinéma au 04 75 26 01 41."
     },
     "practical": {
       "date_time": "Lundi 21 décembre 2026 de 16h30 à 18h15",
@@ -16245,11 +16211,9 @@
       "email": "l.flouret@nyons.com",
       "website": "https://www.cinema-arlequin.fr/#home"
     },
-    "generated_at": "2026-11-30T07:01:24.291464+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-207095492dd8b8cf",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   },
   "https://www.nyons.com/agenda/movember-du-basket-club-nyons/": {
     "hash": "155dd72d911f33c058e405e6a990249fff946e4459ffab1e7cc0fa8fad1b0d09",
@@ -16266,28 +16230,26 @@
       "url": "https://www.nyons.com/agenda/movember-du-basket-club-nyons/"
     },
     "editorial": {
+      "intro": "Quatre matchs et plusieurs animations composaient le week-end Movember du Basket Club Nyons, les 28 et 29 novembre. Le rendez-vous se tenait à la Maison des sports Jean-Monpeyssen pour soutenir la sensibilisation aux cancers masculins.",
+      "story": "Le samedi, les U11 garçons recevaient Tarascon à 14 h, avant une initiation à la danse en ligne proposée par Nyons O’Line à 17 h. Les U18 garçons affrontaient ensuite Pernes-les-Fontaines à 18 h. Le dimanche, les U15 garçons jouaient contre Orange à 13 h ; une animation Movember était annoncée à 14 h 30, puis les seniors filles recevaient Carpentras à 15 h. Une tombola et des ventes de pin’s, de porte-clés et de produits de buvette accompagnaient les matchs. L’organisation prévoyait de reverser une partie des bénéfices à une association de lutte contre les cancers masculins.",
+      "why_it_matters": "Le programme associait les rencontres du club à une action de sensibilisation. Les stands et la tombola permettaient aussi de participer au soutien annoncé par les organisateurs.",
+      "reader_question": "Étiez-vous dans les tribunes pour l’un des quatre matchs de ce week-end solidaire ?",
       "seo_title": "« Movember » du Basket Club Nyons",
-      "meta_description": "« Movember » du Basket Club Nyons : Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00. Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00",
-      "intro": "« Movember » du Basket Club Nyons : rendez-vous à Nyons du 28 novembre 2026 au 29 novembre 2026. Le Basket Club Nyons se mobilise durant tout le week-end des 28 &",
-      "story": "Le Basket Club Nyons se mobilise durant tout le week-end des 28 & 29 Novembre 2026 pour soutenir le « MOVEMBER » (Novembre bleu) et sensibiliser à la cause des cancers masculins. Durant le week-end se dérouleront quatre matchs, des animations, démonstration de danse en ligne, tombola et vente de pin’s et porte-clés aux couleurs de la bonne cause dont une partie des bénéfices sera reversée à une association de lutte contre les cancers masculins. Au programme : Samedi 28 Novembre 2026 14h00 – MATCH : Les U11 Garçons recevront TARASCON. 17h00 – ANIMATION : Démonstration & initiation de danse en ligne par l’association Nyonsaise – NYONS O’LINE. 18h00 – MATCH : Les U18 Garçons recevront PERNES-LES-FONTAINES Dimanche 29 Novembre 2026 13h00 – MATCH : Les U15 Garçons recevront ORANGE. 14h30 – ANIMATION : Surprise MOVEMBER. 15h00 – MATCH : Les Seniors Filles recevront CARPENTRAS Tout au long de ces deux journées, vous pourrez vous restaurer et vous désaltérer au coin – buvette & restauration – qui vous proposera des menus (hot-dogs / boissons / sucreries) dont une partie des bénéfices sera également reversée à la lutte contre les cancers.",
-      "why_it_matters": "Ce tournoi annonce une formule 3×3 ouverte à tous. Le Basket Club précise la participation minimale et le soutien au Téléthon : contactez-le pour composer ou inscrire votre équipe.",
-      "practical": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00, Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00, Maison des sports Jean Monpeyssen - 26110 NYONS. Renseignements : 06 71 00 47 62 ou communications.nyonsbc@gmail.com.",
-      "reader_question": "Avec qui formeriez-vous votre équipe pour un tournoi de basket 3×3 ?",
-      "_fallback": true,
-      "verified_at": "2026-11-27"
+      "meta_description": "Quatre matchs et plusieurs animations composaient le week-end Movember du Basket Club Nyons, les 28 et 29 novembre. Le rendez-vous se tenait à la Maison des…",
+      "verified_at": "2026-11-30",
+      "_reviewed": "rewrite24-2026-11-30",
+      "practical": "28 novembre 2026 : matchs à 14 h et 18 h, danse à 17 h. 29 novembre : matchs à 13 h et 15 h, animation à 14 h 30. Maison des sports Jean Monpeyssen. Maison des sports Jean Monpeyssen, 26110 Nyons."
     },
     "practical": {
-      "date_time": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00",
-      "location_name": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00",
-      "address": "Maison des sports Jean Monpeyssen - 26110 NYONS",
+      "date_time": "28 novembre 2026 : matchs à 14 h et 18 h, danse à 17 h. 29 novembre : matchs à 13 h et 15 h, animation à 14 h 30.",
+      "location_name": "Maison des sports Jean Monpeyssen",
+      "address": "Maison des sports Jean Monpeyssen, 26110 Nyons",
       "phone": "0671004762",
       "email": "communications.nyonsbc@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-11-29T15:37:01.757721+00:00",
-    "model": "gpt-5.6-terra",
-    "prompt_version": 10,
-    "anecdote_id": "topic-7c47d386a60533dd",
-    "anecdote_assignment_version": 101
+    "generated_at": "2026-11-30T07:35:39.228637+00:00",
+    "model": "editorial-review",
+    "prompt_version": 10
   }
 }

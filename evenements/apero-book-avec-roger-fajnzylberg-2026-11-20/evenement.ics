@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:apero-book-avec-roger-fajnzylberg-2026-11-20@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:apero-book-avec-roger-fajnzylberg-2026-11-20-20261120@agenda.vivreanyon
+ s.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261120T180000
 DTEND;TZID=Europe/Paris:20261120T200000
 SUMMARY:Apéro Book avec Roger Fajnzylberg
-DESCRIPTION:Une rencontre exceptionnelle autour de la mémoire\, de l'histoire familiale et de la transmission.\nhttps://agenda.vivreanyons.fr/evenements/apero-book-avec-roger-fajnzylberg-2026-11-20/
 LOCATION:Librairie de l'olivier — 8 place de la Libération
-URL:https://agenda.vivreanyons.fr/evenements/apero-book-avec-roger-fajnzylberg-2026-11-20/
+DESCRIPTION:Le 20 novembre\, la Librairie de l’Olivier annonçait une ren
+ contre avec Roger Fajnzylberg autour de « Ce que j’ai vu à Auschwitz 
+ ». Cette fiche conserve les repères de cette soirée consacrée à la tr
+ ansmission du témoignage de son père.\nVendredi 20 novembre 2026 de 18h0
+ 0 à 20h00
+URL:https://agenda.vivreanyons.fr/evenements/apero-book-avec-roger-fajnzylb
+ erg-2026-11-20/
 END:VEVENT
 END:VCALENDAR
