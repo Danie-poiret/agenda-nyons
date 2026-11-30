@@ -2440,7 +2440,7 @@
             "time": "17:00",
             "version": "Version non précisée dans le programme"
           },
-          {
+{
             "date": "2026-10-25",
             "time": "17:15",
             "version": "Version non précisée dans le programme"
@@ -6547,7 +6547,7 @@
       "title": "Le Planning c’est aussi notre histoire",
       "start_date": "2026-11-28",
       "end_date": "2026-12-03",
-      "summary": "Exposition",
+      "summary": "À Nyons, l’Espace Roumanille accueille une exposition consacrée au parcours du Planning familial. Du 28 novembre au 3 décembre 2026, des affiches permettent de suivre son histoire, depuis ses débuts en 1956 jusqu’aux mobilisations actuelles.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -6564,7 +6564,9 @@
       "page_url": "https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/",
       "start_time": "13:00",
       "end_time": "14:00",
-      "date_label": "Du samedi 28 novembre 2026 de 13h00 au jeudi 03 décembre 2026 à 14h00"
+      "date_label": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
+      "location": "Espace Roumanille",
+      "address": "26110 Nyons"
     },
     {
       "title": "Marché de Noël du Clos des Rûynes",

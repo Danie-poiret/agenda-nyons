@@ -1,16 +1,59 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
-METHOD:PUBLISH
 BEGIN:VEVENT
-UID:le-planning-cest-aussi-notre-histoire-2026-11-28@agenda.vivreanyons.fr
-DTSTAMP:20261129T153717Z
-DTSTART;TZID=Europe/Paris:20261128T130000
+UID:planning-20261128@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261128T160000
+DTEND;TZID=Europe/Paris:20261128T183000
+SUMMARY:Exposition - Le Planning c’est aussi notre histoire
+LOCATION:Espace Roumanille - 26110 Nyons
+URL:https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:planning-20261129@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261129T100000
+DTEND;TZID=Europe/Paris:20261129T140000
+SUMMARY:Exposition - Le Planning c’est aussi notre histoire
+LOCATION:Espace Roumanille - 26110 Nyons
+URL:https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:planning-20261130@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261130T160000
+DTEND;TZID=Europe/Paris:20261130T183000
+SUMMARY:Exposition - Le Planning c’est aussi notre histoire
+LOCATION:Espace Roumanille - 26110 Nyons
+URL:https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:planning-20261201@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261201T160000
+DTEND;TZID=Europe/Paris:20261201T183000
+SUMMARY:Exposition - Le Planning c’est aussi notre histoire
+LOCATION:Espace Roumanille - 26110 Nyons
+URL:https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:planning-20261202@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261202T160000
+DTEND;TZID=Europe/Paris:20261202T183000
+SUMMARY:Exposition - Le Planning c’est aussi notre histoire
+LOCATION:Espace Roumanille - 26110 Nyons
+URL:https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:planning-20261203@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261203T100000
 DTEND;TZID=Europe/Paris:20261203T140000
-SUMMARY:Le Planning c’est aussi notre histoire
-DESCRIPTION:Exposition\nhttps://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
-LOCATION:
+SUMMARY:Exposition - Le Planning c’est aussi notre histoire
+LOCATION:Espace Roumanille - 26110 Nyons
 URL:https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/
 END:VEVENT
 END:VCALENDAR

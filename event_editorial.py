@@ -1,5 +1,6 @@
 """Present official event details without a paid generation service."""
 import re
+from event_review import reviewed_editorial
 
 
 def clean(value):
@@ -61,6 +62,9 @@ def practical_text(practical, when):
 
 
 def local_editorial(event, detail_text, practical, when):
+    reviewed = reviewed_editorial(event)
+    if reviewed is not None:
+        return reviewed
     title = clean(event["title"])
     summary = clean_source_text(event.get("summary", ""))
     description = event_description(event, detail_text, practical)

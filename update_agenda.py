@@ -29,6 +29,7 @@ from cinema_agenda import merge_cinema_events, generate_cinema_pages, paris_toda
 from rollover_pages import install_live_agenda
 from event_editorial import clean_source_text, local_editorial, render_event_story
 from event_cache import preferred_event_entries
+from event_review import reviewed_editorial, reviewed_practical, reviewed_calendar, reviewed_sessions, PROGRAMME_URL
 
 try:
     from openai import OpenAI
@@ -492,6 +493,9 @@ def ics_escape(value: str) -> str:
 
 
 def event_calendar_ics(event, practical) -> str:
+    reviewed = reviewed_calendar(event)
+    if reviewed is not None:
+        return reviewed
     """Construit un fichier calendrier universel (Apple, Google, Outlook)."""
     start_day = parse_iso(event["start_date"])
     end_day = parse_iso(event["end_date"])
@@ -1540,6 +1544,8 @@ def corrected_website_for_display(practical, detail_text):
 
 
 def render_event_page(event, editorial, related_events=None, practical=None):
+    editorial = reviewed_editorial(event) or editorial
+    practical = reviewed_practical(event, practical)
     related_events = related_events or []
     practical = practical or {}
     story_title, why_title = event_section_titles(event)
@@ -1637,6 +1643,14 @@ def render_event_page(event, editorial, related_events=None, practical=None):
     event_location_ld = build_event_location_ld(practical)
     if event_location_ld:
         event_ld["location"] = event_location_ld
+    sessions = reviewed_sessions(event)
+    if sessions:
+        event_ld['eventSchedule'] = [
+            {'@type': 'Schedule', 'startDate': day.isoformat(), 'endDate': day.isoformat(),
+             'startTime': start + ':00', 'endTime': end + ':00', 'scheduleTimezone': 'Europe/Paris'}
+            for day, start, end in sessions]
+        source_html += (f' · <a href="{esc(PROGRAMME_URL)}" target="_blank" rel="noopener noreferrer">'
+                        'Programme du Planning familial — horaires de visite (PDF)</a>')
     breadcrumb_ld = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -1748,6 +1762,7 @@ def generate_event_pages(events):
         detail_data = get_event_detail(session, event, detail_cache)
         detail = detail_data.get("text", "")
         practical = detail_data.get("practical") or {}
+        practical = reviewed_practical(event, practical)
         event = dict(event, summary=clean_source_text(event.get("summary", "")))
         digest = event_hash(event)
         cached = event_cache.get(event["url"], {})
@@ -1766,7 +1781,11 @@ def generate_event_pages(events):
             and cached_prompt_version in (None, EVENT_PROMPT_VERSION)
         )
 
-        if (
+        if reviewed_editorial(event) is not None:
+            editorial = reviewed_editorial(event)
+            editorial_generated_at = datetime.now(timezone.utc).isoformat()
+            print(f"FICHE {idx:03d}/{total_active}: rédaction et horaires relus — {event['title']}")
+        elif (
             reusable_cached_editorial
         ):
             editorial = cached["editorial"]
