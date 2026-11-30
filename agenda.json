@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-11-29T15:36:59.677192+00:00",
-  "count": 190,
+  "updated_at": "2026-11-30T07:00:59.154993+00:00",
+  "count": 186,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -2440,7 +2440,7 @@
             "time": "17:00",
             "version": "Version non précisée dans le programme"
           },
-{
+          {
             "date": "2026-10-25",
             "time": "17:15",
             "version": "Version non précisée dans le programme"
@@ -6547,71 +6547,23 @@
       "title": "Le Planning c’est aussi notre histoire",
       "start_date": "2026-11-28",
       "end_date": "2026-12-03",
-      "summary": "À Nyons, l’Espace Roumanille accueille une exposition consacrée au parcours du Planning familial. Du 28 novembre au 3 décembre 2026, des affiches permettent de suivre son histoire, depuis ses débuts en 1956 jusqu’aux mobilisations actuelles.",
+      "summary": "Exposition",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/le-planning-cest-aussi-notre-histoire/",
       "practical": {
-        "date_time": "Du samedi 28 novembre 2026 de 13h00 au jeudi 03 décembre 2026 à 14h00",
-        "location_name": "",
-        "address": "",
-        "phone": "0475264326",
-        "email": "secretariatnyons@leplanningfamilial26.orf",
+        "date_time": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
+        "location_name": "Espace Roumanille",
+        "address": "26110 Nyons",
+        "phone": "04 75 26 43 26",
+        "email": "",
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/",
-      "start_time": "13:00",
-      "end_time": "14:00",
-      "date_label": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
-      "location": "Espace Roumanille",
-      "address": "26110 Nyons"
-    },
-    {
-      "title": "Marché de Noël du Clos des Rûynes",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "summary": "Un marché de Noël chaleureux et créatif au cœur de Nyons ! Claire et Vincent Boutonnet vous invitent au Clos des Rûynes pour un marché de Noël placé sous le signe de la création, de l'artisanat et des belles découvertes.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/marche-de-noel-du-clos-des-ruynes/",
-      "practical": {
-        "date_time": "Du samedi 28 novembre 2026 de 10h00 au dimanche 29 novembre 2026 à 18h00",
-        "location_name": "Clos des Rûynes",
-        "address": "56 avenue Paul Laurens - 26110 NYONS",
-        "phone": "",
-        "email": "brigitte.albero@free.fr",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/marche-de-noel-du-clos-des-ruynes-2026-11-28/",
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "date_label": "Du samedi 28 novembre 2026 de 10h00 au dimanche 29 novembre 2026 à 18h00"
-    },
-    {
-      "title": "« Movember » du Basket Club Nyons",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "summary": "Le Basket Club Nyons se mobilise durant tout le week-end des 28 &",
-      "categories": [
-        "Solidarité / Santé",
-        "Sport / Loisirs"
-      ],
-      "url": "https://www.nyons.com/agenda/movember-du-basket-club-nyons/",
-      "practical": {
-        "date_time": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00",
-        "location_name": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00",
-        "address": "Maison des sports Jean Monpeyssen - 26110 NYONS",
-        "phone": "0671004762",
-        "email": "communications.nyonsbc@gmail.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/movember-du-basket-club-nyons-2026-11-28/",
-      "start_time": "14:00",
-      "end_time": "17:00",
-      "date_label": "Du samedi 28 novembre 2026 de 14h00 au dimanche 29 novembre 2026 à 17h00"
+      "start_time": "18:30",
+      "date_label": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h."
     },
     {
       "title": "Cinéma — La Maison des Femmes",
@@ -6657,52 +6609,6 @@
         "poster_alt": "Affiche de La Maison des Femmes",
         "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur."
       }
-    },
-    {
-      "title": "George Sand contemporaine",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "summary": "George Sand, entre les mots et les notes… Et si, le temps d’un spectacle, nous entrions dans l’univers de George Sand ? Une femme libre, passionnée, audacieuse, dont les mots résonnent encore aujourd’hui.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/george-sand-contemporaine/",
-      "practical": {
-        "date_time": "Dimanche 29 novembre 2026 de 16h30 à 18h30",
-        "location_name": "",
-        "address": "Salle de l'ancien tribunal, place Jacques Martin Deydier - 26110 NYONS",
-        "phone": "",
-        "email": "brigitte.albero@free.fr",
-        "website": "https://www.editionscheminsdeliberte.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/george-sand-contemporaine-2026-11-29/",
-      "start_time": "16:30",
-      "end_time": "18:30",
-      "date_label": "Dimanche 29 novembre 2026 de 16h30 à 18h30"
-    },
-    {
-      "title": "La Maison des femmes",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "summary": "Projection",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/la-maison-des-femmes/",
-      "practical": {
-        "date_time": "Dimanche 29 novembre 2026 de 19h00 à 22h00",
-        "location_name": "",
-        "address": "",
-        "phone": "0475264326",
-        "email": "secretariatnyons@leplanningfamilial26.org",
-        "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/la-maison-des-femmes-2026-11-29/",
-      "start_time": "19:00",
-      "end_time": "22:00",
-      "date_label": "Dimanche 29 novembre 2026 de 19h00 à 22h00"
     },
     {
       "title": "Cinéma — Le Temps des animaux",

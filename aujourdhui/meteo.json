@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-29",
-  "temperature": 10.0,
-  "observation": "18 h 00",
+  "date": "2026-11-30",
+  "temperature": 7.0,
+  "observation": "09 h 00",
   "isForecast": true,
-  "min": 3.0,
+  "min": 5.0,
   "max": 12.0,
   "rain": 0.0,
-  "wind": 1.0,
-  "windMax": 3.0,
-  "description": "Couvert",
-  "fetched_at": "2026-11-29T16:37:20.244337+01:00"
+  "wind": 9.0,
+  "windMax": 12.0,
+  "description": "Ensoleillé",
+  "fetched_at": "2026-11-30T08:02:07.081189+01:00"
 }
