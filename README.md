@@ -81,3 +81,7 @@ Les « Le saviez-vous » proviennent uniquement des faits enregistrés ou des re
 La mise à jour se lance aussi lors d’un changement de ces scripts ou du workflow, sur `main`. Les seuls changements de données produits par l’automatisation ne la relancent pas.
 
 Les nouveaux encadrés peuvent aussi provenir de `saviezvous_facts.json`, une petite réserve de faits rédigés et sourcés. Ils sont choisis selon le sujet précis, après réservation des textes déjà enregistrés, sans répéter un fait sur deux fiches. Une réserve épuisée laisse simplement le bloc facultatif absent. Les liens documentaires sont cliquables ; aucun service de génération ni clé n’est utilisé.
+# Rédaction des fiches — règle du 30 novembre 2026
+
+Les règles permanentes figurent dans [AGENTS.md](AGENTS.md). La reprise d’un long descriptif source est interdite, y compris en l’absence de service de rédaction. Le générateur contrôle la similarité avant d’enregistrer ses sorties et s’arrête pour relecture lorsqu’une reprise substantielle est détectée. Ce contrôle ne remplace pas la lecture éditoriale : les faits, citations et programmes doivent être examinés dans leur contexte.
+

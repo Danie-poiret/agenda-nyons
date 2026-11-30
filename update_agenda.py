@@ -27,7 +27,7 @@ import requests
 from bs4 import BeautifulSoup
 from cinema_agenda import merge_cinema_events, generate_cinema_pages, paris_today
 from rollover_pages import install_live_agenda
-from event_editorial import clean_source_text, local_editorial, render_event_story
+from event_editorial import clean_source_text, local_editorial, render_event_story, event_copy_issues
 from event_cache import preferred_event_entries
 from event_review import reviewed_editorial, reviewed_practical, reviewed_calendar, reviewed_sessions, PROGRAMME_URL
 
@@ -1807,6 +1807,14 @@ def generate_event_pages(events):
             editorial = fallback_event_editorial(event, detail, practical)
             editorial_generated_at = cached.get("generated_at") or datetime.now(timezone.utc).isoformat()
             print(f"FICHE {idx:03d}/{total_active}: limite API atteinte, texte conservé/secours — {event['title']}")
+
+        # Never publish copied source prose when generation is unavailable.
+        copy_issues = event_copy_issues(event, detail, editorial)
+        if copy_issues:
+            raise ValueError(
+                f"RELECTURE REQUISE — {event['title']} : descriptif trop proche de la source "
+                f"({copy_issues}). Génération arrêtée avant publication."
+            )
 
         # Use the recorded municipal fetch date, including for unpaid copy.
         # A missing or failed fetch must not manufacture today's verification date.

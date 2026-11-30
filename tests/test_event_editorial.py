@@ -7,6 +7,38 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+
+class OriginalityGuardTests(unittest.TestCase):
+    def test_generator_stops_before_publishing_copied_fallback(self):
+        import os
+        import update_agenda as agenda
+        source = ' '.join('source' + str(i) for i in range(60))
+        event = {'title': 'Exposition à relire', 'url': 'https://www.nyons.com/agenda/a-relire/',
+                 'start_date': '2026-11-30', 'end_date': '2026-12-20', 'summary': 'Exposition', 'categories': []}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with patch.multiple(agenda, EVENTS_DIR=root/'pages', EVENT_CACHE_FILE=root/'cache.json',
+                                EVENT_DETAIL_CACHE_FILE=root/'details.json', OpenAI=None), \
+                 patch.dict(os.environ, {'OPENAI_API_KEY': ''}), \
+                 patch.object(agenda, 'get_event_detail', return_value={'text': source, 'practical': {}}), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                with self.assertRaisesRegex(ValueError, 'RELECTURE REQUISE'):
+                    agenda.generate_event_pages([event])
+            self.assertFalse(list((root/'pages').glob('*/index.html')))
+
+    def test_long_source_paragraph_requires_review(self):
+        from event_editorial import event_copy_issues
+        source = ' '.join('mot' + str(i) for i in range(60))
+        issues = event_copy_issues({'url': 'https://example.com/'}, source, {'story': source})
+        self.assertEqual(issues[0]['field'], 'story')
+        self.assertEqual(issues[0]['longest'], 60)
+
+    def test_original_copy_and_short_factual_labels_are_allowed(self):
+        from event_editorial import event_copy_issues
+        source = ' '.join('source' + str(i) for i in range(60))
+        self.assertEqual(event_copy_issues({}, source, {'story': 'Une rédaction différente présente le rendez-vous avec ses renseignements pratiques.'}), [])
+        self.assertEqual(event_copy_issues({}, 'Samedi 12 décembre, Nyons, entrée libre.', {'story': 'Samedi 12 décembre, Nyons, entrée libre.'}), [])
+
 import update_agenda as agenda
 from event_editorial import clean_source_text, event_description
 from event_cache import preferred_event_entries

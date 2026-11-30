@@ -1,6 +1,31 @@
 """Present official event details without a paid generation service."""
 import re
+import html
+import unicodedata
+from difflib import SequenceMatcher
 from event_review import reviewed_editorial
+
+
+def event_copy_issues(event, source, editorial):
+    """Flag substantial verbatim prose; dates/names and short quotes are not enough."""
+    tokens = lambda value: re.findall(r'\w+', unicodedata.normalize('NFKC', value or '').casefold())
+    original = tokens(source)
+    if len(original) < 25:
+        return []
+    fields = {name: editorial.get(name, '') for name in ('intro', 'story', 'why_it_matters')}
+    # Some events have a reviewed, structured programme instead of cache prose.
+    fields['story'] = html.unescape(re.sub(r'<[^>]+>', ' ', render_event_story(event, fields['story'])))
+    problems = []
+    for field, text in fields.items():
+        words = tokens(text)
+        if len(words) < 25:
+            continue
+        blocks = SequenceMatcher(None, original, words, autojunk=False).get_matching_blocks()
+        copied = sum(block.size for block in blocks if block.size >= 12)
+        longest = max((block.size for block in blocks), default=0)
+        if longest >= 25 and copied / len(words) >= .6:
+            problems.append({'field': field, 'longest': longest, 'ratio': round(copied / len(words), 3)})
+    return problems
 
 
 def clean(value):
