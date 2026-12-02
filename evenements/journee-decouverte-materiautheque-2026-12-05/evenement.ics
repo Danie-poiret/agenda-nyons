@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:journee-decouverte-materiautheque-2026-12-05@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:journee-decouverte-materiautheque-2026-12-05-20261205@agenda.vivreanyon
+ s.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261205T100000
 DTEND;TZID=Europe/Paris:20261205T170000
 SUMMARY:Journée découverte Matériauthèque
-DESCRIPTION:Venez découvrir le lieu\, le fonctionnement\, le réemploi. Amenez vos idées\, rejoignez nous comme bénévole...\nhttps://agenda.vivreanyons.fr/evenements/journee-decouverte-materiautheque-2026-12-05/
 LOCATION:2060 route de Gap\, sortie de Nyons\, direction Aubres-Gap
-URL:https://agenda.vivreanyons.fr/evenements/journee-decouverte-materiautheque-2026-12-05/
+DESCRIPTION:La Matériauthèque ouvre ses portes le samedi 5 décembre\, de
+  10 h à 17 h\, au 2060 route de Gap\, en direction d’Aubres.\nSamedi 05
+  décembre 2026 de 10h00 à 17h00
+URL:https://agenda.vivreanyons.fr/evenements/journee-decouverte-materiauthe
+ que-2026-12-05/
 END:VEVENT
 END:VCALENDAR

@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:le-sacre-dans-lart-moderne-2026-12-04@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:le-sacre-dans-lart-moderne-2026-12-04-20261204@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261204T180000
 DTEND;TZID=Europe/Paris:20261204T200000
 SUMMARY:« Le sacré dans l’art moderne »
-DESCRIPTION:Conférence de Marie-Hélène Adam de l'association Humanitas.\nhttps://agenda.vivreanyons.fr/evenements/le-sacre-dans-lart-moderne-2026-12-04/
 LOCATION:Maison de Pays — 128 Promenade de la Digue - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/le-sacre-dans-lart-moderne-2026-12-04/
+DESCRIPTION:Le vendredi 4 décembre à 18 h\, Marie-Hélène Adam propose d
+ e regarder l’art moderne à travers son rapport au sacré. La conférenc
+ e se tient à la Maison de Pays.\nVendredi 04 décembre 2026 de 18h00 à 2
+ 0h00
+URL:https://agenda.vivreanyons.fr/evenements/le-sacre-dans-lart-moderne-202
+ 6-12-04/
 END:VEVENT
 END:VCALENDAR

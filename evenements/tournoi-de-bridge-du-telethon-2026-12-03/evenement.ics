@@ -1,16 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:tournoi-de-bridge-du-telethon-2026-12-03@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:tournoi-de-bridge-du-telethon-2026-12-03-20261203@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261203T140000
 DTEND;TZID=Europe/Paris:20261203T180000
 SUMMARY:Tournoi de Bridge du Téléthon
-DESCRIPTION:Organisé par Nyons Bridge Club.\nhttps://agenda.vivreanyons.fr/evenements/tournoi-de-bridge-du-telethon-2026-12-03/
 LOCATION:Espace Roumanille\, Draye de Meyne - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/tournoi-de-bridge-du-telethon-2026-12-03/
+DESCRIPTION:Les joueurs de bridge ont rendez-vous à l’Espace Roumanille 
+ le jeudi 3 décembre. Nyons Bridge Club y organise un tournoi solidaire\, 
+ de 14 h à 18 h.\nJeudi 03 décembre 2026 de 14h00 à 18h00
+URL:https://agenda.vivreanyons.fr/evenements/tournoi-de-bridge-du-telethon-
+ 2026-12-03/
 END:VEVENT
 END:VCALENDAR

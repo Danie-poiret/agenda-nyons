@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
-DTSTART;TZID=Europe/Paris:20261231T200000
-DTEND;TZID=Europe/Paris:20261231T235900
+UID:reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31-20261231@agenda
+ .vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon du Jour de l’An du Comité des Fêtes
-DESCRIPTION:Repas par le restaurant "La Détente" et bal avec l'orchestre "SaxoLove".\nhttps://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/
 LOCATION:Maison de Pays — 128 Promenade de la Digue - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/
+DESCRIPTION:Le Comité des Fêtes prépare le passage à la nouvelle année
+  à la Maison de Pays\, le jeudi 31 décembre à partir de 20 h.\nJeudi 31
+  décembre 2026 à partir de 20 h \; fin du bal non précisée.
+URL:https://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-co
+ mite-des-fetes-2026-12-31/
 END:VEVENT
 END:VCALENDAR

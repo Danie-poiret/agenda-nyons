@@ -1,16 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:vente-de-clementines-bio-2026-12-19@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:vente-de-clementines-bio-2026-12-19-20261219@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261219T093000
 DTEND;TZID=Europe/Paris:20261219T160000
 SUMMARY:Vente de clémentines bio
-DESCRIPTION:L'association "Amitié Nyons-Nulès" vend des clémentines de Noël à l'occasion de la fête de l'Olive piquée\nhttps://agenda.vivreanyons.fr/evenements/vente-de-clementines-bio-2026-12-19/
 LOCATION:Place de la Libération Sud - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/vente-de-clementines-bio-2026-12-19/
+DESCRIPTION:Les clémentines de la région de Nulès accompagnent la Fête 
+ de l’Olive piquée le samedi 19 décembre\, sur la place de la Libérati
+ on Sud.\nSamedi 19 décembre 2026 de 09h30 à 16h00
+URL:https://agenda.vivreanyons.fr/evenements/vente-de-clementines-bio-2026-
+ 12-19/
 END:VEVENT
 END:VCALENDAR

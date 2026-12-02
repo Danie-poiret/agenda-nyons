@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:grande-tombola-du-telethon-2026-11-19@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
-DTSTART;TZID=Europe/Paris:20261119T090000
-DTEND;TZID=Europe/Paris:20261205T190000
+UID:grande-tombola-du-telethon-2026-11-19-20261119@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261206
 SUMMARY:Grande Tombola du Téléthon
-DESCRIPTION:Vente de billets dans les commerces de Nyons et durant les manifestations et don de la recette au Téléthon.\nhttps://agenda.vivreanyons.fr/evenements/grande-tombola-du-telethon-2026-11-19/
-LOCATION:Dans les commerces de Nyons et durant les manifestations - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/grande-tombola-du-telethon-2026-11-19/
+LOCATION:Dans les commerces de Nyons et durant les manifestations - 26110 N
+ YONS
+DESCRIPTION:L’Union des Entreprises du Nyonsais mobilise les commerces et
+  les manifestations locales pour sa tombola du Téléthon. Les billets son
+ t proposés du 19 novembre au 5 décembre 2026.\nDu jeudi 19 novembre 2026
+  de 09h00 au samedi 05 décembre 2026 à 19h00
+URL:https://agenda.vivreanyons.fr/evenements/grande-tombola-du-telethon-202
+ 6-11-19/
 END:VEVENT
 END:VCALENDAR

@@ -1,16 +1,422 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:exposition-les-heures-douces-2026-11-18@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:exposition-les-heures-douces-2026-11-18-20261118@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261118T100000
-DTEND;TZID=Europe/Paris:20261231T170000
+DTEND;TZID=Europe/Paris:20261118T180000
 SUMMARY:Exposition « Les Heures Douces »
-DESCRIPTION:Créations originales et uniques par "Les Pépites du 31".\nhttps://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/
-LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261119@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261119T100000
+DTEND;TZID=Europe/Paris:20261119T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261120@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261120T100000
+DTEND;TZID=Europe/Paris:20261120T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261121@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261121T100000
+DTEND;TZID=Europe/Paris:20261121T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261125@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261125T100000
+DTEND;TZID=Europe/Paris:20261125T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261126@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261126T100000
+DTEND;TZID=Europe/Paris:20261126T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261127@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261127T100000
+DTEND;TZID=Europe/Paris:20261127T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261128@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261128T100000
+DTEND;TZID=Europe/Paris:20261128T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261202@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261202T100000
+DTEND;TZID=Europe/Paris:20261202T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261203@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261203T100000
+DTEND;TZID=Europe/Paris:20261203T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261204@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261204T100000
+DTEND;TZID=Europe/Paris:20261204T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261205@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261205T100000
+DTEND;TZID=Europe/Paris:20261205T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261209@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261209T100000
+DTEND;TZID=Europe/Paris:20261209T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261210@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261210T100000
+DTEND;TZID=Europe/Paris:20261210T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261211@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261211T100000
+DTEND;TZID=Europe/Paris:20261211T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261212@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261212T100000
+DTEND;TZID=Europe/Paris:20261212T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261216@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261216T100000
+DTEND;TZID=Europe/Paris:20261216T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261217@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261217T100000
+DTEND;TZID=Europe/Paris:20261217T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261218@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261218T100000
+DTEND;TZID=Europe/Paris:20261218T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261219@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261219T100000
+DTEND;TZID=Europe/Paris:20261219T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261223@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261223T100000
+DTEND;TZID=Europe/Paris:20261223T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261224@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261224T100000
+DTEND;TZID=Europe/Paris:20261224T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261225@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261225T100000
+DTEND;TZID=Europe/Paris:20261225T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261226@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261226T100000
+DTEND;TZID=Europe/Paris:20261226T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261230@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261230T100000
+DTEND;TZID=Europe/Paris:20261230T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:exposition-les-heures-douces-2026-11-18-20261231@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261231T100000
+DTEND;TZID=Europe/Paris:20261231T180000
+SUMMARY:Exposition « Les Heures Douces »
+LOCATION:Galerie "Les Pépites du 31" — 31 rue des Déportés - 26110 NYO
+ NS
+DESCRIPTION:À la galerie Les Pépites du 31\, une exposition accompagne la
+  fin de l’année : « Les Heures Douces » rassemble des créations orig
+ inales et uniques\, du 18 novembre au 31 décembre 2026.\nDu 18 novembre a
+ u 31 décembre 2026\, du mercredi au samedi de 10 h à 18 h \; ouvertures 
+ élargies pendant les fêtes à confirmer auprès de la galerie.
+URL:https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2
+ 026-11-18/
 END:VEVENT
 END:VCALENDAR

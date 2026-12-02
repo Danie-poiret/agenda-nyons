@@ -1,16 +1,18 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:balade-en-caleche-2026-12-23@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:balade-en-caleche-2026-12-23-20261223@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261223T100000
 DTEND;TZID=Europe/Paris:20261223T160000
 SUMMARY:Balade en calèche
-DESCRIPTION:Proposée par l'Union des Entreprises du Nyonsais.\nhttps://agenda.vivreanyons.fr/evenements/balade-en-caleche-2026-12-23/
-LOCATION:
+LOCATION:Centre-ville de Nyons
+DESCRIPTION:Une promenade en calèche est proposée dans le centre-ville de
+  Nyons le mercredi 23 décembre\, à l’initiative de l’UEN.\nMercredi 
+ 23 décembre 2026 de 10h00 à 16h00
 URL:https://agenda.vivreanyons.fr/evenements/balade-en-caleche-2026-12-23/
 END:VEVENT
 END:VCALENDAR

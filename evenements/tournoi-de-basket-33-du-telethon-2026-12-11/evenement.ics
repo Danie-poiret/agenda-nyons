@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:tournoi-de-basket-33-du-telethon-2026-12-11@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:tournoi-de-basket-33-du-telethon-2026-12-11-20261211@agenda.vivreanyons
+ .fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261211T173000
 DTEND;TZID=Europe/Paris:20261211T200000
 SUMMARY:Tournoi de basket 3×3 du Téléthon
-DESCRIPTION:Ouvert à tous\, don de la recette pour le Téléthon.\nhttps://agenda.vivreanyons.fr/evenements/tournoi-de-basket-33-du-telethon-2026-12-11/
 LOCATION:Maison des sports Jean Monpeyssen - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/tournoi-de-basket-33-du-telethon-2026-12-11/
+DESCRIPTION:Le Basket Club participe au Téléthon avec un tournoi en trois
+  contre trois le vendredi 11 décembre\, à la Maison des sports Jean Monp
+ eyssen.\nVendredi 11 décembre 2026 de 17h30 à 20h00
+URL:https://agenda.vivreanyons.fr/evenements/tournoi-de-basket-33-du-teleth
+ on-2026-12-11/
 END:VEVENT
 END:VCALENDAR

@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fete-de-lolive-piquee-2026-2026-12-19@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:fete-de-lolive-piquee-2026-2026-12-19-20261219@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261219T090000
 DTEND;TZID=Europe/Paris:20261219T173000
 SUMMARY:Fête de l’Olive Piquée 2026
-DESCRIPTION:Organisée par le Syndicat de l’Olive de Nyons et des Baronnies aidé de ses partenaires.\nhttps://agenda.vivreanyons.fr/evenements/fete-de-lolive-piquee-2026-2026-12-19/
-LOCATION:Place de la Libération Sud et Maison des Huiles d’olive & Olives de France - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/fete-de-lolive-piquee-2026-2026-12-19/
+LOCATION:Place de la Libération Sud et Maison des Huiles d’olive & Olive
+ s de France - 26110 NYONS
+DESCRIPTION:La Tanche est au cœur de la Fête de l’Olive piquée du same
+ di 19 décembre. Le programme se partage entre la place de la Libération 
+ Sud et la Maison des Huiles d’olive et Olives de France.\nSamedi 19 déc
+ embre 2026 de 09h00 à 17h30
+URL:https://agenda.vivreanyons.fr/evenements/fete-de-lolive-piquee-2026-202
+ 6-12-19/
 END:VEVENT
 END:VCALENDAR

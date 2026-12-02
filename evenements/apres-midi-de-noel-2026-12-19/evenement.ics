@@ -1,16 +1,18 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:apres-midi-de-noel-2026-12-19@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:apres-midi-de-noel-2026-12-19-20261219@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261219T143000
 DTEND;TZID=Europe/Paris:20261219T173000
 SUMMARY:Après-midi de Noël
-DESCRIPTION:Organisé par la Municipalité avec le Comité des Fêtes.\nhttps://agenda.vivreanyons.fr/evenements/apres-midi-de-noel-2026-12-19/
 LOCATION:Place du Dr Bourdongle - 26110 NYONS
+DESCRIPTION:Le samedi 19 décembre\, la Municipalité et le Comité des Fê
+ tes consacrent l’après-midi aux animations de Noël sur la place du Dr 
+ Bourdongle.\nSamedi 19 décembre 2026 de 14h30 à 17h30
 URL:https://agenda.vivreanyons.fr/evenements/apres-midi-de-noel-2026-12-19/
 END:VEVENT
 END:VCALENDAR

@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-11-30T12:20:54.419118+00:00",
-  "count": 207,
+  "updated_at": "2026-12-02T12:03:16.584172+00:00",
+  "count": 206,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -3643,28 +3643,6 @@
       }
     },
     {
-      "title": "Exposition de Sandrine Pascual Kaufmann",
-      "start_date": "2026-11-03",
-      "end_date": "2026-11-30",
-      "summary": "Du 3 au 30 novembre à l'Espace Vignolis.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/exposition-de-sandrine-pascual-kaufmann/",
-      "practical": {
-        "date_time": "Du mardi 03 novembre 2026 de 10h00 au lundi 30 novembre 2026 à 18h00",
-        "location_name": "",
-        "address": "Espace Vignolis, place Olivier de Serres - 26110 NYONS",
-        "phone": "0475269500",
-        "email": "",
-        "website": "https://www.vignolis.fr/fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-de-sandrine-pascual-kaufmann-2026-11-03/",
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "date_label": "Du mardi 03 novembre 2026 de 10h00 au lundi 30 novembre 2026 à 18h00"
-    },
-    {
       "title": "Cinéma — Irish Travellers",
       "film_title": "Irish Travellers",
       "kind": "cinema",
@@ -5850,13 +5828,13 @@
       "title": "Exposition « Les Heures Douces »",
       "start_date": "2026-11-18",
       "end_date": "2026-12-31",
-      "summary": "Créations originales et uniques par \"Les Pépites du 31\".",
+      "summary": "À la galerie Les Pépites du 31, une exposition accompagne la fin de l’année : « Les Heures Douces » rassemble des créations originales et uniques, du 18 novembre au 31 décembre 2026.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
       "url": "https://www.nyons.com/agenda/expositions-les-heures-douces/",
       "practical": {
-        "date_time": "Du mercredi 18 novembre 2026 de 10h00 au jeudi 31 décembre 2026 à 17h00",
+        "date_time": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
         "location_name": "Galerie \"Les Pépites du 31\"",
         "address": "31 rue des Déportés - 26110 NYONS",
         "phone": "",
@@ -5865,14 +5843,14 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/",
       "start_time": "10:00",
-      "end_time": "17:00",
-      "date_label": "Du mercredi 18 novembre 2026 de 10h00 au jeudi 31 décembre 2026 à 17h00"
+      "end_time": "18:00",
+      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie."
     },
     {
       "title": "Grande Tombola du Téléthon",
       "start_date": "2026-11-19",
       "end_date": "2026-12-05",
-      "summary": "Vente de billets dans les commerces de Nyons et durant les manifestations et don de la recette au Téléthon.",
+      "summary": "L’Union des Entreprises du Nyonsais mobilise les commerces et les manifestations locales pour sa tombola du Téléthon. Les billets sont proposés du 19 novembre au 5 décembre 2026.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -5887,8 +5865,6 @@
         "website": ""
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/grande-tombola-du-telethon-2026-11-19/",
-      "start_time": "09:00",
-      "end_time": "19:00",
       "date_label": "Du jeudi 19 novembre 2026 de 09h00 au samedi 05 décembre 2026 à 19h00"
     },
     {
@@ -6782,13 +6758,15 @@
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-libre-detre-2026-11-27/",
+      "start_time": "16:00",
+      "end_time": "14:00",
       "date_label": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h."
     },
     {
       "title": "Le Planning c’est aussi notre histoire",
       "start_date": "2026-11-28",
       "end_date": "2026-12-03",
-      "summary": "Exposition",
+      "summary": "À Nyons, l’Espace Roumanille accueille une exposition consacrée au parcours du Planning familial. Du 28 novembre au 3 décembre 2026, des affiches permettent de suivre son histoire, depuis ses débuts en 1956 jusqu’aux mobilisations actuelles.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -6803,7 +6781,8 @@
         "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/",
-      "start_time": "18:30",
+      "start_time": "16:00",
+      "end_time": "14:00",
       "date_label": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h."
     },
     {
@@ -7054,51 +7033,6 @@
           ]
         ]
       }
-    },
-    {
-      "title": "Soirée 100% Montagne",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "summary": "Le cinéma l’Arlequin vous propose une soirée spéciale 100% Montagne !",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/soiree-100-montagne/",
-      "practical": {
-        "date_time": "Lundi 30 novembre 2026 de 18h30 à 22h40",
-        "location_name": "Cinéma Arlequin",
-        "address": "28 Place de la Libération - 26110 NYONS",
-        "phone": "04 75 26 01 41",
-        "email": "",
-        "website": "https://www.cinema-arlequin.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/soiree-100-montagne-2026-11-30/",
-      "start_time": "18:30",
-      "end_time": "22:40",
-      "date_label": "Lundi 30 novembre 2026 de 18h30 à 22h40"
-    },
-    {
-      "title": "Sur les traces de Madeleine Pelletier",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "summary": "Ce lundi 30 novembre à 19 h, la salle de l’ancien Tribunal accueille « Sur les traces de Madeleine Pelletier ». La projection du docu-fiction de Florence Dorrer-Sitoleux sera suivie d’une discussion.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/sur-les-traces-de-madeleine-pelletier/",
-      "practical": {
-        "date_time": "Lundi 30 novembre 2026 de 19h00 à 22h00",
-        "location_name": "Salle de l’ancien Tribunal — rez-de-chaussée",
-        "address": "4 place Jacques Martin Deydier, 26110 Nyons",
-        "phone": "0475264326",
-        "email": "secretariatnyons@leplanningfamilial26.org",
-        "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/sur-les-traces-de-madeleine-pelletier-2026-11-30/",
-      "start_time": "19:00",
-      "end_time": "22:00",
-      "date_label": "Lundi 30 novembre 2026 de 19h00 à 22h00"
     },
     {
       "title": "50 ans de Planning Familial",
@@ -7765,7 +7699,7 @@
       "title": "Tournoi de Bridge du Téléthon",
       "start_date": "2026-12-03",
       "end_date": "2026-12-03",
-      "summary": "Organisé par Nyons Bridge Club.",
+      "summary": "Les joueurs de bridge ont rendez-vous à l’Espace Roumanille le jeudi 3 décembre. Nyons Bridge Club y organise un tournoi solidaire, de 14 h à 18 h.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -7788,7 +7722,7 @@
       "title": "Vente de sucrés et salés du Téléthon",
       "start_date": "2026-12-03",
       "end_date": "2026-12-03",
-      "summary": "Proposée par le Comité des Fêtes et de Loisirs de Nyons.",
+      "summary": "Sur le marché de Nyons, la matinée du jeudi 3 décembre est aussi consacrée à la solidarité. Le Comité des Fêtes et de Loisirs propose une vente pour le Téléthon.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
@@ -7811,7 +7745,7 @@
       "title": "30e édition du Noël au Domaine Rocheville",
       "start_date": "2026-12-04",
       "end_date": "2026-12-05",
-      "summary": "Vendredi après-midi et samedi toute la journée.",
+      "summary": "Le Domaine Rocheville fête la trentième édition de son rendez-vous de Noël les 4 et 5 décembre 2026. Le domaine accueille le public le vendredi après-midi puis le samedi.",
       "categories": [],
       "url": "https://www.nyons.com/agenda/30e-edition-du-noel-au-domaine-rocheville/",
       "practical": {
@@ -7823,8 +7757,6 @@
         "website": "https://domainerocheville.com/"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/",
-      "start_time": "14:00",
-      "end_time": "18:00",
       "date_label": "Du vendredi 04 décembre 2026 de 14h00 au samedi 05 décembre 2026 à 18h00"
     },
     {
@@ -7875,7 +7807,7 @@
       "title": "Soirée d’anniversaire de l’UNyons citoyenne",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Avec la participation de Jungle Groove et Dj Flo",
+      "summary": "L’UNyons citoyenne célèbre son anniversaire à la Maison de Pays le vendredi 4 décembre. La soirée commence à 18 h 30 et réunit Jungle Groove et DJ Flo.",
       "categories": [
         "Vie associative"
       ],
@@ -7897,16 +7829,16 @@
       "title": "Stands alimentaires et parcours ludique du Téléthon",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Organisés par le Lions Club et Courir à Nyons, sur la place du Dr Bourdongle.",
+      "summary": "La place du Dr Bourdongle accueille deux propositions pour le Téléthon le vendredi 4 décembre : des stands du Lions Club et un parcours familial avec Courir à Nyons.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/stands-alimentaires-et-parcours-ludique-du-telethon/",
       "practical": {
-        "date_time": "Vendredi 04 décembre 2026 de 15h00 à 18h30",
+        "date_time": "Vendredi 4 décembre 2026 : stands de 15 h à 19 h, parcours de 17 h 30 à 18 h 30.",
         "location_name": "",
-        "address": "",
+        "address": "Place du Dr Bourdongle - 26110 Nyons",
         "phone": "",
         "email": "",
         "website": ""
@@ -7914,19 +7846,19 @@
       "page_url": "https://agenda.vivreanyons.fr/evenements/stands-alimentaires-et-parcours-ludique-du-telethon-2026-12-04/",
       "start_time": "15:00",
       "end_time": "18:30",
-      "date_label": "Vendredi 04 décembre 2026 de 15h00 à 18h30"
+      "date_label": "Vendredi 4 décembre 2026 : stands de 15 h à 19 h, parcours de 17 h 30 à 18 h 30."
     },
     {
       "title": "Vente de Noël de la Paroisse et du Vestiaire",
       "start_date": "2026-12-04",
       "end_date": "2026-12-06",
-      "summary": "Organisée par La Paroisse Saint-Vincent et l'association Le Vestiaire.",
+      "summary": "La Paroisse et l’association Le Vestiaire organisent leur vente de Noël au Centre Saint-Vincent, du vendredi 4 au dimanche 6 décembre.",
       "categories": [
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/vente-de-noel-de-la-paroisse-et-du-vestiaire/",
       "practical": {
-        "date_time": "Du vendredi 04 décembre 2026 de 09h00 au dimanche 06 décembre 2026 à 16h00",
+        "date_time": "Les 4 et 5 décembre 2026 de 9 h à 18 h ; le 6 décembre de 9 h à 16 h.",
         "location_name": "Centre Saint-Vincent",
         "address": "30 rue Henri Debiez - 26110 NYONS",
         "phone": "0633569800",
@@ -7936,13 +7868,13 @@
       "page_url": "https://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04/",
       "start_time": "09:00",
       "end_time": "16:00",
-      "date_label": "Du vendredi 04 décembre 2026 de 09h00 au dimanche 06 décembre 2026 à 16h00"
+      "date_label": "Les 4 et 5 décembre 2026 de 9 h à 18 h ; le 6 décembre de 9 h à 16 h."
     },
     {
       "title": "Vin chaud et crêpes du Téléthon",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Devant Gamm Vert, 8 avenue de Venterol.",
+      "summary": "Pendant la vente de sapins, Gamm Vert accueille une initiative pour le Téléthon le vendredi 4 décembre, entre 10 h et 18 h.",
       "categories": [
         "Solidarité / Santé"
       ],
@@ -7964,7 +7896,7 @@
       "title": "« Le sacré dans l’art moderne »",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
-      "summary": "Conférence de Marie-Hélène Adam de l'association Humanitas.",
+      "summary": "Le vendredi 4 décembre à 18 h, Marie-Hélène Adam propose de regarder l’art moderne à travers son rapport au sacré. La conférence se tient à la Maison de Pays.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"
@@ -7987,7 +7919,7 @@
       "title": "Animation musicale du Téléthon",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "Devant La Belle Époque / Les Palmiers, place de la Libération Nord",
+      "summary": "Le Téléthon se prolonge en musique le samedi 5 décembre, de 19 h à 21 h, sur la place de la Libération Nord.",
       "categories": [
         "Solidarité / Santé"
       ],
@@ -8124,7 +8056,7 @@
       "title": "Concours de pétanque du Téléthon",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "Au Centre Régional de Boule sportive et Pétanque",
+      "summary": "Nyons Pétanque organise son concours du Téléthon le samedi 5 décembre, au boulodrome des Laurons II. Le début des parties est fixé à 14 h.",
       "categories": [
         "Solidarité / Santé",
         "Sport / Loisirs",
@@ -8145,17 +8077,40 @@
       "date_label": "Samedi 05 décembre 2026 de 14h00 à 17h00"
     },
     {
+      "title": "Cérémonie d’hommage aux « Morts pour la France »",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "summary": "Le samedi 5 décembre, Nyons rend hommage aux morts pour la France de la guerre d’Algérie et des combats au Maroc et en Tunisie.",
+      "categories": [
+        "Administratif",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/ceremonie-dhommage-aux-morts-pour-la-france-2/",
+      "practical": {
+        "date_time": "Samedi 05 décembre 2026 de 09h30 à 12h00",
+        "location_name": "",
+        "address": "Monument aux morts, Promenade de la Digue - 26110 Nyons",
+        "phone": "",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/ceremonie-dhommage-aux-morts-pour-la-france-2026-12-05/",
+      "start_time": "09:30",
+      "end_time": "12:00",
+      "date_label": "Samedi 05 décembre 2026 de 09h30 à 12h00"
+    },
+    {
       "title": "Découverte des sports de raquettes",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "Dans le cadre du",
+      "summary": "Tennis, pickleball et padel sont réunis le samedi 5 décembre aux courts de la Draye de Meyne. Le Tennis Club et le Padel Club proposent cette découverte pour le Téléthon.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/decouverte-des-sports-de-raquettes/",
       "practical": {
-        "date_time": "Samedi 05 décembre 2026 de 14h00 à 17h00",
+        "date_time": "Samedi 5 décembre 2026 de 14 h à 18 h (programme détaillé).",
         "location_name": "",
         "address": "Courts de tennis, Draye de Meyne - 26110 NYONS",
         "phone": "0475260870",
@@ -8164,14 +8119,14 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/decouverte-des-sports-de-raquettes-2026-12-05/",
       "start_time": "14:00",
-      "end_time": "17:00",
-      "date_label": "Samedi 05 décembre 2026 de 14h00 à 17h00"
+      "end_time": "18:00",
+      "date_label": "Samedi 5 décembre 2026 de 14 h à 18 h (programme détaillé)."
     },
     {
       "title": "Journée découverte Matériauthèque",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "Venez découvrir le lieu, le fonctionnement, le réemploi. Amenez vos idées, rejoignez nous comme bénévole...",
+      "summary": "La Matériauthèque ouvre ses portes le samedi 5 décembre, de 10 h à 17 h, au 2060 route de Gap, en direction d’Aubres.",
       "categories": [
         "Vie associative"
       ],
@@ -8215,14 +8170,14 @@
       "title": "Marché de Noël de l’UEN et animations du Téléthon",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "summary": "Sur la place de la Libération Nord.",
+      "summary": "Le marché de Noël de l’UEN retrouve la place de la Libération Nord le samedi 5 décembre, avec des animations au profit du Téléthon.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/marche-de-noel-de-luen-et-animations-du-telethon/",
       "practical": {
-        "date_time": "Samedi 05 décembre 2026 de 10h00 à 17h00",
+        "date_time": "Samedi 5 décembre 2026 dès 10 h ; fin du marché entre 17 h et 18 h selon les sources ; spectacle de feu à 18 h.",
         "location_name": "",
         "address": "Place de la Libération Nord - 26110 NYONS",
         "phone": "0673356672",
@@ -8231,8 +8186,8 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/marche-de-noel-de-luen-et-animations-du-telethon-2026-12-05/",
       "start_time": "10:00",
-      "end_time": "17:00",
-      "date_label": "Samedi 05 décembre 2026 de 10h00 à 17h00"
+      "end_time": "18:00",
+      "date_label": "Samedi 5 décembre 2026 dès 10 h ; fin du marché entre 17 h et 18 h selon les sources ; spectacle de feu à 18 h."
     },
     {
       "title": "Noël des 3 Platanes",
@@ -8279,6 +8234,28 @@
       "date_label": "Samedi 05 décembre 2026 de 10h30 à 12h00"
     },
     {
+      "title": "Téléthon 2026",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "summary": "Téléthon 2026",
+      "categories": [
+        "Solidarité / Santé"
+      ],
+      "url": "https://www.nyons.com/agenda/telethon-2026/",
+      "practical": {
+        "date_time": "Du samedi 05 décembre 2026 de 00h00 au dimanche 06 décembre 2026 à 23h59",
+        "location_name": "",
+        "address": "",
+        "phone": "",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/telethon-2026-2026-12-05/",
+      "start_time": "00:00",
+      "end_time": "23:59",
+      "date_label": "Du samedi 05 décembre 2026 de 00h00 au dimanche 06 décembre 2026 à 23h59"
+    },
+    {
       "title": "Yoga des yeux avec Annabel",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
@@ -8305,7 +8282,7 @@
       "title": "Concerts du duo Feuillet et de la Chorale des Oliviers",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "summary": "Dans le cadre du Téléthon 2026.",
+      "summary": "Le duo Feuillet et la Chorale des Oliviers se retrouvent à l’église Saint-Vincent pour le Téléthon, le dimanche 6 décembre à partir de 15 h.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
@@ -9339,7 +9316,7 @@
       "title": "Tournoi de basket 3×3 du Téléthon",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
-      "summary": "Ouvert à tous, don de la recette pour le Téléthon.",
+      "summary": "Le Basket Club participe au Téléthon avec un tournoi en trois contre trois le vendredi 11 décembre, à la Maison des sports Jean Monpeyssen.",
       "categories": [
         "Sport / Loisirs",
         "Vie associative"
@@ -9400,6 +9377,8 @@
         "website": "https://ghischec.wixsite.com/amate"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2026-12-12/",
+      "start_time": "10:00",
+      "end_time": "12:00",
       "date_label": "samedi 12 décembre 2026 de 10h à 12h"
     },
     {
@@ -9473,7 +9452,7 @@
       "title": "Marché de Noël",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Organisé par la cave coopérative Vignolis.",
+      "summary": "Vignolis organise son marché de Noël le samedi 12 décembre, devant la cave coopérative, place Olivier de Serres.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
@@ -9518,14 +9497,14 @@
       "title": "Video live streaming du Téléthon",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "summary": "Organisé par l’Ultra Smart Monkey eSport.",
+      "summary": "Le samedi 12 décembre, l’Ultra Smart Monkey eSport rassemble des joueurs pour une collecte en direct destinée au Téléthon.",
       "categories": [
         "Solidarité / Santé",
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/video-live-streaming-du-telethon/",
       "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 10h00 à 23h59",
+        "date_time": "Samedi 12 décembre 2026 à partir de 10 h, puis dans la nuit.",
         "location_name": "",
         "address": "Maison des associations Georges Girard, Draye de Meyne - 26110 NYONS",
         "phone": "0631712882",
@@ -9534,14 +9513,13 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/video-live-streaming-du-telethon-2026-12-12/",
       "start_time": "10:00",
-      "end_time": "23:59",
-      "date_label": "Samedi 12 décembre 2026 de 10h00 à 23h59"
+      "date_label": "Samedi 12 décembre 2026 à partir de 10 h, puis dans la nuit."
     },
     {
       "title": "Atelier « À la rencontre des aspirations profondes de sa vie »",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "summary": "À la découverte des aspirations profondes de sa vie",
+      "summary": "Le dimanche 13 décembre, un atelier consacré aux aspirations personnelles est annoncé à la Maison de Pays, dans la salle 3.",
       "categories": [
         "Solidarité / Santé",
         "Sport / Loisirs",
@@ -10474,7 +10452,7 @@
       "title": "Après-midi de Noël",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "summary": "Organisé par la Municipalité avec le Comité des Fêtes.",
+      "summary": "Le samedi 19 décembre, la Municipalité et le Comité des Fêtes consacrent l’après-midi aux animations de Noël sur la place du Dr Bourdongle.",
       "categories": [
         "Enfance / Jeunesse",
         "Patrimoine / Culture vivante"
@@ -10497,7 +10475,7 @@
       "title": "Fête de l’Olive Piquée 2026",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "summary": "Organisée par le Syndicat de l’Olive de Nyons et des Baronnies aidé de ses partenaires.",
+      "summary": "La Tanche est au cœur de la Fête de l’Olive piquée du samedi 19 décembre. Le programme se partage entre la place de la Libération Sud et la Maison des Huiles d’olive et Olives de France.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"
@@ -10507,7 +10485,7 @@
         "date_time": "Samedi 19 décembre 2026 de 09h00 à 17h30",
         "location_name": "",
         "address": "Place de la Libération Sud et Maison des Huiles d’olive & Olives de France - 26110 NYONS",
-        "phone": "04 75 26 95 00",
+        "phone": "04 75 26 90 90",
         "email": "",
         "website": "https://maisondeshuilesetolives.fr/"
       },
@@ -10520,13 +10498,13 @@
       "title": "Les Arcades fêtent Noël",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "summary": "Dédicace d’auteurs, dégustation de vins et de douceurs et démonstration d’artisanat.",
+      "summary": "Les Arcades fêtent Noël le samedi 19 décembre devant la librairie Pinet, sur la place du Dr Bourdongle.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
       "url": "https://www.nyons.com/agenda/les-arcades-fetent-noel/",
       "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 10h00 à 18h00",
+        "date_time": "Samedi 19 décembre 2026 de 10 h à 17 h (programme détaillé).",
         "location_name": "",
         "address": "Devant la librairie Pinet, place du Dr Bourdongle - 26110 NYONS",
         "phone": "0475264126",
@@ -10535,8 +10513,8 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/les-arcades-fetent-noel-2026-12-19/",
       "start_time": "10:00",
-      "end_time": "18:00",
-      "date_label": "Samedi 19 décembre 2026 de 10h00 à 18h00"
+      "end_time": "17:00",
+      "date_label": "Samedi 19 décembre 2026 de 10 h à 17 h (programme détaillé)."
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -10588,7 +10566,7 @@
       "title": "Vente de clémentines bio",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
-      "summary": "L'association \"Amitié Nyons-Nulès\" vend des clémentines de Noël à l'occasion de la fête de l'Olive piquée",
+      "summary": "Les clémentines de la région de Nulès accompagnent la Fête de l’Olive piquée le samedi 19 décembre, sur la place de la Libération Sud.",
       "categories": [
         "Vie associative"
       ],
@@ -10656,13 +10634,13 @@
       "title": "Balade en calèche",
       "start_date": "2026-12-23",
       "end_date": "2026-12-23",
-      "summary": "Proposée par l'Union des Entreprises du Nyonsais.",
+      "summary": "Une promenade en calèche est proposée dans le centre-ville de Nyons le mercredi 23 décembre, à l’initiative de l’UEN.",
       "categories": [],
       "url": "https://www.nyons.com/agenda/balade-en-caleche/",
       "practical": {
         "date_time": "Mercredi 23 décembre 2026 de 10h00 à 16h00",
         "location_name": "",
-        "address": "",
+        "address": "Centre-ville de Nyons",
         "phone": "",
         "email": "uennyons@gmail.com",
         "website": ""
@@ -10744,13 +10722,13 @@
       "title": "Réveillon du Jour de l’An du Comité des Fêtes",
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
-      "summary": "Repas par le restaurant \"La Détente\" et bal avec l'orchestre \"SaxoLove\".",
+      "summary": "Le Comité des Fêtes prépare le passage à la nouvelle année à la Maison de Pays, le jeudi 31 décembre à partir de 20 h.",
       "categories": [
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/reveillon-du-jour-de-lan-du-comite-des-fetes/",
       "practical": {
-        "date_time": "Jeudi 31 décembre 2026 de 20h00 à 23h59",
+        "date_time": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée.",
         "location_name": "Maison de Pays",
         "address": "128 Promenade de la Digue - 26110 NYONS",
         "phone": "07 86 07 15 58",
@@ -10759,8 +10737,7 @@
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/",
       "start_time": "20:00",
-      "end_time": "23:59",
-      "date_label": "Jeudi 31 décembre 2026 de 20h00 à 23h59"
+      "date_label": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée."
     },
     {
       "title": "Concert de Rebecca Chaillot",
@@ -10894,6 +10871,8 @@
         "website": "https://ghischec.wixsite.com/amate"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2027-01-09/",
+      "start_time": "10:00",
+      "end_time": "12:00",
       "date_label": "samedi 9 janvier 2027 de 10h à 12h"
     },
     {
@@ -11210,6 +11189,8 @@
         "website": "https://ghischec.wixsite.com/amate"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2027-02-13/",
+      "start_time": "10:00",
+      "end_time": "12:00",
       "date_label": "samedi 13 février 2027 de 10h à 12h"
     },
     {
@@ -11367,6 +11348,8 @@
         "website": "https://ghischec.wixsite.com/amate"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2027-03-13/",
+      "start_time": "10:00",
+      "end_time": "12:00",
       "date_label": "samedi 13 mars 2027 de 10h à 12h"
     },
     {
@@ -11616,6 +11599,8 @@
         "website": "https://ghischec.wixsite.com/amate"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2027-04-10/",
+      "start_time": "10:00",
+      "end_time": "12:00",
       "date_label": "samedi 10 avril 2027 de 10h à 12h"
     },
     {
@@ -11749,6 +11734,8 @@
         "website": "https://ghischec.wixsite.com/amate"
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2027-05-08/",
+      "start_time": "10:00",
+      "end_time": "12:00",
       "date_label": "samedi 8 mai 2027 de 10h à 12h"
     },
     {

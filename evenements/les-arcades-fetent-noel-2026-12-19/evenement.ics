@@ -1,16 +1,19 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:les-arcades-fetent-noel-2026-12-19@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:les-arcades-fetent-noel-2026-12-19-20261219@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261219T100000
-DTEND;TZID=Europe/Paris:20261219T180000
+DTEND;TZID=Europe/Paris:20261219T170000
 SUMMARY:Les Arcades fêtent Noël
-DESCRIPTION:Dédicace d’auteurs\, dégustation de vins et de douceurs et démonstration d’artisanat.\nhttps://agenda.vivreanyons.fr/evenements/les-arcades-fetent-noel-2026-12-19/
 LOCATION:Devant la librairie Pinet\, place du Dr Bourdongle - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/les-arcades-fetent-noel-2026-12-19/
+DESCRIPTION:Les Arcades fêtent Noël le samedi 19 décembre devant la libr
+ airie Pinet\, sur la place du Dr Bourdongle.\nSamedi 19 décembre 2026 de 
+ 10 h à 17 h (programme détaillé).
+URL:https://agenda.vivreanyons.fr/evenements/les-arcades-fetent-noel-2026-1
+ 2-19/
 END:VEVENT
 END:VCALENDAR

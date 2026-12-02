@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ceremonie-dhommage-aux-morts-pour-la-france-2026-12-05-20261205@agenda.
+ vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261205T093000
+DTEND;TZID=Europe/Paris:20261205T120000
+SUMMARY:Cérémonie d’hommage aux « Morts pour la France »
+LOCATION:Monument aux morts\, Promenade de la Digue - 26110 Nyons
+DESCRIPTION:Le samedi 5 décembre\, Nyons rend hommage aux morts pour la Fr
+ ance de la guerre d’Algérie et des combats au Maroc et en Tunisie.\nSam
+ edi 05 décembre 2026 de 09h30 à 12h00
+URL:https://agenda.vivreanyons.fr/evenements/ceremonie-dhommage-aux-morts-p
+ our-la-france-2026-12-05/
+END:VEVENT
+END:VCALENDAR

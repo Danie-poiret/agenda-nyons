@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:vente-de-sucres-et-sales-du-telethon-2026-12-03@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:vente-de-sucres-et-sales-du-telethon-2026-12-03-20261203@agenda.vivrean
+ yons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261203T080000
 DTEND;TZID=Europe/Paris:20261203T120000
 SUMMARY:Vente de sucrés et salés du Téléthon
-DESCRIPTION:Proposée par le Comité des Fêtes et de Loisirs de Nyons.\nhttps://agenda.vivreanyons.fr/evenements/vente-de-sucres-et-sales-du-telethon-2026-12-03/
 LOCATION:
-URL:https://agenda.vivreanyons.fr/evenements/vente-de-sucres-et-sales-du-telethon-2026-12-03/
+DESCRIPTION:Sur le marché de Nyons\, la matinée du jeudi 3 décembre est 
+ aussi consacrée à la solidarité. Le Comité des Fêtes et de Loisirs pr
+ opose une vente pour le Téléthon.\nJeudi 03 décembre 2026 de 08h00 à 1
+ 2h00
+URL:https://agenda.vivreanyons.fr/evenements/vente-de-sucres-et-sales-du-te
+ lethon-2026-12-03/
 END:VEVENT
 END:VCALENDAR

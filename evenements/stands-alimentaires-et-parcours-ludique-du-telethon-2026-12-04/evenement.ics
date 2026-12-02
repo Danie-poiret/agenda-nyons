@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:stands-alimentaires-et-parcours-ludique-du-telethon-2026-12-04@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:stands-alimentaires-et-parcours-ludique-du-telethon-2026-12-04-20261204
+ @agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261204T150000
 DTEND;TZID=Europe/Paris:20261204T183000
 SUMMARY:Stands alimentaires et parcours ludique du Téléthon
-DESCRIPTION:Organisés par le Lions Club et Courir à Nyons\, sur la place du Dr Bourdongle.\nhttps://agenda.vivreanyons.fr/evenements/stands-alimentaires-et-parcours-ludique-du-telethon-2026-12-04/
-LOCATION:
-URL:https://agenda.vivreanyons.fr/evenements/stands-alimentaires-et-parcours-ludique-du-telethon-2026-12-04/
+LOCATION:Place du Dr Bourdongle - 26110 Nyons
+DESCRIPTION:La place du Dr Bourdongle accueille deux propositions pour le T
+ éléthon le vendredi 4 décembre : des stands du Lions Club et un parcour
+ s familial avec Courir à Nyons.\nVendredi 4 décembre 2026 : stands de 15
+  h à 19 h\, parcours de 17 h 30 à 18 h 30.
+URL:https://agenda.vivreanyons.fr/evenements/stands-alimentaires-et-parcour
+ s-ludique-du-telethon-2026-12-04/
 END:VEVENT
 END:VCALENDAR

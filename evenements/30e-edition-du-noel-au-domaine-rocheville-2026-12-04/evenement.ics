@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:30e-edition-du-noel-au-domaine-rocheville-2026-12-04@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
-DTSTART;TZID=Europe/Paris:20261204T140000
-DTEND;TZID=Europe/Paris:20261205T180000
+UID:30e-edition-du-noel-au-domaine-rocheville-2026-12-04-20261204@agenda.vi
+ vreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
 SUMMARY:30e édition du Noël au Domaine Rocheville
-DESCRIPTION:Vendredi après-midi et samedi toute la journée.\nhttps://agenda.vivreanyons.fr/evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/
 LOCATION:Domaine Rocheville\, 117 ter Route de Montélimar - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/
+DESCRIPTION:Le Domaine Rocheville fête la trentième édition de son rende
+ z-vous de Noël les 4 et 5 décembre 2026. Le domaine accueille le public 
+ le vendredi après-midi puis le samedi.\nDu vendredi 04 décembre 2026 de 
+ 14h00 au samedi 05 décembre 2026 à 18h00
+URL:https://agenda.vivreanyons.fr/evenements/30e-edition-du-noel-au-domaine
+ -rocheville-2026-12-04/
 END:VEVENT
 END:VCALENDAR

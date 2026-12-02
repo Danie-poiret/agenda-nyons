@@ -1,16 +1,51 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04@agenda.vivreanyons.fr
-DTSTAMP:20261130T070204Z
+UID:vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04-20261204@agenda
+ .vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20261204T090000
+DTEND;TZID=Europe/Paris:20261204T180000
+SUMMARY:Vente de Noël de la Paroisse et du Vestiaire
+LOCATION:Centre Saint-Vincent — 30 rue Henri Debiez - 26110 NYONS
+DESCRIPTION:La Paroisse et l’association Le Vestiaire organisent leur ven
+ te de Noël au Centre Saint-Vincent\, du vendredi 4 au dimanche 6 décembr
+ e.\nLes 4 et 5 décembre 2026 de 9 h à 18 h \; le 6 décembre de 9 h à 1
+ 6 h.
+URL:https://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-e
+ t-du-vestiaire-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04-20261205@agenda
+ .vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261205T090000
+DTEND;TZID=Europe/Paris:20261205T180000
+SUMMARY:Vente de Noël de la Paroisse et du Vestiaire
+LOCATION:Centre Saint-Vincent — 30 rue Henri Debiez - 26110 NYONS
+DESCRIPTION:La Paroisse et l’association Le Vestiaire organisent leur ven
+ te de Noël au Centre Saint-Vincent\, du vendredi 4 au dimanche 6 décembr
+ e.\nLes 4 et 5 décembre 2026 de 9 h à 18 h \; le 6 décembre de 9 h à 1
+ 6 h.
+URL:https://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-e
+ t-du-vestiaire-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04-20261206@agenda
+ .vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261206T090000
 DTEND;TZID=Europe/Paris:20261206T160000
 SUMMARY:Vente de Noël de la Paroisse et du Vestiaire
-DESCRIPTION:Organisée par La Paroisse Saint-Vincent et l'association Le Vestiaire.\nhttps://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04/
 LOCATION:Centre Saint-Vincent — 30 rue Henri Debiez - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04/
+DESCRIPTION:La Paroisse et l’association Le Vestiaire organisent leur ven
+ te de Noël au Centre Saint-Vincent\, du vendredi 4 au dimanche 6 décembr
+ e.\nLes 4 et 5 décembre 2026 de 9 h à 18 h \; le 6 décembre de 9 h à 1
+ 6 h.
+URL:https://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-e
+ t-du-vestiaire-2026-12-04/
 END:VEVENT
 END:VCALENDAR
