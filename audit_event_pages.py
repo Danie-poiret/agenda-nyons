@@ -22,7 +22,12 @@ def audit(root):
             errors.append(f'{slug}: fiche absente')
             continue
         soup = BeautifulSoup(page.read_text(encoding='utf8'), 'html.parser')
-        for selector in ['h1', '.lead', '.practical-box', '.anecdote p', '.question', '.source a[href]', '.calendar-action']:
+        # A fact box is optional: fix_saviezvous deliberately omits it when
+        # no distinct sourced fact is available or the review requests it.
+        selectors = ['h1', '.lead', '.practical-box', '.question', '.source a[href]', '.calendar-action']
+        if item.get('anecdote_id') or soup.select_one('.anecdote'):
+            selectors.append('.anecdote p')
+        for selector in selectors:
             node = soup.select_one(selector)
             if not node or not node.get_text(' ', strip=True):
                 errors.append(f'{slug}: bloc absent ou vide ({selector})')

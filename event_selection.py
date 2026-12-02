@@ -59,9 +59,9 @@ def enrich(events,detail_cache,event_cache):
         if editorial:e['summary']=editorial['intro']
         e['practical']=p
         if cached.get('slug'):e['page_url']='https://agenda.vivreanyons.fr/evenements/'+cached['slug']+'/'
-        times=re.findall(r'(\d{1,2})\s*h\s*(\d{2})',p.get('date_time',''))
-        if times:e['start_time']=times[0][0].zfill(2)+':'+times[0][1]
-        if len(times)>1:e['end_time']=times[-1][0].zfill(2)+':'+times[-1][1]
+        times=re.findall(r'\b([01]?\d|2[0-3])\s*h\s*([0-5]\d)?\b',p.get('date_time',''))
+        if times:e['start_time']=times[0][0].zfill(2)+':'+(times[0][1] or '00')
+        if len(times)>1:e['end_time']=times[-1][0].zfill(2)+':'+(times[-1][1] or '00')
         if reviewed_record(e) and e['start_date'] != e.get('end_date'):
             e.pop('start_time',None);e.pop('end_time',None)
             visits=reviewed_sessions(e)

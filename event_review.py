@@ -14,7 +14,14 @@ HOURS = 'Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche 
 @lru_cache(maxsize=1)
 def _catalogue():
     path = Path(__file__).with_name('reviewed_events.json')
-    return json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    result = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+    december = path.with_name('reviewed_events_december.json')
+    if december.exists():
+        additions = json.loads(december.read_text(encoding='utf-8'))
+        if result.keys() & additions.keys():
+            raise ValueError('Duplicate reviewed event: December must not replace an earlier review')
+        result.update(additions)
+    return result
 
 
 def reviewed_record(event):
@@ -76,6 +83,8 @@ def reviewed_editorial(event):
 
 def reviewed_sessions(event):
     row = reviewed_record(event)
+    if row and row.get('sessions'):
+        return [(date.fromisoformat(day), start, end) for day, start, end in row['sessions']]
     if row and row.get('slug') == 'exposition-libre-detre-2026-11-27':
         first = date(2026, 11, 27)
         return [(first + timedelta(days=i), '10:00' if (first + timedelta(days=i)).weekday() in (3, 6) else '16:00',
@@ -127,11 +136,11 @@ def _catalogue_calendar(event, row):
             periods.append((stamp, [f'DTSTART;TZID=Europe/Paris:{stamp}T{start.replace(":", "")}00',
                                     f'DTEND;TZID=Europe/Paris:{stamp}T{end.replace(":", "")}00']))
     else:
-        times = re.findall(r'\b([01]?\d|2[0-3])h([0-5]\d)\b', practical.get('date_time', ''))
+        times = re.findall(r'\b([01]?\d|2[0-3])\s*h\s*([0-5]\d)?\b', practical.get('date_time', ''))
         stamp = start_day.strftime('%Y%m%d')
         if start_day == end_day and len(times) >= 2:
-            periods.append((stamp, [f'DTSTART;TZID=Europe/Paris:{stamp}T{times[0][0].zfill(2)}{times[0][1]}00',
-                                    f'DTEND;TZID=Europe/Paris:{stamp}T{times[-1][0].zfill(2)}{times[-1][1]}00']))
+            periods.append((stamp, [f'DTSTART;TZID=Europe/Paris:{stamp}T{times[0][0].zfill(2)}{times[0][1] or "00"}00',
+                                    f'DTEND;TZID=Europe/Paris:{stamp}T{times[-1][0].zfill(2)}{times[-1][1] or "00"}00']))
         else:
             periods.append((stamp, [f'DTSTART;VALUE=DATE:{stamp}',
                                     f'DTEND;VALUE=DATE:{(end_day + timedelta(days=1)):%Y%m%d}']))
