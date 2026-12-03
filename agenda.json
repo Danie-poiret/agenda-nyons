@@ -1,7 +1,7 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-02T12:03:16.584172+00:00",
+  "updated_at": "2026-12-03T07:30:05.259722+00:00",
   "count": 206,
   "events": [
     {
@@ -7893,29 +7893,6 @@
       "date_label": "Vendredi 04 décembre 2026 de 10h00 à 18h00"
     },
     {
-      "title": "« Le sacré dans l’art moderne »",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "summary": "Le vendredi 4 décembre à 18 h, Marie-Hélène Adam propose de regarder l’art moderne à travers son rapport au sacré. La conférence se tient à la Maison de Pays.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/le-sacre-dans-lart-moderne/",
-      "practical": {
-        "date_time": "Vendredi 04 décembre 2026 de 18h00 à 20h00",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "0783787742",
-        "email": "mhadam.conf@gmail.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/le-sacre-dans-lart-moderne-2026-12-04/",
-      "start_time": "18:00",
-      "end_time": "20:00",
-      "date_label": "Vendredi 04 décembre 2026 de 18h00 à 20h00"
-    },
-    {
       "title": "Animation musicale du Téléthon",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
@@ -11101,6 +11078,28 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "date_label": "Mercredi 27 janvier 2027 de 18h00 à 20h00"
+    },
+    {
+      "title": "Concert d’Ingrid Courrèges",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "summary": "Étape de la tourmée \"Premières Lignes 2027\" à la Maison de Pays.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/concert-dingrid-courreges/",
+      "practical": {
+        "date_time": "Vendredi 29 janvier 2027 de 20h00 à 22h00",
+        "location_name": "Maison de Pays",
+        "address": "128 Promenade de la Digue - 26110 NYONS",
+        "phone": "",
+        "email": "",
+        "website": "https://www.ingridcourreges.com/nos-prochains-rdv"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-dingrid-courreges-2027-01-29/",
+      "start_time": "20:00",
+      "end_time": "22:00",
+      "date_label": "Vendredi 29 janvier 2027 de 20h00 à 22h00"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",

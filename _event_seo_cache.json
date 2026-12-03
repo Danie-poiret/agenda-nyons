@@ -3267,7 +3267,7 @@
       "practical": "Samedi 5 décembre 2026, de 20h30 à 22h. Renseignements : electron.nyons@gmail.com. Site : www.lelectron.fr.",
       "reader_question": "Envie de découvrir Les Turlupinades avec la Compagnie du Chien Noir ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Samedi 05 décembre 2026 de 20h30 à 22h00",
@@ -3305,7 +3305,7 @@
       "practical": "Téléthon 2026 à Nyons, du samedi 5 décembre 2026 à 00h00 au dimanche 6 décembre 2026 à 23h59.",
       "reader_question": "Serez-vous à Nyons pour le week-end du Téléthon 2026 ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Du samedi 05 décembre 2026 de 00h00 au dimanche 06 décembre 2026 à 23h59",
@@ -3421,7 +3421,7 @@
       "practical": "Dimanche 13 décembre 2026, de 17h à 18h30. Contact : electron.nyons@gmail.com. Informations : www.lelectron.fr.",
       "reader_question": "Envie de découvrir la comédie Cher Edouard à Nyons ce dimanche 13 décembre ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Dimanche 13 décembre 2026 de 17h00 à 18h30",
@@ -3536,7 +3536,7 @@
       "practical": "Mardi 29 décembre 2026, de 15h à 16h. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com. Plus d’informations sur theatrerevolt.com.",
       "reader_question": "Envie de retrouver les clés du traîneau avec la cie RêVOLT ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Mardi 29 décembre 2026 de 15h00 à 16h00",
@@ -3806,7 +3806,7 @@
       "practical": "Les Rencontres Barjavel ont lieu du vendredi 22 janvier à 9 h au samedi 23 janvier 2027 à 19 h. Contact : 04 75 26 50 36 ou l.flouret@nyons.com.",
       "reader_question": "Connaissiez-vous les liens de René Barjavel avec Nyons ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Du vendredi 22 janvier 2027 de 09h00 au samedi 23 janvier 2027 à 19h00",
@@ -7705,7 +7705,7 @@
       "practical": "Dimanche 18 avril 2027, de 8h à 18h. Premier tour des élections présidentielles à Nyons.",
       "reader_question": "Avez-vous noté la date du premier tour dans votre agenda ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Dimanche 18 avril 2027 de 08h00 à 18h00",
@@ -7743,7 +7743,7 @@
       "practical": "Dimanche 2 mai 2027, de 8 h à 18 h.",
       "reader_question": "Prévoyez-vous de voter lors du second tour le 2 mai 2027 ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Dimanche 02 mai 2027 de 08h00 à 18h00",
@@ -8010,7 +8010,7 @@
       "practical": "Mardi 12 janvier 2027, de 18h30 à 20h00, à la Maison de Pays. Renseignements : 04 75 26 50 00.",
       "reader_question": "Serez-vous présent à la cérémonie des vœux de la mairie le 12 janvier ?",
       "_fallback": false,
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Mardi 12 janvier 2027 de 18h30 à 20h00",
@@ -11214,7 +11214,7 @@
       "email": "",
       "website": "https://domainerocheville.com/"
     },
-    "generated_at": "2026-12-02T12:03:22.810948+00:00",
+    "generated_at": "2026-12-03T07:30:07.049982+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-909d0efe474f49b3",
@@ -11252,7 +11252,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:23.825301+00:00",
+    "generated_at": "2026-12-03T07:30:07.051035+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-4547265b252c08b9",
@@ -11290,7 +11290,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:41.529076+00:00",
+    "generated_at": "2026-12-03T07:30:09.736810+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-17e209539df9c640",
@@ -11329,7 +11329,7 @@
       "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-12-02T12:03:19.518457+00:00",
+    "generated_at": "2026-12-03T07:30:06.414033+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b4a0415b95d07d7f",
@@ -11367,7 +11367,7 @@
       "email": "regine3108@gmail.com",
       "website": "https://choraledesoliviers.fr/"
     },
-    "generated_at": "2026-12-02T12:03:32.612414+00:00",
+    "generated_at": "2026-12-03T07:30:09.296396+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-0efc033762d28039",
@@ -11406,7 +11406,7 @@
       "email": "uennyons@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:18.983447+00:00",
+    "generated_at": "2026-12-03T07:30:06.413689+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-0f38afe0b93d16ac",
@@ -11445,7 +11445,7 @@
       "email": "nyonsbc@gmail.com",
       "website": "https://www.nyonsbridgeclub.fr/"
     },
-    "generated_at": "2026-12-02T12:03:21.556092+00:00",
+    "generated_at": "2026-12-03T07:30:06.854666+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-ab4768482337e441",
@@ -11474,7 +11474,7 @@
       "reader_question": "Quelle préparation sucrée ou salée aimez-vous retrouver sur les stands associatifs ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Jeudi 03 décembre 2026 de 08h00 à 12h00.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Jeudi 03 décembre 2026 de 08h00 à 12h00",
@@ -11484,7 +11484,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:22.050106+00:00",
+    "generated_at": "2026-12-03T07:30:07.049637+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-12fa960d75df9805",
@@ -11513,7 +11513,7 @@
       "reader_question": "Viendrez-vous pour le parcours en famille ou pour les stands du Lions Club ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Vendredi 4 décembre 2026 : stands de 15 h à 19 h, parcours de 17 h 30 à 18 h 30. Place du Dr Bourdongle - 26110 Nyons.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Vendredi 4 décembre 2026 : stands de 15 h à 19 h, parcours de 17 h 30 à 18 h 30.",
@@ -11523,7 +11523,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:24.839096+00:00",
+    "generated_at": "2026-12-03T07:30:07.754518+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-505999d96af1b035",
@@ -11561,7 +11561,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:25.814881+00:00",
+    "generated_at": "2026-12-03T07:30:07.755243+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-55983cb655d51d62",
@@ -11589,7 +11589,7 @@
       "reader_question": "Avez-vous participé aux animations musicales du Téléthon sur cette place ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Samedi 05 décembre 2026 de 19h00 à 21h00. Devant La Belle Époque / Les Palmiers, place de la Libération Nord - 26110 NYONS.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Samedi 05 décembre 2026 de 19h00 à 21h00",
@@ -11599,7 +11599,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:26.725694+00:00",
+    "generated_at": "2026-12-03T07:30:07.967195+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-2dcab94deac5be87",
@@ -11639,7 +11639,7 @@
       "email": "cl26-3007@francepetanque.com",
       "website": "http://www.nyons-petanque.com"
     },
-    "generated_at": "2026-12-02T12:03:27.724326+00:00",
+    "generated_at": "2026-12-03T07:30:07.968061+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-ccabd5255ec62a83",
@@ -11719,7 +11719,7 @@
       "email": "uennyons@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:30.330347+00:00",
+    "generated_at": "2026-12-03T07:30:09.101418+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-4a2a975a6c1ea29c",
@@ -11758,7 +11758,7 @@
       "email": "communications.nyonsbc@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:33.601949+00:00",
+    "generated_at": "2026-12-03T07:30:09.297542+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-382ab912d3602bc4",
@@ -11835,7 +11835,7 @@
       "email": "communication@vignolis.fr",
       "website": "http://www.vignolis.fr"
     },
-    "generated_at": "2026-12-02T12:03:36.216580+00:00",
+    "generated_at": "2026-12-03T07:30:09.299611+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b91228732136b1b9",
@@ -14636,7 +14636,7 @@
       "email": "librairie.olivier@club-internet.fr",
       "website": "https://librairiedelolivier.fr"
     },
-    "generated_at": "2026-12-02T12:03:23.341117+00:00",
+    "generated_at": "2026-12-03T07:30:07.050295+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -14673,7 +14673,7 @@
       "email": "secretariat.assoc.e2mn@gmail.com",
       "website": "https://www.ecoledemusiquedenyons.com/"
     },
-    "generated_at": "2026-12-02T12:03:35.042635+00:00",
+    "generated_at": "2026-12-03T07:30:09.298704+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9c65f5e9dd3c5ee8",
@@ -14865,7 +14865,7 @@
       "email": "gaia.durivau@wanadoo.fr",
       "website": "https://www.les3platanes.com/"
     },
-    "generated_at": "2026-12-02T12:03:30.837999+00:00",
+    "generated_at": "2026-12-03T07:30:09.102067+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -14891,7 +14891,7 @@
       "reader_question": "Quelle création avez-vous remarquée aux Pépites du 31 ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie. Galerie \"Les Pépites du 31\". 31 rue des Déportés - 26110 NYONS.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
@@ -14901,7 +14901,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:18.456516+00:00",
+    "generated_at": "2026-12-03T07:30:06.413244+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b7978bc5a169f929",
@@ -14939,7 +14939,7 @@
       "email": "a.schneider@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:38.980361+00:00",
+    "generated_at": "2026-12-03T07:30:09.532241+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -15088,7 +15088,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-02T12:03:27.225836+00:00",
+    "generated_at": "2026-12-03T07:30:07.967491+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -15125,7 +15125,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-02T12:03:34.095689+00:00",
+    "generated_at": "2026-12-03T07:30:09.297811+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-960d70c89f80c6bc",
@@ -15164,7 +15164,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-02T12:03:44.088792+00:00",
+    "generated_at": "2026-12-03T07:30:09.738390+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -15200,7 +15200,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:35.435710+00:00",
+    "generated_at": "2026-12-03T07:30:09.299043+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -15227,7 +15227,7 @@
       "reader_question": "Quel pull de Noël choisirez-vous pour cet après-midi sur la place ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Samedi 19 décembre 2026 de 14h30 à 17h30. Place du Dr Bourdongle - 26110 NYONS.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Samedi 19 décembre 2026 de 14h30 à 17h30",
@@ -15237,7 +15237,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:40.758925+00:00",
+    "generated_at": "2026-12-03T07:30:09.732741+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9cf90a246f9728fb",
@@ -15313,7 +15313,7 @@
       "email": "nyonsnules@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:43.072316+00:00",
+    "generated_at": "2026-12-03T07:30:09.737728+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-2047c3e2aabf3c8a",
@@ -15339,7 +15339,7 @@
       "reader_question": "Avec qui aimeriez-vous faire un tour en calèche pendant les fêtes ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Mercredi 23 décembre 2026 de 10h00 à 16h00. Centre-ville de Nyons.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Mercredi 23 décembre 2026 de 10h00 à 16h00",
@@ -15349,7 +15349,7 @@
       "email": "uennyons@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:44.596178+00:00",
+    "generated_at": "2026-12-03T07:30:10.242511+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-44d53d59810685fe",
@@ -15387,7 +15387,7 @@
       "email": "comitefetesnyons@orange.fr",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:46.627264+00:00",
+    "generated_at": "2026-12-03T07:30:11.333212+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-86c68e2972cd8b74",
@@ -15426,7 +15426,7 @@
       "email": "",
       "website": "https://maisondeshuilesetolives.fr/"
     },
-    "generated_at": "2026-12-02T12:03:41.007315+00:00",
+    "generated_at": "2026-12-03T07:30:09.733256+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-5636eb201ef9dd12",
@@ -15465,7 +15465,7 @@
       "email": "contact@tcnyons.fr",
       "website": "https://tenup.fft.fr/club/50260234"
     },
-    "generated_at": "2026-12-02T12:03:28.603542+00:00",
+    "generated_at": "2026-12-03T07:30:08.887781+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-19d7282cb37d6eed",
@@ -15504,7 +15504,7 @@
       "email": "usm.esport19@gmail.com",
       "website": "https://www.usmesport.com/"
     },
-    "generated_at": "2026-12-02T12:03:37.201928+00:00",
+    "generated_at": "2026-12-03T07:30:09.300265+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-cf55e5d95dd7b66e",
@@ -16418,7 +16418,7 @@
       "why_it_matters": "L’exposition met en regard les campagnes d’hier et les droits défendus aujourd’hui. Les affiches donnent une forme concrète à cette histoire collective : elles permettent de regarder les mots et les images choisis pour porter ces revendications.",
       "practical": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h. Lieu : Espace Roumanille, à Nyons. Le vernissage était annoncé le samedi 28 novembre à midi, après la marche. Renseignements par téléphone au 04 75 26 43 26.",
       "reader_question": "Vous souvenez-vous d’une affiche ou d’une mobilisation du Planning familial à Nyons ?",
-      "verified_at": "2026-12-02",
+      "verified_at": "2026-12-03",
       "_reviewed": "planning-2026-11-30"
     },
     "practical": {
@@ -16429,7 +16429,7 @@
       "email": "",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-12-02T12:03:20.037794+00:00",
+    "generated_at": "2026-12-03T07:30:06.649006+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-19815ebcc0e18ffb",
@@ -16567,7 +16567,7 @@
       "reader_question": "Quel souvenir de l’histoire du Planning familial à Nyons aimeriez-vous retrouver dans ce film ?",
       "seo_title": "Le combat continue… 50 ans de Planning Familial à Nyons",
       "meta_description": "Le jeudi 3 décembre, une soirée revient sur un demi-siècle de Planning familial à Nyons. Le documentaire de Catherine Benzoni et Jean Franco sera projeté à…",
-      "verified_at": "2026-12-02",
+      "verified_at": "2026-12-03",
       "_reviewed": "rewrite24-2026-11-30",
       "practical": "Jeudi 03 décembre 2026 de 19h00 à 23h00. Maison de Pays — salle Coline Serreau. Nyons, 26110."
     },
@@ -16579,7 +16579,7 @@
       "email": "secretariatnyons@leplanningfamilial26.org",
       "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
     },
-    "generated_at": "2026-12-02T12:03:21.052219+00:00",
+    "generated_at": "2026-12-03T07:30:06.854100+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -16615,7 +16615,7 @@
       "email": "jimmy26110@hotmail.fr",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:25.329091+00:00",
+    "generated_at": "2026-12-03T07:30:07.754955+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-896b1372d0c75f76",
@@ -16692,7 +16692,7 @@
       "email": "contact@larboretum.co",
       "website": "https://www.larboretum.co/projets/"
     },
-    "generated_at": "2026-12-02T12:03:29.107112+00:00",
+    "generated_at": "2026-12-03T07:30:08.888098+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3845f8627c2ced6d",
@@ -16720,7 +16720,7 @@
       "reader_question": "Avez-vous déjà entendu Jungle Groove à Nyons ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Vendredi 04 décembre 2026 de 18h30 à 23h30. Maison de Pays. 128 Promenade de la Digue - 26110 NYONS.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Vendredi 04 décembre 2026 de 18h30 à 23h30",
@@ -16730,7 +16730,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:24.349008+00:00",
+    "generated_at": "2026-12-03T07:30:07.280278+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-24f437bd0ee1afdf",
@@ -16770,7 +16770,7 @@
       "email": "lhumanitas.123@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:37.588753+00:00",
+    "generated_at": "2026-12-03T07:30:09.300527+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-f51161d76e0cd04e",
@@ -16809,7 +16809,7 @@
       "email": "l.flouret@nyons.com",
       "website": "https://www.cinema-arlequin.fr/#home"
     },
-    "generated_at": "2026-12-02T12:03:43.577828+00:00",
+    "generated_at": "2026-12-03T07:30:09.737975+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -19515,7 +19515,7 @@
       "reader_question": "Connaissiez-vous la stèle dédiée à ces combattants et victimes civiles ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Samedi 05 décembre 2026 de 09h30 à 12h00. Monument aux morts, Promenade de la Digue - 26110 Nyons.",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-03"
     },
     "practical": {
       "date_time": "Samedi 05 décembre 2026 de 09h30 à 12h00",
@@ -19525,10 +19525,48 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-02T12:03:28.107486+00:00",
+    "generated_at": "2026-12-03T07:30:08.887387+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-fe4e54f629f43b2b",
+    "anecdote_assignment_version": 101
+  },
+  "https://www.nyons.com/agenda/concert-dingrid-courreges/": {
+    "hash": "e8e960393e90e08ee4ad0cb760cbb47c9a824cf911f061a22aae499f865e76e8",
+    "slug": "concert-dingrid-courreges-2027-01-29",
+    "event": {
+      "title": "Concert d’Ingrid Courrèges",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "summary": "Étape de la tourmée \"Premières Lignes 2027\" à la Maison de Pays.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/concert-dingrid-courreges/"
+    },
+    "editorial": {
+      "seo_title": "Concert d’Ingrid Courrèges à Nyons",
+      "meta_description": "Concert d’Ingrid Courrèges : Vendredi 29 janvier 2027 de 20h00 à 22h00. Maison de Pays",
+      "intro": "À Nyons, le concert d’Ingrid Courrèges a lieu le 29 janvier 2027. Étape de la tourmée \"Premières Lignes 2027\" à la Maison de Pays.",
+      "story": "Concert d’Ingrid Courrèges vendredi 29 janvier 2027 à la",
+      "why_it_matters": "Assister à ce concert, c’est prendre le temps d’écouter les musiciens en direct. Gardez les horaires et l’adresse sous la main pour rejoindre le lieu du concert avant le début.",
+      "practical": "Vendredi 29 janvier 2027 de 20h00 à 22h00, Maison de Pays, 128 Promenade de la Digue - 26110 NYONS.",
+      "reader_question": "Qu’aimeriez-vous retrouver dans ce concert ?",
+      "_fallback": true,
+      "verified_at": "2026-12-03"
+    },
+    "practical": {
+      "date_time": "Vendredi 29 janvier 2027 de 20h00 à 22h00",
+      "location_name": "Maison de Pays",
+      "address": "128 Promenade de la Digue - 26110 NYONS",
+      "phone": "",
+      "email": "",
+      "website": "https://www.ingridcourreges.com/nos-prochains-rdv"
+    },
+    "generated_at": "2026-12-03T07:30:13.294309+00:00",
+    "model": "gpt-5.6-terra",
+    "prompt_version": 10,
+    "anecdote_id": "topic-2b29e39d667832bc",
     "anecdote_assignment_version": 101
   }
 }

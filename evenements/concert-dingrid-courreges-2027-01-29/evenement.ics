@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concert-dingrid-courreges-2027-01-29@agenda.vivreanyons.fr
+DTSTAMP:20261203T073013Z
+DTSTART;TZID=Europe/Paris:20270129T200000
+DTEND;TZID=Europe/Paris:20270129T220000
+SUMMARY:Concert d’Ingrid Courrèges
+DESCRIPTION:Étape de la tourmée "Premières Lignes 2027" à la Maison de Pays.\nhttps://agenda.vivreanyons.fr/evenements/concert-dingrid-courreges-2027-01-29/
+LOCATION:Maison de Pays — 128 Promenade de la Digue - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/concert-dingrid-courreges-2027-01-29/
+END:VEVENT
+END:VCALENDAR
