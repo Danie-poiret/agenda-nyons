@@ -1672,6 +1672,22 @@
       "version": 1,
       "generated_at": "2026-12-03T07:30:15.293139+00:00",
       "source_url": "https://www.nyons.com/agenda/concert-dingrid-courreges/"
+    },
+    "cueillette-solidaire-des-olives-de-nyons-2026-12-12": {
+      "text": "À retenir pour Cueillette solidaire des olives de Nyons : La remise des bénéfices est prévue lors de la Fête de l’Olive Piquée ; le nom de la bénéficiaire n’est pas indiqué dans l’annonce.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-05T11:23:36.592426+00:00",
+      "source_url": "https://www.nyons.com/agenda/cueillette-solidaire-des-olives-de-nyons-5/"
+    },
+    "concert-de-noel-au-temple-2026-12-20": {
+      "text": "À retenir pour Concert de Noël au Temple : Le répertoire annoncé puise dans les chants de Noël anciens et traditionnels. Le public est invité à prendre part à ce moment musical. Jean-Paul et Isabelle Finck interviennent à l’orgue, aux côtés du chœur. L’annonce municipale réserve un créneau de deux heures, jusqu’à 18 h, sans détailler l’ordre des œuvres.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-05T11:23:36.599911+00:00",
+      "source_url": "https://www.nyons.com/agenda/concert-de-noel-au-temple/"
     }
   }
 }

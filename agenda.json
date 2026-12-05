@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-03T07:30:05.259722+00:00",
-  "count": 206,
+  "updated_at": "2026-12-05T11:23:04.222131+00:00",
+  "count": 203,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -6740,52 +6740,6 @@
       }
     },
     {
-      "title": "Exposition « libre d’être »",
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-03",
-      "summary": "Au Préau des Arts, l’exposition « Libre d’être » accompagne les cinquante ans du Planning familial de Nyons. Les œuvres sont présentées du 27 novembre au 3 décembre, avec des heures de visite différentes le dimanche et le jeudi.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/exposition-libre-detre/",
-      "practical": {
-        "date_time": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
-        "location_name": "Préau des Arts",
-        "address": "8 rue Pierre Toesca - 26110 NYONS",
-        "phone": "0475264326",
-        "email": "secretariatnyons@leplanningfamilial26.org",
-        "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-libre-detre-2026-11-27/",
-      "start_time": "16:00",
-      "end_time": "14:00",
-      "date_label": "Du 27 novembre au 3 décembre 2026 : 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h."
-    },
-    {
-      "title": "Le Planning c’est aussi notre histoire",
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-03",
-      "summary": "À Nyons, l’Espace Roumanille accueille une exposition consacrée au parcours du Planning familial. Du 28 novembre au 3 décembre 2026, des affiches permettent de suivre son histoire, depuis ses débuts en 1956 jusqu’aux mobilisations actuelles.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/le-planning-cest-aussi-notre-histoire/",
-      "practical": {
-        "date_time": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h.",
-        "location_name": "Espace Roumanille",
-        "address": "26110 Nyons",
-        "phone": "04 75 26 43 26",
-        "email": "",
-        "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/",
-      "start_time": "16:00",
-      "end_time": "14:00",
-      "date_label": "Du 28 novembre au 3 décembre 2026 : de 16 h à 18 h 30, sauf dimanche et jeudi de 10 h à 14 h."
-    },
-    {
       "title": "Cinéma — La Maison des Femmes",
       "film_title": "La Maison des Femmes",
       "kind": "cinema",
@@ -7033,29 +6987,6 @@
           ]
         ]
       }
-    },
-    {
-      "title": "50 ans de Planning Familial",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "summary": "Le Planning familial de Nyons ouvre ses locaux le mercredi 2 décembre, de 13 h à 17 h. Une occasion de rencontrer l’équipe pendant la semaine qui célèbre les cinquante ans de l’association locale.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/50-ans-de-planning-familial/",
-      "practical": {
-        "date_time": "Mercredi 02 décembre 2026 de 13h00 à 17h00",
-        "location_name": "Planning familial de Nyons — 1er étage",
-        "address": "4 place Jacques Martin Deydier, 26110 Nyons",
-        "phone": "0475264326",
-        "email": "secretariatnyons@leplanningfamilial26.org",
-        "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/50-ans-de-planning-familial-2026-12-02/",
-      "start_time": "13:00",
-      "end_time": "17:00",
-      "date_label": "Mercredi 02 décembre 2026 de 13h00 à 17h00"
     },
     {
       "title": "Cinéma — Congo Boy",
@@ -7673,75 +7604,6 @@
       }
     },
     {
-      "title": "Le combat continue… 50 ans de Planning Familial à Nyons",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Le jeudi 3 décembre, une soirée revient sur un demi-siècle de Planning familial à Nyons. Le documentaire de Catherine Benzoni et Jean Franco sera projeté à 19 h, salle Coline-Serreau à la Maison de Pays.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/le-combat-continue-50-ans-de-planning-familial-a-nyons/",
-      "practical": {
-        "date_time": "Jeudi 03 décembre 2026 de 19h00 à 23h00",
-        "location_name": "Maison de Pays — salle Coline Serreau",
-        "address": "Nyons, 26110",
-        "phone": "0475264326",
-        "email": "secretariatnyons@leplanningfamilial26.org",
-        "website": "https://www.planning-familial.org/fr/le-planning-familial-de-la-drome-26/permanences-nyons-728"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/le-combat-continue-50-ans-de-planning-familial-a-nyons-2026-12-03/",
-      "start_time": "19:00",
-      "end_time": "23:00",
-      "date_label": "Jeudi 03 décembre 2026 de 19h00 à 23h00"
-    },
-    {
-      "title": "Tournoi de Bridge du Téléthon",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Les joueurs de bridge ont rendez-vous à l’Espace Roumanille le jeudi 3 décembre. Nyons Bridge Club y organise un tournoi solidaire, de 14 h à 18 h.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/tournoi-de-bridge-du-telethon/",
-      "practical": {
-        "date_time": "Jeudi 03 décembre 2026 de 14h00 à 18h00",
-        "location_name": "",
-        "address": "Espace Roumanille, Draye de Meyne - 26110 NYONS",
-        "phone": "06 41 53 49 23",
-        "email": "nyonsbc@gmail.com",
-        "website": "https://www.nyonsbridgeclub.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/tournoi-de-bridge-du-telethon-2026-12-03/",
-      "start_time": "14:00",
-      "end_time": "18:00",
-      "date_label": "Jeudi 03 décembre 2026 de 14h00 à 18h00"
-    },
-    {
-      "title": "Vente de sucrés et salés du Téléthon",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "summary": "Sur le marché de Nyons, la matinée du jeudi 3 décembre est aussi consacrée à la solidarité. Le Comité des Fêtes et de Loisirs propose une vente pour le Téléthon.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/vente-de-sucres-et-sales-du-telethon/",
-      "practical": {
-        "date_time": "Jeudi 03 décembre 2026 de 08h00 à 12h00",
-        "location_name": "",
-        "address": "",
-        "phone": "",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/vente-de-sucres-et-sales-du-telethon-2026-12-03/",
-      "start_time": "08:00",
-      "end_time": "12:00",
-      "date_label": "Jeudi 03 décembre 2026 de 08h00 à 12h00"
-    },
-    {
       "title": "30e édition du Noël au Domaine Rocheville",
       "start_date": "2026-12-04",
       "end_date": "2026-12-05",
@@ -7866,9 +7728,9 @@
         "website": ""
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04/",
+      "date_label": "Les 4 et 5 décembre 2026 de 9 h à 18 h ; le 6 décembre de 9 h à 16 h.",
       "start_time": "09:00",
-      "end_time": "16:00",
-      "date_label": "Les 4 et 5 décembre 2026 de 9 h à 18 h ; le 6 décembre de 9 h à 16 h."
+      "end_time": "16:00"
     },
     {
       "title": "Vin chaud et crêpes du Téléthon",
@@ -7891,6 +7753,29 @@
       "start_time": "10:00",
       "end_time": "18:00",
       "date_label": "Vendredi 04 décembre 2026 de 10h00 à 18h00"
+    },
+    {
+      "title": "« Le sacré dans l’art moderne »",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "summary": "Le vendredi 4 décembre à 18 h, Marie-Hélène Adam propose de regarder l’art moderne à travers son rapport au sacré. La conférence se tient à la Maison de Pays.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/le-sacre-dans-lart-moderne/",
+      "practical": {
+        "date_time": "Vendredi 04 décembre 2026 de 18h00 à 20h00",
+        "location_name": "Maison de Pays",
+        "address": "128 Promenade de la Digue - 26110 NYONS",
+        "phone": "0783787742",
+        "email": "mhadam.conf@gmail.com",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/le-sacre-dans-lart-moderne-2026-12-04/",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "date_label": "Vendredi 04 décembre 2026 de 18h00 à 20h00"
     },
     {
       "title": "Animation musicale du Téléthon",
@@ -9404,6 +9289,28 @@
       "date_label": "Samedi 12 décembre 2026 de 13h30 à 19h30"
     },
     {
+      "title": "Cueillette solidaire des olives de Nyons",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "summary": "La dernière date annoncée pour la récolte solidaire des oliviers communaux est le samedi 12 décembre. Les bénévoles se retrouvent à Nyons dès 7 h 30 au Centre Technique Municipal, avant une matinée de cueillette prévue jusqu’à midi.",
+      "categories": [
+        "Solidarité / Santé"
+      ],
+      "url": "https://www.nyons.com/agenda/cueillette-solidaire-des-olives-de-nyons-5/",
+      "practical": {
+        "date_time": "Samedi 12 décembre 2026 de 07h30 à 12h00",
+        "location_name": "Centre Technique Municipal",
+        "address": "66 avenue Frédéric Mistral - 26110 NYONS",
+        "phone": "04 75 26 50 00",
+        "email": "r.viarsac@nyons.com",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olives-de-nyons-2026-12-12/",
+      "start_time": "07:30",
+      "end_time": "12:00",
+      "date_label": "Samedi 12 décembre 2026 de 07h30 à 12h00"
+    },
+    {
       "title": "Karaoké de Noël",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
@@ -10560,6 +10467,28 @@
       "start_time": "09:30",
       "end_time": "16:00",
       "date_label": "Samedi 19 décembre 2026 de 09h30 à 16h00"
+    },
+    {
+      "title": "Concert de Noël au Temple",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "summary": "Le dimanche 20 décembre, le Temple de Nyons réunit des voix et l’orgue pour un concert de Noël. Jean-Paul et Isabelle Finck sont annoncés avec le Chœur des Trois Vallées, à partir de 16 h.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/concert-de-noel-au-temple/",
+      "practical": {
+        "date_time": "Dimanche 20 décembre 2026 de 16h00 à 18h00",
+        "location_name": "Temple",
+        "address": "1 avenue Paul Laurens - 26110 NYONS",
+        "phone": "0686830451",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-de-noel-au-temple-2026-12-20/",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "date_label": "Dimanche 20 décembre 2026 de 16h00 à 18h00"
     },
     {
       "title": "Ciné-goûter de Noël",

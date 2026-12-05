@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cueillette-solidaire-des-olives-de-nyons-2026-12-12-20261212@agenda.viv
+ reanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261212T073000
+DTEND;TZID=Europe/Paris:20261212T120000
+SUMMARY:Cueillette solidaire des olives de Nyons
+LOCATION:Centre Technique Municipal — 66 avenue Frédéric Mistral - 2611
+ 0 NYONS
+DESCRIPTION:La dernière date annoncée pour la récolte solidaire des oliv
+ iers communaux est le samedi 12 décembre. Les bénévoles se retrouvent 
+ à Nyons dès 7 h 30 au Centre Technique Municipal\, avant une matinée de
+  cueillette prévue jusqu’à midi.\nSamedi 12 décembre 2026 de 07h30 à
+  12h00
+URL:https://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olive
+ s-de-nyons-2026-12-12/
+END:VEVENT
+END:VCALENDAR

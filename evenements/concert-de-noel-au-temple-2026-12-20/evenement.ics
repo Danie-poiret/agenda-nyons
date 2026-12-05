@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concert-de-noel-au-temple-2026-12-20-20261220@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261220T160000
+DTEND;TZID=Europe/Paris:20261220T180000
+SUMMARY:Concert de Noël au Temple
+LOCATION:Temple — 1 avenue Paul Laurens - 26110 NYONS
+DESCRIPTION:Le dimanche 20 décembre\, le Temple de Nyons réunit des voix 
+ et l’orgue pour un concert de Noël. Jean-Paul et Isabelle Finck sont an
+ noncés avec le Chœur des Trois Vallées\, à partir de 16 h.\nDimanche 2
+ 0 décembre 2026 de 16h00 à 18h00
+URL:https://agenda.vivreanyons.fr/evenements/concert-de-noel-au-temple-2026
+ -12-20/
+END:VEVENT
+END:VCALENDAR
