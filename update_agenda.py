@@ -315,6 +315,38 @@ def scrape_all():
 
     return events
 
+def retain_ongoing_events(events):
+    """Keep an ongoing announcement when its dated source still confirms it.
+
+    Municipal listing pages can omit an event before its last day. A missing
+    card alone must not remove a still-confirmed weekend event from today.
+    """
+    previous = load_json_file(OUT).get('events', [])
+    known = {event['url'] for event in events}
+    today = paris_today().isoformat()
+    result = list(events)
+    session = requests.Session()
+    for event in previous:
+        if (event.get('kind') == 'cinema' or event.get('url') in known
+                or not event.get('start_date', '9999') <= today <= event.get('end_date', '')):
+            continue
+        try:
+            response = session.get(event['url'], headers=HEADERS, timeout=TIMEOUT)
+            if response.status_code != 200:
+                continue
+            data = extract_event_detail_data(response.text, event['url'])
+            dates = [parse_match(match) for match in DATE_RE.finditer(
+                (data.get('practical') or {}).get('date_time', ''))]
+            if not dates or dates[0] != event['start_date'] or dates[-1] != event['end_date']:
+                continue
+        except requests.RequestException:
+            continue
+        result.append(event)
+        known.add(event['url'])
+        print('ANNONCE EN COURS CONFIRMÉE — ' + event['title'])
+    return sorted(result, key=lambda event: (event['start_date'], event['title'].lower()))
+
+
 def write_agenda(events):
     payload = {
         "source": BASE,
@@ -2686,7 +2718,7 @@ def generate_seo_pages(events):
 
 
 def main():
-    events = merge_cinema_events(scrape_all())
+    events = retain_ongoing_events(merge_cinema_events(scrape_all()))
     write_agenda(events)
     generate_event_pages(events)
     generate_cinema_pages()

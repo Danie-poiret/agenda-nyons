@@ -17,7 +17,7 @@ class DecemberReviewTests(unittest.TestCase):
         return next(v for k,v in self.rows.items() if fragment in k)
 
     def test_december_copy_is_original_and_survives_no_api(self):
-        self.assertEqual(len(self.rows),27)
+        self.assertEqual(len(self.rows),29)
         for row in self.rows.values():
             event=row['event']
             with self.subTest(event=event['title']):
