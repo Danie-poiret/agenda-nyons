@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
   "temperature": 8.0,
-  "observation": "12 h 00",
+  "observation": "18 h 00",
   "isForecast": true,
   "min": 3.0,
   "max": 10.0,
   "rain": 0.0,
   "wind": 6.0,
   "windMax": 7.0,
-  "description": "Partiellement couvert",
-  "fetched_at": "2026-12-05T12:23:37.910086+01:00"
+  "description": "Pluie éparse à proximité",
+  "fetched_at": "2026-12-05T16:41:15.676106+01:00"
 }
