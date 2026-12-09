@@ -17,7 +17,7 @@ class DecemberReviewTests(unittest.TestCase):
         return next(v for k,v in self.rows.items() if fragment in k)
 
     def test_december_copy_is_original_and_survives_no_api(self):
-        self.assertEqual(len(self.rows),29)
+        self.assertEqual(len(self.rows),30)
         for row in self.rows.values():
             event=row['event']
             with self.subTest(event=event['title']):
@@ -28,6 +28,19 @@ class DecemberReviewTests(unittest.TestCase):
                     self.assertTrue(ed[field])
                 other=deepcopy(event);other['start_date']='2027-12-01'
                 self.assertIsNone(reviewed_record(other))
+
+    def test_trait_union_christmas_programme_and_calendar_survive_refresh(self):
+        row=self.row('journee-de-noel-du-trait-dunion')
+        event=row['event'];ed=reviewed_editorial(event)
+        self.assertFalse(event_copy_issues(event,row['source_text'],ed))
+        for fact in ('2 €','trottinette électrique','console rétro gaming','Air Fryer','machine à café','bons d’achat','pain d’épices maison','sablés','chocolats','Squishie','bracelets','chapeaux'):
+            self.assertIn(fact,ed['story'])
+        self.assertIn('colonies de vacances',ed['why_it_matters'])
+        self.assertIn('Cabanon en bois',ed['practical'])
+        calendar=reviewed_calendar(event).replace('\r\n ','')
+        self.assertIn('DTSTART;TZID=Europe/Paris:20261220T100000',calendar)
+        self.assertIn('DTEND;TZID=Europe/Paris:20261220T170000',calendar)
+        self.assertEqual(local_editorial(event,'Fresh scrape',{},'Ignored'),ed)
 
     def test_gallery_and_sale_use_daily_sessions_not_continuous_opening(self):
         gallery=self.row('heures-douces')['event']

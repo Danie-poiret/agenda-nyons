@@ -1434,5 +1434,48 @@
       "reader_question": "Quel chant de Noël aimeriez-vous retrouver au Temple ?",
       "_reviewed": "december-2026-12-05"
     }
+  },
+  "https://www.nyons.com/agenda/journee-de-noel-du-trait-dunion/": {
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "slug": "journee-de-noel-du-trait-dunion-2026-12-20",
+    "event": {
+      "title": "Journée de Noël du Trait d’Union",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "summary": "",
+      "categories": [
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/journee-de-noel-du-trait-dunion/"
+    },
+    "source_text": "Journée de Noël du Trait d’Union Journée de Noël du Trait d’Union Exporter l'événement dimanche 20 décembre 2026 Vie associative Retour Journée de Noël de l’association Le Trait d’Union, dimanche 20 décembre au cabanon en bois installé place du Dr Bourdongle, de 10h à 17h. Au programme : Grande tombola de Noël à 2 € le billet, avec de nombreux lots à gagner (trottinette électrique, console rétro gaming, machine à café, Air Fryer, bons d’achats, etc… Stand « douceurs de Noël », avec chocolats, sablés, pain d’épices maison. Décoration et cadeaux (Squishie, bracelets, chapeau, etc…). L’argent récolté est destiné aux jeunes de l’association pour financer des projets pédagogiques, des colonies de vacances et des activités loisirs et sportives. Dimanche 20 décembre 2026 de 10h00 à 17h00 Place du Dr Bourdongle - 26110 NYONS remyrambure@orange.fr 0672532577 https://www.nyons.com/annuaire/le-trait-dunion/",
+    "sources": [
+      {
+        "label": "Programme municipal — Journée de Noël du Trait d’Union",
+        "url": "https://www.nyons.com/agenda/journee-de-noel-du-trait-dunion/"
+      }
+    ],
+    "practical_base": {
+      "date_time": "Dimanche 20 décembre 2026 de 10h00 à 17h00",
+      "location_name": "",
+      "address": "Place du Dr Bourdongle - 26110 NYONS",
+      "phone": "0672532577",
+      "email": "remyrambure@orange.fr",
+      "website": ""
+    },
+    "practical_updates": {
+      "location_name": "Cabanon en bois, place du Dr Bourdongle",
+      "date_time": "Dimanche 20 décembre 2026 de 10 h à 17 h."
+    },
+    "editorial": {
+      "seo_title": "Noël du Trait d’Union à Nyons : tombola et douceurs le 20 décembre",
+      "meta_description": "Le 20 décembre 2026, Le Trait d’Union tient son cabanon de Noël place du Dr Bourdongle à Nyons : tombola à 2 €, douceurs et cadeaux, de 10 h à 17 h.",
+      "intro": "Le Trait d’Union installe son rendez-vous de Noël dans le cabanon en bois de la place du Dr Bourdongle. Dimanche 20 décembre 2026, l’association y accueille les visiteurs entre 10 h et 17 h pour soutenir les projets de ses jeunes.",
+      "story": "Sur place, trois propositions sont annoncées : participer à la tombola, choisir des gourmandises ou trouver des décorations et des cadeaux. Le billet de tombola coûte 2 €. Parmi les lots figurent une trottinette électrique, une console rétro gaming, un Air Fryer, une machine à café et des bons d’achat. Côté gourmandises, le stand propose du pain d’épices maison, des sablés et des chocolats. Des Squishie, des bracelets et des chapeaux complètent les idées de cadeaux.",
+      "why_it_matters": "Les recettes serviront aux jeunes du Trait d’Union : l’association annonce le financement de projets pédagogiques, de départs en colonies de vacances et d’activités de loisirs ou de sport. Les achats et les billets de tombola contribuent ainsi aux actions de l’association.",
+      "reader_question": "Quel projet aimeriez-vous voir les jeunes du Trait d’Union réaliser grâce à cette journée ?",
+      "_reviewed": "december-2026-12-09"
+    }
   }
 }
