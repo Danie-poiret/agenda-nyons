@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:journee-de-noel-du-trait-dunion-2026-12-20-20261220@agenda.vivreanyons.
+ fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20261220T100000
+DTEND;TZID=Europe/Paris:20261220T170000
+SUMMARY:Journée de Noël du Trait d’Union
+LOCATION:Cabanon en bois\, place du Dr Bourdongle — Place du Dr Bourdongl
+ e - 26110 NYONS
+DESCRIPTION:Le Trait d’Union installe son rendez-vous de Noël dans le ca
+ banon en bois de la place du Dr Bourdongle. Dimanche 20 décembre 2026\, l
+ ’association y accueille les visiteurs entre 10 h et 17 h pour soutenir 
+ les projets de ses jeunes.\nDimanche 20 décembre 2026 de 10 h à 17 h.
+URL:https://agenda.vivreanyons.fr/evenements/journee-de-noel-du-trait-dunio
+ n-2026-12-20/
+END:VEVENT
+END:VCALENDAR

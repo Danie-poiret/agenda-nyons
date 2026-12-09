@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21@agenda.vivreanyons.fr
+DTSTAMP:20261209T075703Z
+DTSTART;TZID=Europe/Paris:20270121T180000
+DTEND;TZID=Europe/Paris:20270121T200000
+SUMMARY:Réunion d’information sur les obligations légales de débrousaillement
+DESCRIPTION:En présence des deux agents en charge des obligations légales de débroussaillement (OLD) du Syndicat mixte du Parc naturel régional des Baronnies provençales.\nhttps://agenda.vivreanyons.fr/evenements/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21/
+LOCATION:
+URL:https://agenda.vivreanyons.fr/evenements/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21/
+END:VEVENT
+END:VCALENDAR

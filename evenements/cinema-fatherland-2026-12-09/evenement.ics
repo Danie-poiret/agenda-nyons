@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:fatherland-2026-12-09-2100@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261209T200000Z
 SUMMARY:Fatherland — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -19,7 +19,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09
 END:VEVENT
 BEGIN:VEVENT
 UID:fatherland-2026-12-11-1630@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261211T153000Z
 SUMMARY:Fatherland — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -34,7 +34,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09
 END:VEVENT
 BEGIN:VEVENT
 UID:fatherland-2026-12-12-1445@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261212T134500Z
 SUMMARY:Fatherland — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -49,7 +49,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09
 END:VEVENT
 BEGIN:VEVENT
 UID:fatherland-2026-12-13-1915@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261213T181500Z
 SUMMARY:Fatherland — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -64,7 +64,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09
 END:VEVENT
 BEGIN:VEVENT
 UID:fatherland-2026-12-14-1630@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261214T153000Z
 SUMMARY:Fatherland — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -79,7 +79,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-fatherland-2026-12-09
 END:VEVENT
 BEGIN:VEVENT
 UID:fatherland-2026-12-15-1830@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261215T173000Z
 SUMMARY:Fatherland — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons

@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:gruffalo-de-pere-en-fils-2026-10-31-1700@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261031T160000Z
 SUMMARY:Gruffalo\, de père en fils — Séance spéciale Halloween — c
  iné-goûter
@@ -20,7 +20,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-gruffalo-de-pere-en-f
 END:VEVENT
 BEGIN:VEVENT
 UID:gruffalo-de-pere-en-fils-2026-12-09-1730@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261209T163000Z
 SUMMARY:Gruffalo\, de père en fils — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -35,7 +35,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-gruffalo-de-pere-en-f
 END:VEVENT
 BEGIN:VEVENT
 UID:gruffalo-de-pere-en-fils-2026-12-12-1630@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261212T153000Z
 SUMMARY:Gruffalo\, de père en fils — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -50,7 +50,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-gruffalo-de-pere-en-f
 END:VEVENT
 BEGIN:VEVENT
 UID:gruffalo-de-pere-en-fils-2026-12-12-1730@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261212T163000Z
 SUMMARY:Gruffalo\, de père en fils — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -65,7 +65,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-gruffalo-de-pere-en-f
 END:VEVENT
 BEGIN:VEVENT
 UID:gruffalo-de-pere-en-fils-2026-12-15-1715@agenda.vivreanyons.fr
-DTSTAMP:20261206T154258Z
+DTSTAMP:20261209T075703Z
 DTSTART:20261215T161500Z
 SUMMARY:Gruffalo\, de père en fils — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
