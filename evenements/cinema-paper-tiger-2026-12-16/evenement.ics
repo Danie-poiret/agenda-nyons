@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:paper-tiger-2026-12-16-2100@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261216T200000Z
 SUMMARY:Paper Tiger — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -19,7 +19,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-paper-tiger-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:paper-tiger-2026-12-19-1630@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261219T153000Z
 SUMMARY:Paper Tiger — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -34,7 +34,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-paper-tiger-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:paper-tiger-2026-12-22-1845@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261222T174500Z
 SUMMARY:Paper Tiger — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons

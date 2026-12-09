@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART;TZID=Europe/Paris:20270121T180000
 DTEND;TZID=Europe/Paris:20270121T200000
 SUMMARY:Réunion d’information sur les obligations légales de débrousaillement

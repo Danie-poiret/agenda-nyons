@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ardeche-2026-12-09-1645@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261209T154500Z
 SUMMARY:Ardèche — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -18,7 +18,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:ardeche-2026-12-11-1900@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261211T180000Z
 SUMMARY:Ardèche — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -32,7 +32,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:ardeche-2026-12-12-1445@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261212T134500Z
 SUMMARY:Ardèche — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -46,7 +46,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:ardeche-2026-12-12-2100@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261212T200000Z
 SUMMARY:Ardèche — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -60,7 +60,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:ardeche-2026-12-13-1700@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261213T160000Z
 SUMMARY:Ardèche — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -74,7 +74,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-ardeche-2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:ardeche-2026-12-15-1445@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261215T134500Z
 SUMMARY:Ardèche — Version non précisée
 LOCATION:28 place de la Libération\, 26110 Nyons

@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:marie-antoinette-2026-12-05-1615@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261205T151500Z
 SUMMARY:Marie Antoinette — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -19,7 +19,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-marie-antoinette-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:marie-antoinette-2026-12-07-2100@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261207T200000Z
 SUMMARY:Marie Antoinette — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -34,7 +34,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-marie-antoinette-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:marie-antoinette-2026-12-08-1800@agenda.vivreanyons.fr
-DTSTAMP:20261209T075703Z
+DTSTAMP:20261209T210756Z
 DTSTART:20261208T170000Z
 SUMMARY:Marie Antoinette — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
