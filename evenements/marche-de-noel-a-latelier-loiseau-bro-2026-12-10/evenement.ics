@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:marche-de-noel-a-latelier-loiseau-bro-2026-12-10@agenda.vivreanyons.fr
+DTSTAMP:20261210T225227Z
+DTSTART;TZID=Europe/Paris:20261210T110000
+DTEND;TZID=Europe/Paris:20261212T200000
+SUMMARY:Marché de Noël à l’atelier L’Oiseau-Bro
+DESCRIPTION:Marché de Noël poteries et dessin\nhttps://agenda.vivreanyons.fr/evenements/marche-de-noel-a-latelier-loiseau-bro-2026-12-10/
+LOCATION:7 rue du Pontias
+URL:https://agenda.vivreanyons.fr/evenements/marche-de-noel-a-latelier-loiseau-bro-2026-12-10/
+END:VEVENT
+END:VCALENDAR

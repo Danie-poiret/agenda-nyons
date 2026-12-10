@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13@agenda.vivreanyons.fr
+DTSTAMP:20261210T225227Z
+DTSTART;TZID=Europe/Paris:20270113T170000
+DTEND;TZID=Europe/Paris:20270113T190000
+SUMMARY:Réunion pour ma mise en place du Conseil Municipal des Jeunes
+DESCRIPTION:Ta voix compte\, viens la faire entendre !\nhttps://agenda.vivreanyons.fr/evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/
+LOCATION:
+URL:https://agenda.vivreanyons.fr/evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/
+END:VEVENT
+END:VCALENDAR

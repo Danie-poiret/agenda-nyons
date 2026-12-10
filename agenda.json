@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-09T21:07:46.531466+00:00",
-  "count": 182,
+  "updated_at": "2026-12-10T22:52:20.030900+00:00",
+  "count": 185,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -8664,6 +8664,28 @@
       }
     },
     {
+      "title": "Marché de Noël à l’atelier L’Oiseau-Bro",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-12",
+      "summary": "Marché de Noël poteries et dessin",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/marche-de-noel-a-latelier-loiseau-bro/",
+      "practical": {
+        "date_time": "Du jeudi 10 décembre 2026 de 11h00 au samedi 12 décembre 2026 à 20h00",
+        "location_name": "",
+        "address": "7 rue du Pontias",
+        "phone": "",
+        "email": "clairebraud@hotmail.fr",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/marche-de-noel-a-latelier-loiseau-bro-2026-12-10/",
+      "start_time": "11:00",
+      "end_time": "20:00",
+      "date_label": "Du jeudi 10 décembre 2026 de 11h00 au samedi 12 décembre 2026 à 20h00"
+    },
+    {
       "title": "Tournoi de basket 3×3 du Téléthon",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
@@ -10179,6 +10201,28 @@
       "date_label": "Vendredi 01 janvier 2027 de 17h00 à 18h10"
     },
     {
+      "title": "Atelier de yoga du visage",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "summary": "Sur le thème : autour de la bouche - Partie 1",
+      "categories": [
+        "Solidarité / Santé"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-de-yoga-du-visage-2/",
+      "practical": {
+        "date_time": "Samedi 02 janvier 2027 de 10h30 à 11h30",
+        "location_name": "Collectif le papillon",
+        "address": "10 avenue Jules Bernard",
+        "phone": "06 81 80 05 73",
+        "email": "djilanab@yahoo.fr",
+        "website": "https://www.annabeldjila.com/les-ateliers/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027-01-02/",
+      "start_time": "10:30",
+      "end_time": "11:30",
+      "date_label": "Samedi 02 janvier 2027 de 10h30 à 11h30"
+    },
+    {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
@@ -10359,6 +10403,29 @@
       "start_time": "18:30",
       "end_time": "20:00",
       "date_label": "Mardi 12 janvier 2027 de 18h30 à 20h00"
+    },
+    {
+      "title": "Réunion pour ma mise en place du Conseil Municipal des Jeunes",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "summary": "Ta voix compte, viens la faire entendre !",
+      "categories": [
+        "Administratif",
+        "Enfance / Jeunesse"
+      ],
+      "url": "https://www.nyons.com/agenda/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes/",
+      "practical": {
+        "date_time": "Mercredi 13 janvier 2027 de 17h00 à 19h00",
+        "location_name": "",
+        "address": "",
+        "phone": "06 82 55 92 07",
+        "email": "servicejeunesse@nyons.com",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/",
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "date_label": "Mercredi 13 janvier 2027 de 17h00 à 19h00"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
