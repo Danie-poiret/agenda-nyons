@@ -6,11 +6,11 @@
       "lastmod": "2026-12-12"
     },
     "semaines/index.html": {
-      "hash": "2af5cccf40412262057c21229b331af9ddbdf267ac7f9b6e8c42edb7e6fec3a0",
-      "lastmod": "2026-12-10"
+      "hash": "357fdc6c92bf744c2868c111de25b9e00ab0f045604d01f80c67eabfff570e05",
+      "lastmod": "2026-12-12"
     },
     "evenements/index.html": {
-      "hash": "872ba75e9466a6be1b0504855e422787a865de78f42709b4b3e046c22ffbc18d",
+      "hash": "9f3f4c9a336f7965d799eedc1306cf2ccc9ccd5223c7080083dacc13be653bf7",
       "lastmod": "2026-12-12"
     },
     "cinema/index.html": {
@@ -18,7 +18,7 @@
       "lastmod": "2026-12-12"
     },
     "aujourdhui/index.html": {
-      "hash": "fb734b44f5fb7931c964a6a854d7ee499233b26a697d4074c2ec16ba0f100e08",
+      "hash": "e477b388df189702ca64842977cf214f2ba219e19b1975b678fc39a1f0b3071e",
       "lastmod": "2026-12-12"
     },
     "semaines/semaine-1-fevrier-2027/index.html": {
@@ -146,7 +146,7 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-7-decembre-2026/index.html": {
-      "hash": "2153d66572ad710df8819890f48eaaba923df38db69fce7dac5912e28123129f",
+      "hash": "ae196a180296e79e0c30c165580f39044a7e498289f20f5cbc15568068d07b83",
       "lastmod": "2026-12-12"
     },
     "semaines/semaine-8-fevrier-2027/index.html": {
@@ -162,12 +162,12 @@
       "lastmod": "2026-11-16"
     },
     "evenements/1er-tour-des-elections-presidentielles-2027-04-18/index.html": {
-      "hash": "de58a81da253f8fa43052cb0898171d8ac1eb6d9dbd86794e485da170add9f36",
-      "lastmod": "2026-12-11"
+      "hash": "9ce11fb8acd2ed2a65c899ec7a4d9ace2d4dff72209490f10119eb49e91c6e21",
+      "lastmod": "2026-12-12"
     },
     "evenements/2nd-tour-des-elections-presidentielles-2027-05-02/index.html": {
-      "hash": "4429988249d0c95c2397dc26d0b69ab7d6e598f78d6b76c20b86f4689341e469",
-      "lastmod": "2026-12-11"
+      "hash": "f0cc6b28a281635dd5a765bbdee64933b9670ba89f28ad687503ffaa056bc8a0",
+      "lastmod": "2026-12-12"
     },
     "evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/index.html": {
       "hash": "4abca0065bc90c882483000bc1614be564cad377393530fbef24a06ae128d257",
@@ -370,8 +370,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/ceremonie-des-vux-du-maire-2027-01-12/index.html": {
-      "hash": "fef14c3e642f7bb789f147259d4d9313498188580f148bdd3821c6fbba536721",
-      "lastmod": "2026-12-11"
+      "hash": "798d4e6f65153b86b98c255ee25943da3e67f2d19f25870a9323f8fa44ccfd76",
+      "lastmod": "2026-12-12"
     },
     "evenements/ceremonie-des-vux-du-mairie-2027-01-12/index.html": {
       "hash": "8d8e16137a4880d6a7ceebd008c52bc4f1617e40e5b5dd1c9039b1b7c6a7e701",
@@ -386,7 +386,7 @@
       "lastmod": "2026-12-12"
     },
     "evenements/cher-edouard-2026-12-13/index.html": {
-      "hash": "1de0df3c4b302e8f5038a68b5b39d0d31fbfca61cc5454b7b6d5c353ecebfd58",
+      "hash": "bd6359af5e97f5a48e83ab67e121fb85cdff631285697bba6d0d3916a53e9da3",
       "lastmod": "2026-12-12"
     },
     "evenements/cine-debat-sur-l-adamant-2026-10-11/index.html": {
@@ -918,8 +918,8 @@
       "lastmod": "2026-12-11"
     },
     "evenements/concert-dingrid-courreges-2027-01-29/index.html": {
-      "hash": "d4fe745d426120ef36b1939aa310e34225b88a278e8313f7e571255bf7eb25ab",
-      "lastmod": "2026-12-11"
+      "hash": "591c284cc216e77d2a85da2dfc3356a59b95feedde4c0712cb39e7a784edd4d4",
+      "lastmod": "2026-12-12"
     },
     "evenements/concert-george-sand-contemporaine-2026-11-29/index.html": {
       "hash": "27ca8a429a7ae60f90f9f3b7d201592bb67e8bd02d48ae02a3c186ba7b73a6f8",
@@ -1334,8 +1334,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/les-rencontres-barjavel-2027-2027-01-22/index.html": {
-      "hash": "4d2b6a71af8a629b1c19fc3b2547cf4babd45756a6001fc928584c3805e9b601",
-      "lastmod": "2026-12-11"
+      "hash": "a980425214569eb9ac6173be68cec3fb7d15d193cdfa1e19cce1f96ac38ecdb6",
+      "lastmod": "2026-12-12"
     },
     "evenements/les-turlupinades-2026-12-05/index.html": {
       "hash": "1f7e2db6d18f260657d0f17702a26763b32d37384427c317ae5c5a4a91e1ba2f",
@@ -1410,8 +1410,8 @@
       "lastmod": "2026-12-06"
     },
     "evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/index.html": {
-      "hash": "85a5970dea60349ad73116bec40f844958c83c64187bca40788f17656b310e95",
-      "lastmod": "2026-12-11"
+      "hash": "ff8bc2d747d84d08e6da4d310b46a34cfca0f6bc814c820a11fa8e19616da874",
+      "lastmod": "2026-12-12"
     },
     "evenements/on-ne-badine-pas-avec-lamour-2027-05-20/index.html": {
       "hash": "26639aa8733307b906f387a0d4b7a71888826ec5c33e923ab9cb21f55cd589f8",
@@ -1450,12 +1450,12 @@
       "lastmod": "2026-12-12"
     },
     "evenements/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21/index.html": {
-      "hash": "9237bb80dd360f77a8b93b30499b8232041225cd81a78f699e120d247554a1bc",
-      "lastmod": "2026-12-11"
+      "hash": "f92ca3754b138a00a63b5381348c68543ba52ca9e1282a66948aa3ad20137497",
+      "lastmod": "2026-12-12"
     },
     "evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/index.html": {
-      "hash": "c926551abd322147795203ef0290f6be2e15b4d60688637b626ee900408f93f0",
-      "lastmod": "2026-12-11"
+      "hash": "f65c6b3bea3dc5e3e33a10f2a7b2670c474027e3a8d82c2abe5ac0f0241bb72f",
+      "lastmod": "2026-12-12"
     },
     "evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/index.html": {
       "hash": "17f1214f8ca33093c3b65d7bf72c9e080c9465a9f8ced289ec17d64605965836",

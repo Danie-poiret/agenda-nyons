@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-11T23:36:08.972041+00:00",
-  "count": 185,
+  "updated_at": "2026-12-12T22:16:21.398846+00:00",
+  "count": 183,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -3575,28 +3575,6 @@
           "verified_on": "2026-10-22"
         }
       }
-    },
-    {
-      "title": "Lettres de Noël solidaires",
-      "start_date": "2026-11-02",
-      "end_date": "2026-12-11",
-      "summary": "Écrivez une phrase ou deux de jolies intentions à destination d’un enfant ou d’un adulte.",
-      "categories": [
-        "Solidarité / Santé"
-      ],
-      "url": "https://www.nyons.com/agenda/lettres-de-noel-solidaires/",
-      "practical": {
-        "date_time": "Du lundi 02 novembre 2026 de 09h00 au vendredi 11 décembre 2026 à 17h00",
-        "location_name": "",
-        "address": "Maison des associations Georges Girard, Draye de Meyne - 26110 NYONS",
-        "phone": "04 75 26 47 31",
-        "email": "",
-        "website": "https://carrefourdeshabitantsdunyonsais.wordpress.com/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/lettres-de-noel-solidaires-2026-11-02/",
-      "start_time": "09:00",
-      "end_time": "17:00",
-      "date_label": "Du lundi 02 novembre 2026 de 09h00 au vendredi 11 décembre 2026 à 17h00"
     },
     {
       "title": "Cinéma — Così fan tutte — Metropolitan Opera",
@@ -8684,29 +8662,6 @@
       "start_time": "11:00",
       "end_time": "20:00",
       "date_label": "Du jeudi 10 décembre 2026 de 11h00 au samedi 12 décembre 2026 à 20h00"
-    },
-    {
-      "title": "Tournoi de basket 3×3 du Téléthon",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "summary": "Le Basket Club participe au Téléthon avec un tournoi en trois contre trois le vendredi 11 décembre, à la Maison des sports Jean Monpeyssen.",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/tournoi-de-basket-3x3-du-telethon/",
-      "practical": {
-        "date_time": "Vendredi 11 décembre 2026 de 17h30 à 20h00",
-        "location_name": "",
-        "address": "Maison des sports Jean Monpeyssen - 26110 NYONS",
-        "phone": "0617013570",
-        "email": "communications.nyonsbc@gmail.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/tournoi-de-basket-33-du-telethon-2026-12-11/",
-      "start_time": "17:30",
-      "end_time": "20:00",
-      "date_label": "Vendredi 11 décembre 2026 de 17h30 à 20h00"
     },
     {
       "title": "Atelier Culinaire – Accompagnements de Fêtes salés",
