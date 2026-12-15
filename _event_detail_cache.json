@@ -3289,7 +3289,7 @@
     "fetched_at": "2026-12-10T22:52:23.606463+00:00"
   },
   "https://www.nyons.com/agenda/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes/": {
-    "text": "Réunion pour ma mise en place du Conseil Municipal des Jeunes Réunion pour ma mise en place du Conseil Municipal des Jeunes Exporter l'événement mercredi 13 janvier 2027 Administratif, Enfance / Jeunesse Retour En savoir + sur le Conseil Municipal des Jeunes de Nyons [PDF] — 161 Ko Mercredi 13 janvier 2027 de 17h00 à 19h00 Hôtel de ville servicejeunesse@nyons.com 06 82 55 92 07",
+    "text": "Réunion pour la mise en place du Conseil Municipal des Jeunes Réunion pour la mise en place du Conseil Municipal des Jeunes Exporter l'événement mercredi 13 janvier 2027 Administratif, Enfance / Jeunesse Retour En savoir + sur le Conseil Municipal des Jeunes de Nyons [PDF] — 161 Ko Mercredi 13 janvier 2027 de 17h00 à 19h00 Hôtel de ville servicejeunesse@nyons.com 06 82 55 92 07",
     "practical": {
       "date_time": "Mercredi 13 janvier 2027 de 17h00 à 19h00",
       "location_name": "",
@@ -3299,6 +3299,32 @@
       "website": ""
     },
     "parser_version": 9,
-    "fetched_at": "2026-12-12T22:16:25.399440+00:00"
+    "fetched_at": "2026-12-15T10:19:53.184002+00:00"
+  },
+  "https://www.nyons.com/agenda/constellation-familiale-3/": {
+    "text": "Constellation familiale Constellation familiale Exporter l'événement samedi 16 janvier 2027 Solidarité / Santé, Vie associative Retour La constellation familiale est une méthode thérapeutique. Nous n’héritons pas uniquement des traits physiques de nos ancêtres, mais également de leurs histoires, schémas et bagages émotionnels. C’est un moment de libération, mais aussi d’hommage à nos ancêtres … Un temps pour se reconnecter, comprendre, apaiser et honorer ce qui nous a précédé. Pour toute information ou pour vous inscrire, n’hésitez pas à me contacter au: 06 47 18 92 87 Prenez soin de vous ! Samedi 16 janvier 2027 de 13h30 à 19h30 Le collectif le Papillon, 10 Avenue Jules Bernard - 26110 NYONS 0647189287",
+    "practical": {
+      "date_time": "Samedi 16 janvier 2027 de 13h30 à 19h30",
+      "location_name": "Le collectif le Papillon",
+      "address": "10 Avenue Jules Bernard - 26110 NYONS",
+      "phone": "06 47 18 92 87",
+      "email": "",
+      "website": ""
+    },
+    "fetched_at": "2026-12-15T10:19:53.184002+00:00",
+    "parser_version": 9
+  },
+  "https://www.nyons.com/agenda/constellation-familiale-4/": {
+    "text": "Constellation familiale Constellation familiale Exporter l'événement samedi 23 janvier 2027 Solidarité / Santé, Vie associative Retour La constellation familiale est une méthode thérapeutique. Nous n’héritons pas uniquement des traits physiques de nos ancêtres, mais également de leurs histoires, schémas et bagages émotionnels. C’est un moment de libération, mais aussi d’hommage à nos ancêtres … Un temps pour se reconnecter, comprendre, apaiser et honorer ce qui nous a précédé. Pour toute information ou pour vous inscrire, n’hésitez pas à me contacter au: 06 47 18 92 87 Prenez soin de vous ! Samedi 23 janvier 2027 de 13h30 à 19h30 Le collectif le Papillon, 10 Avenue Jules Bernard - 26110 NYONS 0647189287",
+    "practical": {
+      "date_time": "Samedi 23 janvier 2027 de 13h30 à 19h30",
+      "location_name": "Le collectif le Papillon",
+      "address": "10 Avenue Jules Bernard - 26110 NYONS",
+      "phone": "06 47 18 92 87",
+      "email": "",
+      "website": ""
+    },
+    "fetched_at": "2026-12-15T10:19:53.184002+00:00",
+    "parser_version": 9
   }
 }

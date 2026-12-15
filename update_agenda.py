@@ -503,6 +503,10 @@ def slugify(text: str, max_len=82) -> str:
 
 
 def event_slug(event) -> str:
+    from event_review import reviewed_record
+    reviewed = reviewed_record(event)
+    if reviewed and reviewed.get("slug"):
+        return reviewed["slug"]
     return f"{slugify(event['title'])}-{event['start_date']}"
 
 

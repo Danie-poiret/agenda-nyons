@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://agenda.vivreanyons.fr/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/semaines/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/semaines/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/cinema/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/aujourdhui/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-1-fevrier-2027/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-1-mars-2027/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-10-mai-2027/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-11-janvier-2027/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-11-janvier-2027/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-12-avril-2027/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-12-octobre-2026/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-14-decembre-2026/</loc><lastmod>2026-12-09</lastmod></url>
@@ -16,7 +16,7 @@
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-15-mars-2027/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-16-novembre-2026/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-17-mai-2027/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-18-janvier-2027/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-18-janvier-2027/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-19-avril-2027/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-19-octobre-2026/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-2-novembre-2026/</loc><lastmod>2026-11-11</lastmod></url>
@@ -343,7 +343,7 @@
   <url><loc>https://agenda.vivreanyons.fr/evenements/reprise-des-ateliers-yoga-du-chant-2026-10-10/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/reunion-bailleurs-information-sur-la-renovation-de-votre-logement-2026-10-29/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/saison-4-de-romuald-maufras-2026-10-23/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/salon-du-livre-de-contes-et-rencontres-2026-11-28/</loc><lastmod>2026-12-09</lastmod></url>
@@ -402,4 +402,6 @@
   <url><loc>https://agenda.vivreanyons.fr/evenements/visite-collective-dans-le-vieux-nyons-2026-11-20/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/week-end-du-ski-club-nyonsais-2027-01-08/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/yoga-des-yeux-avec-annabel-2026-12-05/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/constellation-familiale-2027-01-16/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/constellation-familiale-2027-01-23/</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>

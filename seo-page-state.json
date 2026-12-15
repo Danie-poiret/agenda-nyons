@@ -3,15 +3,15 @@
   "pages": {
     "index.html": {
       "hash": "4d785bdb2253e11e2ffed8a763662aa9a0c9481257e1e2ec42c70757b1db4452",
-      "lastmod": "2026-12-12"
+      "lastmod": "2026-12-15"
     },
     "semaines/index.html": {
-      "hash": "357fdc6c92bf744c2868c111de25b9e00ab0f045604d01f80c67eabfff570e05",
-      "lastmod": "2026-12-12"
+      "hash": "8b96bde23eaf85f3bb90fa87e560e55f5596b78e8719665fa16e33b929380ec2",
+      "lastmod": "2026-12-15"
     },
     "evenements/index.html": {
-      "hash": "9f3f4c9a336f7965d799eedc1306cf2ccc9ccd5223c7080083dacc13be653bf7",
-      "lastmod": "2026-12-12"
+      "hash": "176d0a68213ca5849ddda0b34696c7a07a63fe2d0ce7b82c353e4b9d0efae231",
+      "lastmod": "2026-12-15"
     },
     "cinema/index.html": {
       "hash": "05c6ac803a8b64fcadddee7d9f478664677b15e82555d85b91a200274c04a35c",
@@ -34,8 +34,8 @@
       "lastmod": "2026-11-17"
     },
     "semaines/semaine-11-janvier-2027/index.html": {
-      "hash": "996fbdbcb3e950f91318e4515b4de59a03cca48ac772f726d1503873f6041f62",
-      "lastmod": "2026-12-10"
+      "hash": "4ae6d2e58cad2620b37d1f2b28e8b4b43fc9c92c58df4c132949968aaf16dd15",
+      "lastmod": "2026-12-15"
     },
     "semaines/semaine-12-avril-2027/index.html": {
       "hash": "cd1cd54f17874ad0ce0ebc1e7cff58d95c950a5df58a760a27f9f10aa0bcfff1",
@@ -66,8 +66,8 @@
       "lastmod": "2026-11-17"
     },
     "semaines/semaine-18-janvier-2027/index.html": {
-      "hash": "57e61cdaae1c642183d83ef728910e6b263e512af0e438a01683f7e17065230a",
-      "lastmod": "2026-12-09"
+      "hash": "8095389e4147187afb2ac3e39e5ac0d6b9fd5b9c5bb1ea180da30dbfd3af35c2",
+      "lastmod": "2026-12-15"
     },
     "semaines/semaine-19-avril-2027/index.html": {
       "hash": "04563661532b3ae01828667055cff044adfef1f76e4b01530a5535ad67c1f218",
@@ -1454,8 +1454,8 @@
       "lastmod": "2026-12-12"
     },
     "evenements/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13/index.html": {
-      "hash": "f65c6b3bea3dc5e3e33a10f2a7b2670c474027e3a8d82c2abe5ac0f0241bb72f",
-      "lastmod": "2026-12-12"
+      "hash": "44b8342b00bbfc39c6ef27f6b75410832a728b5f23bd4ced458a2e135427a16d",
+      "lastmod": "2026-12-15"
     },
     "evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/index.html": {
       "hash": "17f1214f8ca33093c3b65d7bf72c9e080c9465a9f8ced289ec17d64605965836",
@@ -1688,6 +1688,14 @@
     "evenements/yoga-des-yeux-avec-annabel-2026-12-05/index.html": {
       "hash": "d0ebb819e693d70f96f3148c6b71764bc3685916b117002722cb58db5fde77bb",
       "lastmod": "2026-12-12"
+    },
+    "evenements/constellation-familiale-2027-01-16/index.html": {
+      "hash": "5593690215db5e399188e0ed573cdf35932b7f6ef46967886cc93db2b3b01b61",
+      "lastmod": "2026-12-15"
+    },
+    "evenements/constellation-familiale-2027-01-23/index.html": {
+      "hash": "3a047a52bb1770f9da2bc297dd2192a307f62efbe20ef94d0b4e7cb3ec372e6a",
+      "lastmod": "2026-12-15"
     }
   }
 }
