@@ -136,7 +136,9 @@ class EventEditorialTests(unittest.TestCase):
             cache_file.write_text(json.dumps(cache), encoding='utf-8')
             details_file.write_text('{}', encoding='utf-8')
             with patch.multiple(agenda, EVENTS_DIR=root/'pages', EVENT_CACHE_FILE=cache_file, EVENT_DETAIL_CACHE_FILE=details_file, MAX_EVENT_AI_CALLS=0, OpenAI=None), patch.object(agenda, 'get_event_detail', return_value={'text': "Retour Programme complet avec recettes et astuces.", 'practical': {'date_time': '14 h à 16 h'}}), patch.object(agenda, 'generate_event_editorial', side_effect=AssertionError('No API call')), contextlib.redirect_stdout(io.StringIO()):
-                agenda.generate_event_pages([a, b])
+                # This test checks cache reuse, not expiry of its dated fixtures.
+                with patch.object(agenda, 'paris_today', return_value=agenda.parse_iso(a['start_date'])):
+                    agenda.generate_event_pages([a, b])
             updated = json.loads(cache_file.read_text(encoding='utf-8'))
             self.assertEqual(updated[b['url']]['editorial']['intro'], 'Rédaction existante')
             self.assertIn('recettes', updated[a['url']]['editorial']['story'])
