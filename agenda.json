@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-12T22:16:21.398846+00:00",
-  "count": 183,
+  "updated_at": "2026-12-15T10:19:53.184002+00:00",
+  "count": 185,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -5820,9 +5820,9 @@
         "website": ""
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/",
+      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
       "start_time": "10:00",
-      "end_time": "18:00",
-      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie."
+      "end_time": "18:00"
     },
     {
       "title": "Cinéma — Everybody Digs Bill Evans",
@@ -10360,10 +10360,10 @@
       "date_label": "Mardi 12 janvier 2027 de 18h30 à 20h00"
     },
     {
-      "title": "Réunion pour ma mise en place du Conseil Municipal des Jeunes",
+      "title": "Réunion pour la mise en place du Conseil Municipal des Jeunes",
       "start_date": "2027-01-13",
       "end_date": "2027-01-13",
-      "summary": "Ta voix compte, viens la faire entendre !",
+      "summary": "Réunion pour la mise en place du Conseil Municipal des Jeunes : rendez-vous à Nyons le 13 janvier 2027. Ta voix compte, viens la faire entendre !",
       "categories": [
         "Administratif",
         "Enfance / Jeunesse"
@@ -10381,6 +10381,29 @@
       "start_time": "17:00",
       "end_time": "19:00",
       "date_label": "Mercredi 13 janvier 2027 de 17h00 à 19h00"
+    },
+    {
+      "title": "Constellation familiale",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "summary": "Le collectif Le Papillon accueille à Nyons une rencontre intitulée « Constellation familiale » le samedi 16 janvier 2027. Le créneau annoncé va de 13 h 30 à 19 h 30, au 10, avenue Jules-Bernard.",
+      "categories": [
+        "Solidarité / Santé",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/constellation-familiale-3/",
+      "practical": {
+        "date_time": "Samedi 16 janvier 2027 de 13 h 30 à 19 h 30.",
+        "location_name": "Collectif Le Papillon",
+        "address": "10, avenue Jules-Bernard, 26110 Nyons",
+        "phone": "06 47 18 92 87",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/constellation-familiale-2027-01-16/",
+      "start_time": "13:30",
+      "end_time": "19:30",
+      "date_label": "Samedi 16 janvier 2027 de 13 h 30 à 19 h 30."
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -10493,6 +10516,29 @@
       "start_time": "09:00",
       "end_time": "19:00",
       "date_label": "Du vendredi 22 janvier 2027 de 09h00 au samedi 23 janvier 2027 à 19h00"
+    },
+    {
+      "title": "Constellation familiale",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "summary": "Une nouvelle date de « Constellation familiale » est annoncée à Nyons pour le samedi 23 janvier 2027. Elle se déroule au collectif Le Papillon, de 13 h 30 à 19 h 30.",
+      "categories": [
+        "Solidarité / Santé",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/constellation-familiale-4/",
+      "practical": {
+        "date_time": "Samedi 23 janvier 2027 de 13 h 30 à 19 h 30.",
+        "location_name": "Collectif Le Papillon",
+        "address": "10, avenue Jules-Bernard, 26110 Nyons",
+        "phone": "06 47 18 92 87",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/constellation-familiale-2027-01-23/",
+      "start_time": "13:30",
+      "end_time": "19:30",
+      "date_label": "Samedi 23 janvier 2027 de 13 h 30 à 19 h 30."
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",

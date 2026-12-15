@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:constellation-familiale-2027-01-23-20270123@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270123T133000
+DTEND;TZID=Europe/Paris:20270123T193000
+SUMMARY:Constellation familiale
+LOCATION:Collectif Le Papillon — 10\, avenue Jules-Bernard\, 26110 Nyons
+DESCRIPTION:Une nouvelle date de « Constellation familiale » est annoncé
+ e à Nyons pour le samedi 23 janvier 2027. Elle se déroule au collectif L
+ e Papillon\, de 13 h 30 à 19 h 30.\nSamedi 23 janvier 2027 de 13 h 30 à 
+ 19 h 30.
+URL:https://agenda.vivreanyons.fr/evenements/constellation-familiale-2027-0
+ 1-23/
+END:VEVENT
+END:VCALENDAR
