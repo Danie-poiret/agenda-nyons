@@ -1,16 +1,20 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:atelier-de-yoga-du-visage-2027-01-02@agenda.vivreanyons.fr
-DTSTAMP:20261212T221629Z
+UID:atelier-de-yoga-du-visage-2027-01-02-20270102@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20270102T103000
 DTEND;TZID=Europe/Paris:20270102T113000
 SUMMARY:Atelier de yoga du visage
-DESCRIPTION:Sur le thème : autour de la bouche - Partie 1\nhttps://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027-01-02/
-LOCATION:Collectif le papillon — 10 avenue Jules Bernard
-URL:https://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027-01-02/
+LOCATION:Collectif Le Papillon — 10\, avenue Jules-Bernard\, 26110 Nyons
+DESCRIPTION:Le samedi 2 janvier\, Annabel Djila consacre une heure aux mouv
+ ements et aux gestes autour de la bouche. Cet atelier de yoga du visage se
+  tient de 10 h 30 à 11 h 30\, au collectif Le Papillon\, à Nyons.\nSamed
+ i 2 janvier 2027 de 10 h 30 à 11 h 30.
+URL:https://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027
+ -01-02/
 END:VEVENT
 END:VCALENDAR

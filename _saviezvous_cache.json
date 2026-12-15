@@ -1666,11 +1666,11 @@
       "source_url": "https://www.nyons.com/agenda/ceremonie-dhommage-aux-morts-pour-la-france-2/"
     },
     "concert-dingrid-courreges-2027-01-29": {
-      "text": "À retenir pour Concert d’Ingrid Courrèges : Concert d’Ingrid Courrèges vendredi 29 janvier 2027 à la Vendredi 29 janvier 2027 de 20h00 à 22h00, Maison de Pays, 128 Promenade de la Digue - 26110 NYONS.",
+      "text": "À retenir pour Concert d’Ingrid Courrèges : Pour les familles, l’annonce précise que la soirée s’adresse surtout aux adultes : l’artiste déconseille la venue des enfants de moins de 8 ans.",
       "source_label": "Ville de Nyons — repère dans le programme annoncé",
       "model": "official-programme",
       "version": 1,
-      "generated_at": "2026-12-03T07:30:15.293139+00:00",
+      "generated_at": "2026-12-15T10:39:59.986778+00:00",
       "source_url": "https://www.nyons.com/agenda/concert-dingrid-courreges/"
     },
     "cueillette-solidaire-des-olives-de-nyons-2026-12-12": {
@@ -1698,11 +1698,11 @@
       "source_url": "https://www.nyons.com/agenda/journee-de-noel-du-trait-dunion/"
     },
     "reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21": {
-      "text": "À retenir pour Réunion d’information sur les obligations légales de débrousaillement : En savoir + sur les obligations légales de débroussaillement [PDF] — 6 Mo",
+      "text": "À retenir pour Réunion d’information sur les obligations légales de débrousaillement : La Ville met à disposition un document explicatif et renvoie vers les informations du Parc naturel régional des Baronnies provençales.",
       "source_label": "Ville de Nyons — repère dans le programme annoncé",
       "model": "official-programme",
       "version": 1,
-      "generated_at": "2026-12-09T07:57:04.522563+00:00",
+      "generated_at": "2026-12-15T10:39:59.983911+00:00",
       "source_url": "https://www.nyons.com/agenda/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement/"
     },
     "marche-de-noel-a-latelier-loiseau-bro-2026-12-10": {
@@ -1714,20 +1714,36 @@
       "source_url": "https://www.nyons.com/agenda/marche-de-noel-a-latelier-loiseau-bro/"
     },
     "atelier-de-yoga-du-visage-2027-01-02": {
-      "text": "À retenir pour Atelier de yoga du visage : Atelier yoga du visage Samedi 2 janvier de 10h30 à 11h30",
+      "text": "À retenir pour Atelier de yoga du visage : Cette séance est annoncée comme la première partie du thème « autour de la bouche ». Le contenu présenté associe automassages, travail musculaire et points d’acupression. La participation coûte 12 €. Pour réserver, l’organisation préfère un SMS au 06 81 80 05 73.",
       "source_label": "Ville de Nyons — repère dans le programme annoncé",
       "model": "official-programme",
       "version": 1,
-      "generated_at": "2026-12-10T22:52:28.869190+00:00",
+      "generated_at": "2026-12-15T10:39:59.977203+00:00",
       "source_url": "https://www.nyons.com/agenda/atelier-de-yoga-du-visage-2/"
     },
     "reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes-2027-01-13": {
-      "text": "À retenir pour Réunion pour ma mise en place du Conseil Municipal des Jeunes : En savoir + sur le Conseil Municipal des Jeunes de Nyons [PDF] — 161 Ko",
+      "text": "À retenir pour Réunion pour la mise en place du Conseil Municipal des Jeunes : En savoir + sur le Conseil Municipal des Jeunes de Nyons [PDF] — 161 Ko",
       "source_label": "Ville de Nyons — repère dans le programme annoncé",
       "model": "official-programme",
       "version": 1,
-      "generated_at": "2026-12-10T22:52:28.873785+00:00",
+      "generated_at": "2026-12-15T10:39:59.981484+00:00",
       "source_url": "https://www.nyons.com/agenda/reunion-pour-ma-mise-en-place-du-conseil-municipal-des-jeunes/"
+    },
+    "constellation-familiale-2027-01-16": {
+      "text": "À retenir pour Constellation familiale : L’annonce invite les personnes intéressées à prendre contact pour connaître le déroulement de la rencontre et les modalités d’inscription.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-15T10:39:59.981971+00:00",
+      "source_url": "https://www.nyons.com/agenda/constellation-familiale-3/"
+    },
+    "constellation-familiale-2027-01-23": {
+      "text": "À retenir pour Constellation familiale : Ce rendez-vous consacré aux histoires et aux liens entre générations reprend le thème de la rencontre du 16 janvier.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-15T10:39:59.984865+00:00",
+      "source_url": "https://www.nyons.com/agenda/constellation-familiale-4/"
     }
   }
 }

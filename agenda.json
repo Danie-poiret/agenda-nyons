@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-15T10:19:53.184002+00:00",
-  "count": 185,
+  "updated_at": "2026-12-15T10:39:35.503104+00:00",
+  "count": 172,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -5820,9 +5820,9 @@
         "website": ""
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/",
-      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
       "start_time": "10:00",
-      "end_time": "18:00"
+      "end_time": "18:00",
+      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie."
     },
     {
       "title": "Cinéma — Everybody Digs Bill Evans",
@@ -8642,276 +8642,6 @@
       }
     },
     {
-      "title": "Marché de Noël à l’atelier L’Oiseau-Bro",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-12",
-      "summary": "Marché de Noël poteries et dessin",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/marche-de-noel-a-latelier-loiseau-bro/",
-      "practical": {
-        "date_time": "Du jeudi 10 décembre 2026 de 11h00 au samedi 12 décembre 2026 à 20h00",
-        "location_name": "",
-        "address": "7 rue du Pontias",
-        "phone": "",
-        "email": "clairebraud@hotmail.fr",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/marche-de-noel-a-latelier-loiseau-bro-2026-12-10/",
-      "start_time": "11:00",
-      "end_time": "20:00",
-      "date_label": "Du jeudi 10 décembre 2026 de 11h00 au samedi 12 décembre 2026 à 20h00"
-    },
-    {
-      "title": "Atelier Culinaire – Accompagnements de Fêtes salés",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Le samedi 12 décembre, Muriel consacre un atelier aux préparations qui accompagnent les entrées de fête. La séance se déroule de 14 h à 16 h 30 à la Maison des Huiles d’Olive et Olives de France.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Sport / Loisirs"
-      ],
-      "url": "https://www.nyons.com/agenda/atelier-culinaire-accompagnements-de-fetes-sales/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 14h00 à 16h30",
-        "location_name": "Maison des Huiles d'Olive et Olives de France",
-        "address": "40 Pl. de la Libération",
-        "phone": "0475269090",
-        "email": "oliveetsens@gmail.com",
-        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-accompagnements-de-fetes-sales-2026-12-12/",
-      "start_time": "14:00",
-      "end_time": "16:30",
-      "date_label": "Samedi 12 décembre 2026 de 14h00 à 16h30"
-    },
-    {
-      "title": "Atelier Yoga du Chant",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Atelier Yoga du Chant de l’association Amate animé par Ghislaine Checchini,",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/atelier-yoga-du-chant-6/",
-      "practical": {
-        "date_time": "samedi 12 décembre 2026 de 10h à 12h",
-        "location_name": "Ile Verte",
-        "address": "1 avenue Frédéric Mistral - 26110 Nyons",
-        "phone": "06 20 88 60 35",
-        "email": "peroliere@gmail.com",
-        "website": "https://ghischec.wixsite.com/amate"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-yoga-du-chant-2026-12-12/",
-      "start_time": "10:00",
-      "end_time": "12:00",
-      "date_label": "samedi 12 décembre 2026 de 10h à 12h"
-    },
-    {
-      "title": "Concert de Noël de l’École de Musique de Nyons",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Les élèves de l’École de musique de Nyons jouent pour Noël le samedi 12 décembre au matin. Le concert est annoncé de 10 h 30 à midi dans la salle de l’ancien Tribunal.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/concert-de-noel-de-lecole-de-musique-de-nyons-2/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 10h30 à 12h00",
-        "location_name": "Salle de l’ancien Tribunal — École de musique",
-        "address": "Place Jacques Martin Deydier, 26110 Nyons",
-        "phone": "0686832900",
-        "email": "secretariat.assoc.e2mn@gmail.com",
-        "website": "https://www.ecoledemusiquedenyons.com/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-de-noel-de-lecole-de-musique-de-nyons-2026-12-12/",
-      "start_time": "10:30",
-      "end_time": "12:00",
-      "date_label": "Samedi 12 décembre 2026 de 10h30 à 12h00"
-    },
-    {
-      "title": "Constellations familiales",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Asma annonce une séance de constellations familiales au collectif Le Papillon, le samedi 12 décembre. Le rendez-vous est prévu de 13 h 30 à 19 h 30, au 10, avenue Jules-Bernard.",
-      "categories": [
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/constellations-familiales-3/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 13h30 à 19h30",
-        "location_name": "Le collectif le Papillon",
-        "address": "10 Avenue Jules Bernard - 26110 NYONS",
-        "phone": "0647189287",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/constellations-familiales-2026-12-12/",
-      "start_time": "13:30",
-      "end_time": "19:30",
-      "date_label": "Samedi 12 décembre 2026 de 13h30 à 19h30"
-    },
-    {
-      "title": "Cueillette solidaire des olives de Nyons",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "La dernière date annoncée pour la récolte solidaire des oliviers communaux est le samedi 12 décembre. Les bénévoles se retrouvent à Nyons dès 7 h 30 au Centre Technique Municipal, avant une matinée de cueillette prévue jusqu’à midi.",
-      "categories": [
-        "Solidarité / Santé"
-      ],
-      "url": "https://www.nyons.com/agenda/cueillette-solidaire-des-olives-de-nyons-5/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 07h30 à 12h00",
-        "location_name": "Centre Technique Municipal",
-        "address": "66 avenue Frédéric Mistral - 26110 NYONS",
-        "phone": "04 75 26 50 00",
-        "email": "r.viarsac@nyons.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/cueillette-solidaire-des-olives-de-nyons-2026-12-12/",
-      "start_time": "07:30",
-      "end_time": "12:00",
-      "date_label": "Samedi 12 décembre 2026 de 07h30 à 12h00"
-    },
-    {
-      "title": "Karaoké de Noël",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Organisé par la Municipalité et animé par Nathan.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/karaoke-de-noel/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 15h00 à 17h00",
-        "location_name": "",
-        "address": "Place du Dr Bourdongle - 26110 NYONS",
-        "phone": "0475265000",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/karaoke-de-noel-2026-12-12/",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "date_label": "Samedi 12 décembre 2026 de 15h00 à 17h00"
-    },
-    {
-      "title": "Marché de Noël",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Vignolis organise son marché de Noël le samedi 12 décembre, devant la cave coopérative, place Olivier de Serres.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/marche-de-noel/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 09h30 à 18h30",
-        "location_name": "",
-        "address": "Cave coopérative Vignolis, place Olivier de Serres - 26110 NYONS",
-        "phone": "0475269505",
-        "email": "communication@vignolis.fr",
-        "website": "http://www.vignolis.fr"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/marche-de-noel-2026-12-12/",
-      "start_time": "09:30",
-      "end_time": "18:30",
-      "date_label": "Samedi 12 décembre 2026 de 09h30 à 18h30"
-    },
-    {
-      "title": "Sortie hebdomadaire du Ski Club Nyonsais",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Inscriptions et renseignements sur le site skiclubnyonsais.fr",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/sortie-hebdomadaire-du-ski-club-nyonsais/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 de 07h00 à 19h00",
-        "location_name": "",
-        "address": "Place Olivier de Serres (Coopérative du Nyonsais) - 26110 NYONS",
-        "phone": "0681661833",
-        "email": "",
-        "website": "https://skiclubnyonsais.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2026-12-12/",
-      "start_time": "07:00",
-      "end_time": "19:00",
-      "date_label": "Samedi 12 décembre 2026 de 07h00 à 19h00"
-    },
-    {
-      "title": "Video live streaming du Téléthon",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "summary": "Le samedi 12 décembre, l’Ultra Smart Monkey eSport rassemble des joueurs pour une collecte en direct destinée au Téléthon.",
-      "categories": [
-        "Solidarité / Santé",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/video-live-streaming-du-telethon/",
-      "practical": {
-        "date_time": "Samedi 12 décembre 2026 à partir de 10 h, puis dans la nuit.",
-        "location_name": "",
-        "address": "Maison des associations Georges Girard, Draye de Meyne - 26110 NYONS",
-        "phone": "0631712882",
-        "email": "usm.esport19@gmail.com",
-        "website": "https://www.usmesport.com/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/video-live-streaming-du-telethon-2026-12-12/",
-      "start_time": "10:00",
-      "date_label": "Samedi 12 décembre 2026 à partir de 10 h, puis dans la nuit."
-    },
-    {
-      "title": "Atelier « À la rencontre des aspirations profondes de sa vie »",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "summary": "Le dimanche 13 décembre, un atelier consacré aux aspirations personnelles est annoncé à la Maison de Pays, dans la salle 3.",
-      "categories": [
-        "Solidarité / Santé",
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/atelier-a-la-rencontre-des-aspirations-profondes-de-sa-vie/",
-      "practical": {
-        "date_time": "Dimanche 13 décembre 2026 de 09h30 à 17h00",
-        "location_name": "Maison de Pays (salle 3)",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "0783787742",
-        "email": "lhumanitas.123@gmail.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-a-la-rencontre-des-aspirations-profondes-de-sa-vie-2026-12-13/",
-      "start_time": "09:30",
-      "end_time": "17:00",
-      "date_label": "Dimanche 13 décembre 2026 de 09h30 à 17h00"
-    },
-    {
-      "title": "Cher Edouard",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "summary": "Comédie de la Cie “d’ici ou d’Ailleurs”",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/cher-edouard/",
-      "practical": {
-        "date_time": "Dimanche 13 décembre 2026 de 17h00 à 18h30",
-        "location_name": "",
-        "address": "",
-        "phone": "",
-        "email": "electron.nyons@gmail.com",
-        "website": "https://www.lelectron.fr"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/cher-edouard-2026-12-13/",
-      "start_time": "17:00",
-      "end_time": "18:30",
-      "date_label": "Dimanche 13 décembre 2026 de 17h00 à 18h30"
-    },
-    {
       "title": "Cinéma — Low Expectations",
       "film_title": "Low Expectations",
       "kind": "cinema",
@@ -9935,28 +9665,6 @@
       "date_label": "Samedi 19 décembre 2026 de 09h30 à 16h00"
     },
     {
-      "title": "Concert de Noël au Temple",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "summary": "Le dimanche 20 décembre, le Temple de Nyons réunit des voix et l’orgue pour un concert de Noël. Jean-Paul et Isabelle Finck sont annoncés avec le Chœur des Trois Vallées, à partir de 16 h.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/concert-de-noel-au-temple/",
-      "practical": {
-        "date_time": "Dimanche 20 décembre 2026 de 16h00 à 18h00",
-        "location_name": "Temple",
-        "address": "1 avenue Paul Laurens - 26110 NYONS",
-        "phone": "0686830451",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-de-noel-au-temple-2026-12-20/",
-      "start_time": "16:00",
-      "end_time": "18:00",
-      "date_label": "Dimanche 20 décembre 2026 de 16h00 à 18h00"
-    },
-    {
       "title": "Journée de Noël du Trait d’Union",
       "start_date": "2026-12-20",
       "end_date": "2026-12-20",
@@ -10159,15 +9867,15 @@
       "title": "Atelier de yoga du visage",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "summary": "Sur le thème : autour de la bouche - Partie 1",
+      "summary": "Le samedi 2 janvier, Annabel Djila consacre une heure aux mouvements et aux gestes autour de la bouche. Cet atelier de yoga du visage se tient de 10 h 30 à 11 h 30, au collectif Le Papillon, à Nyons.",
       "categories": [
         "Solidarité / Santé"
       ],
       "url": "https://www.nyons.com/agenda/atelier-de-yoga-du-visage-2/",
       "practical": {
-        "date_time": "Samedi 02 janvier 2027 de 10h30 à 11h30",
-        "location_name": "Collectif le papillon",
-        "address": "10 avenue Jules Bernard",
+        "date_time": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30.",
+        "location_name": "Collectif Le Papillon",
+        "address": "10, avenue Jules-Bernard, 26110 Nyons",
         "phone": "06 81 80 05 73",
         "email": "djilanab@yahoo.fr",
         "website": "https://www.annabeldjila.com/les-ateliers/"
@@ -10175,7 +9883,7 @@
       "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027-01-02/",
       "start_time": "10:30",
       "end_time": "11:30",
-      "date_label": "Samedi 02 janvier 2027 de 10h30 à 11h30"
+      "date_label": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30."
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -10477,14 +10185,14 @@
       "title": "Réunion d’information sur les obligations légales de débrousaillement",
       "start_date": "2027-01-21",
       "end_date": "2027-01-21",
-      "summary": "En présence des deux agents en charge des obligations légales de débroussaillement (OLD) du Syndicat mixte du Parc naturel régional des Baronnies provençales.",
+      "summary": "Une réunion d’information sur le débroussaillement est annoncée à l’hôtel de ville de Nyons le jeudi 21 janvier 2027. Elle est prévue de 18 h à 20 h.",
       "categories": [
         "Cadre de vie"
       ],
       "url": "https://www.nyons.com/agenda/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement/",
       "practical": {
-        "date_time": "Jeudi 21 janvier 2027 de 18h00 à 20h00",
-        "location_name": "",
+        "date_time": "Jeudi 21 janvier 2027 de 18 h à 20 h.",
+        "location_name": "Hôtel de ville de Nyons",
         "address": "",
         "phone": "04 75 26 50 15",
         "email": "o.morin@nyons.com",
@@ -10493,7 +10201,7 @@
       "page_url": "https://agenda.vivreanyons.fr/evenements/reunion-dinformation-sur-les-obligations-legales-de-debrousaillement-2027-01-21/",
       "start_time": "18:00",
       "end_time": "20:00",
-      "date_label": "Jeudi 21 janvier 2027 de 18h00 à 20h00"
+      "date_label": "Jeudi 21 janvier 2027 de 18 h à 20 h."
     },
     {
       "title": "Les Rencontres Barjavel 2027",
@@ -10613,13 +10321,13 @@
       "title": "Concert d’Ingrid Courrèges",
       "start_date": "2027-01-29",
       "end_date": "2027-01-29",
-      "summary": "Étape de la tourmée \"Premières Lignes 2027\" à la Maison de Pays.",
+      "summary": "Ingrid Courrèges présente les chansons de son album « Premières Lignes » à la Maison de Pays de Nyons. Le concert est annoncé le vendredi 29 janvier à 20 h, avec une fin prévue à 22 h.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
       "url": "https://www.nyons.com/agenda/concert-dingrid-courreges/",
       "practical": {
-        "date_time": "Vendredi 29 janvier 2027 de 20h00 à 22h00",
+        "date_time": "Vendredi 29 janvier 2027 de 20 h à 22 h.",
         "location_name": "Maison de Pays",
         "address": "128 Promenade de la Digue - 26110 NYONS",
         "phone": "",
@@ -10629,7 +10337,7 @@
       "page_url": "https://agenda.vivreanyons.fr/evenements/concert-dingrid-courreges-2027-01-29/",
       "start_time": "20:00",
       "end_time": "22:00",
-      "date_label": "Vendredi 29 janvier 2027 de 20h00 à 22h00"
+      "date_label": "Vendredi 29 janvier 2027 de 20 h à 22 h."
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
