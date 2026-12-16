@@ -1,7 +1,7 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-15T10:39:35.503104+00:00",
+  "updated_at": "2026-12-16T02:23:01.834740+00:00",
   "count": 172,
   "events": [
     {
@@ -8794,29 +8794,6 @@
       }
     },
     {
-      "title": "Conférence de l’UNTL sur Louis XI ou « l’Universelle Aragne »",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "summary": "Conférence présentée par Alain Saint-Denis, historien médiéviste",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/conference-de-luntl-sur-louis-xi-ou-luniverselle-aragne/",
-      "practical": {
-        "date_time": "Lundi 14 décembre 2026 de 15h00 à 17h00",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "0475264137",
-        "email": "contact@untl.net",
-        "website": "http://www.untl.net"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/conference-de-luntl-sur-louis-xi-ou-luniverselle-aragne-2026-12-14/",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "date_label": "Lundi 14 décembre 2026 de 15h00 à 17h00"
-    },
-    {
       "title": "Cinéma — Astérix – Le Royaume de Nubie",
       "film_title": "Astérix – Le Royaume de Nubie",
       "kind": "cinema",
@@ -9663,6 +9640,28 @@
       "start_time": "09:30",
       "end_time": "16:00",
       "date_label": "Samedi 19 décembre 2026 de 09h30 à 16h00"
+    },
+    {
+      "title": "Concert de Noël au Temple",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "summary": "Le dimanche 20 décembre, le Temple de Nyons réunit des voix et l’orgue pour un concert de Noël. Jean-Paul et Isabelle Finck sont annoncés avec le Chœur des Trois Vallées, à partir de 16 h.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/concert-de-noel-au-temple/",
+      "practical": {
+        "date_time": "Dimanche 20 décembre 2026 de 16h00 à 18h00",
+        "location_name": "Temple",
+        "address": "1 avenue Paul Laurens - 26110 NYONS",
+        "phone": "0686830451",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-de-noel-au-temple-2026-12-20/",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "date_label": "Dimanche 20 décembre 2026 de 16h00 à 18h00"
     },
     {
       "title": "Journée de Noël du Trait d’Union",

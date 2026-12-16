@@ -2,24 +2,24 @@
   "version": 1,
   "pages": {
     "index.html": {
-      "hash": "f935b5539a594de0ff6f4c2c4f77a7e53046652d0a3b975b0ccf29dac11bb41b",
-      "lastmod": "2026-12-15"
+      "hash": "60e918a42834e1a4b3fb50429a7bbdd3ac4c186267766953021cf3c7aa103af1",
+      "lastmod": "2026-12-16"
     },
     "semaines/index.html": {
       "hash": "b944e32bf898914be1afa1c3dfba02c6d927aeb21f9910e3a0df3a2bbf2d2dcb",
       "lastmod": "2026-12-15"
     },
     "evenements/index.html": {
-      "hash": "ea250b302f7415c0710f6c1631006ae83f078d2add74b52cec71ecf6acad63ad",
-      "lastmod": "2026-12-15"
+      "hash": "3c637b2222f7bacc6d3e51822a6a2a184d64ce4ddd2a187dc1c629cbc1ffff5a",
+      "lastmod": "2026-12-16"
     },
     "cinema/index.html": {
-      "hash": "68c70f9ce5f890b682fa5ffaa258e1c1f700b97867eccc8007c84e4899481367",
-      "lastmod": "2026-12-15"
+      "hash": "1b0bfb2219ac74a3e2e8a147b3e707184b10505f18c9b6adad6af597bffb0488",
+      "lastmod": "2026-12-16"
     },
     "aujourdhui/index.html": {
-      "hash": "57c03bc24bbb693f395ab08bdcaad00c36c454fa1266796cb5192a304fbc7691",
-      "lastmod": "2026-12-15"
+      "hash": "f4e95df4f977ef706d04636377639fed978b07b74dfdcac3ef40ec5ff885d6b6",
+      "lastmod": "2026-12-16"
     },
     "semaines/semaine-1-fevrier-2027/index.html": {
       "hash": "e6402009ba0a2eafe6c7e30ced3dfe5f314095e540adba5501d927c595d5a3b0",
@@ -46,8 +46,8 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-14-decembre-2026/index.html": {
-      "hash": "dd7f923f02cbc23c5e95b221572a98f62f9c8199adbccb754b83440d730eb5be",
-      "lastmod": "2026-12-15"
+      "hash": "086aa84fa42bf01192a5e766064800c7a4924a74a18532959905b9c6920eb37e",
+      "lastmod": "2026-12-16"
     },
     "semaines/semaine-15-fevrier-2027/index.html": {
       "hash": "52456cc1f5bbd76645fa4a844bdff570120af38bbe7209db2ee10247d654ab83",
@@ -162,12 +162,12 @@
       "lastmod": "2026-11-16"
     },
     "evenements/1er-tour-des-elections-presidentielles-2027-04-18/index.html": {
-      "hash": "7f1c30054b37c0f88322e3866ee5b132b0ddba670a2e174d5f0565fd0a63eb33",
-      "lastmod": "2026-12-15"
+      "hash": "fa05694ec781b47d6a3592a6b2d06688a9b266e78762e2bded038fab450b6467",
+      "lastmod": "2026-12-16"
     },
     "evenements/2nd-tour-des-elections-presidentielles-2027-05-02/index.html": {
-      "hash": "1bb383b432d54b52c185651224c0eef7b4534175c7d9eb87a1b709de4ce70cbb",
-      "lastmod": "2026-12-15"
+      "hash": "38abee8c7968c50a76e01a0cf765d4b30336dce2c69ae69dc1dcb3146aee4e7e",
+      "lastmod": "2026-12-16"
     },
     "evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/index.html": {
       "hash": "e4dce6f9bbd3d7740bba912196bffe1c52ea1ccba2f1ddbe94b5fbcb3209e178",
@@ -370,8 +370,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/ceremonie-des-vux-du-maire-2027-01-12/index.html": {
-      "hash": "fe547715e0be5eed0d13ac8d77ebde89a201e40e3167cc9d78e77e4bc75e9fab",
-      "lastmod": "2026-12-15"
+      "hash": "b712819570b662d64619029823c847e30858e493a70f5ceef356fc25c93b1b90",
+      "lastmod": "2026-12-16"
     },
     "evenements/ceremonie-des-vux-du-mairie-2027-01-12/index.html": {
       "hash": "8d8e16137a4880d6a7ceebd008c52bc4f1617e40e5b5dd1c9039b1b7c6a7e701",
@@ -414,16 +414,16 @@
       "lastmod": "2026-12-02"
     },
     "evenements/cinema-ardeche-2026-12-09/index.html": {
-      "hash": "ca6c775a07a80a466998d87a5aba1158cf8a49bf702eb19eaf67ef400ca32b43",
-      "lastmod": "2026-11-30"
+      "hash": "8514d056e149178f51d43757f81e5b654bb15498a63fb0efbea2d7a5c3f0a0c5",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-asterix-le-royaume-de-nubie-2026-12-16/index.html": {
       "hash": "77611894ded46b46cec07f1c15c386089b045a31a7e14289a0008ec3768e3c5d",
       "lastmod": "2026-11-30"
     },
     "evenements/cinema-behemoth-2026-12-09/index.html": {
-      "hash": "4320b96188085e77999b936bffd62276c3921551d2f13b9ed198aab2b3569b67",
-      "lastmod": "2026-11-30"
+      "hash": "0f0e9d2a4044e347ba6bf608879a65f17b115c439857f87f79f5964932fec02a",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-camembert-2026-11-25/index.html": {
       "hash": "02cbd0b5cbcc05d4686cd14748ae2ec751325fd73e33afe55b08d2296a361297",
@@ -454,8 +454,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-claude-2026-12-09/index.html": {
-      "hash": "ee8dad6d9b19b576999524412753d5dcd9c951429a20451d119981402961c007",
-      "lastmod": "2026-11-30"
+      "hash": "687d7cce3ea0ecca58357a6904b44efdf1c0339e0e2952f64fe5c7faa47a80cb",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-congo-boy-2026-12-02/index.html": {
       "hash": "dbfbc52087861a590471dd591aec7cf1547726046573f3db878c52c71d746d53",
@@ -478,8 +478,8 @@
       "lastmod": "2026-11-30"
     },
     "evenements/cinema-fatherland-2026-12-09/index.html": {
-      "hash": "8bf899a5fd5a8752123bb7b14fb49212b9ef81d2fedea7786003477957482c57",
-      "lastmod": "2026-11-30"
+      "hash": "63e81dd2ecca94e43224c01629a4914b7dd0e2cdd1fb74d4c47945f7c1396228",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-fausse-note-2026-10-14/index.html": {
       "hash": "2b54d68377d8a6759919dd54e354faf19d132eeea749431c43f949ae54f2f54b",
@@ -502,8 +502,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-gruffalo-de-pere-en-fils-2026-10-31/index.html": {
-      "hash": "be2519a04b2091a7f6cc5e79335151f6522690cfd5440b07a56ff4331975d1c3",
-      "lastmod": "2026-11-30"
+      "hash": "50b605aa3fc84fccf251e1c0a49adcb2b82b799858f4382bb5f59ebfa01acbb7",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-heart-of-the-beast-2026-10-04/index.html": {
       "hash": "44651f35477dbf8fba35714406559c9a2f841f2b9dff087271552dff241a8e92",
@@ -714,8 +714,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cinema-mon-fils-president-2026-12-09/index.html": {
-      "hash": "41c91f2538bc085654ce543d10ba47fa2cc511df2800acb78dedd00ec9d25986",
-      "lastmod": "2026-11-30"
+      "hash": "4104cd5c4a36c2fc020ea8b4789970459d1c02d0c3e48e16b5de5080edf59bca",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-moulin-2026-11-04/index.html": {
       "hash": "ba37534da0886bc279f93ad2ce2d209854ac805b93b506b56b3662e9621e57d7",
@@ -850,8 +850,8 @@
       "lastmod": "2026-12-09"
     },
     "evenements/cinema-un-peu-avant-minuit-2026-12-09/index.html": {
-      "hash": "5b5644abbdf8bb94d7ae4d23d523f1136498cc590a5930754f876bc737cd0b78",
-      "lastmod": "2026-11-30"
+      "hash": "25508d4346786ae367b60a2829083eef804d1edcf41b9b00cc3d7303b190dab4",
+      "lastmod": "2026-12-16"
     },
     "evenements/cinema-une-femme-aujourd-hui-2026-10-28/index.html": {
       "hash": "cc1b733bfc8385856915eef6a6e99d3647e54af05a444260dc333e907afc2860",
@@ -1342,8 +1342,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/les-rencontres-barjavel-2027-2027-01-22/index.html": {
-      "hash": "cca3606ed951945b175226d352d6e2b817d68686f6b4604b0476a83417cb408e",
-      "lastmod": "2026-12-15"
+      "hash": "84b9b0b36659b554dde8635ffa84a99491fdc15b9b7aaacb158a9f20ce582efa",
+      "lastmod": "2026-12-16"
     },
     "evenements/les-turlupinades-2026-12-05/index.html": {
       "hash": "6f026a2569d44454c74784f9a6dfa82766ccaf301a16bcb47bdff1f5a7b480e1",
@@ -1418,8 +1418,8 @@
       "lastmod": "2026-12-06"
     },
     "evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/index.html": {
-      "hash": "479df058fef3f5f1a1c3feef8fc67f431641abf33a56a8cc5c2312544d966dfb",
-      "lastmod": "2026-12-15"
+      "hash": "c63de27dcb0a845d46d6afdeaf3dc752b4c78f62e61877f63d7b494ef638e5f9",
+      "lastmod": "2026-12-16"
     },
     "evenements/on-ne-badine-pas-avec-lamour-2027-05-20/index.html": {
       "hash": "8f8607d9e9f186662ae15de69852195b53eaf188f70a123063f8397c58d0ddeb",
