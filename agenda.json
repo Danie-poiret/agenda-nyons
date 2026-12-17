@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-16T02:23:01.834740+00:00",
-  "count": 172,
+  "updated_at": "2026-12-17T10:23:09.486577+00:00",
+  "count": 181,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -10022,6 +10022,52 @@
       "date_label": "Samedi 09 janvier 2027 de 07h00 à 19h00"
     },
     {
+      "title": "« Il court, il court… le Feydeau »",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "summary": "Une maîtresse encombrante, une épouse qui soupçonne son mari, un prétendant peu scrupuleux… Chez Feydeau, les couples ont rarement la paix. La Cie Nicol David en réunit plusieurs sur la scène de l’Électron Libre, samedi 9 janvier à 20 h 30.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/il-court-il-court-le-feydeau/",
+      "practical": {
+        "date_time": "Samedi 9 janvier 2027 de 20 h 30 à 22 h.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/il-court-il-court-le-feydeau1"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/il-court-il-court-le-feydeau-2027-01-09/",
+      "start_time": "20:30",
+      "end_time": "22:00",
+      "date_label": "Samedi 9 janvier 2027 de 20 h 30 à 22 h."
+    },
+    {
+      "title": "« Hé ! Toi, Gervaise… »",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "summary": "Gervaise sort des pages de L’Assommoir pour raconter sa vie. Joëlle David l’interprète dimanche 10 janvier à 16 h, à l’Électron Libre, dans un texte de Pierrette Dupoyet.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/he-toi-gervaise/",
+      "practical": {
+        "date_time": "Dimanche 10 janvier 2027 de 16 h à 17 h 30.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/he-toi-gervaise1"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/he-toi-gervaise-2027-01-10/",
+      "start_time": "16:00",
+      "end_time": "17:30",
+      "date_label": "Dimanche 10 janvier 2027 de 16 h à 17 h 30."
+    },
+    {
       "title": "Conférence de l’UNTL sur Albert Camus, la voix de la pauvreté",
       "start_date": "2027-01-11",
       "end_date": "2027-01-11",
@@ -10158,6 +10204,29 @@
       "date_label": "Dimanche 17 janvier 2027 de 14h00 à 17h00"
     },
     {
+      "title": "« Par la fenêtre »",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "summary": "Deux femmes racontent leur monde, chacune à sa façon. Dans Par la fenêtre, Nicole Paris interprète deux textes réunis par la Murmures Compagnie Artistique. Rendez-vous dimanche 17 janvier à 17 h, à l’Électron Libre.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/par-la-fenetre/",
+      "practical": {
+        "date_time": "Dimanche 17 janvier 2027 à 17 h ; créneau municipal jusqu’à 18 h 15.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/par-la-fenetre"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/par-la-fenetre-2027-01-17/",
+      "start_time": "17:00",
+      "end_time": "18:15",
+      "date_label": "Dimanche 17 janvier 2027 à 17 h ; créneau municipal jusqu’à 18 h 15."
+    },
+    {
       "title": "Conférence de l’UNTL : « Les marchands ruraux dans le Dauphiné au XVIIIe siècle »",
       "start_date": "2027-01-21",
       "end_date": "2027-01-21",
@@ -10223,6 +10292,29 @@
       "start_time": "09:00",
       "end_time": "19:00",
       "date_label": "Du vendredi 22 janvier 2027 de 09h00 au samedi 23 janvier 2027 à 19h00"
+    },
+    {
+      "title": "Catch Impro",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "summary": "Cette fois, les comédiens n’arrivent pas avec une pièce écrite. Deux duos s’affrontent en improvisant, et la salle participe au jeu. Catch Impro est annoncé samedi 23 janvier à 20 h 30, à l’Électron Libre.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/catch-impro/",
+      "practical": {
+        "date_time": "Samedi 23 janvier 2027 de 20 h 30 à 21 h 50.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/catch-impro16"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/catch-impro-2027-01-23/",
+      "start_time": "20:30",
+      "end_time": "21:50",
+      "date_label": "Samedi 23 janvier 2027 de 20 h 30 à 21 h 50."
     },
     {
       "title": "Constellation familiale",
@@ -10327,8 +10419,8 @@
       "url": "https://www.nyons.com/agenda/concert-dingrid-courreges/",
       "practical": {
         "date_time": "Vendredi 29 janvier 2027 de 20 h à 22 h.",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
+        "location_name": "",
+        "address": "",
         "phone": "",
         "email": "",
         "website": "https://www.ingridcourreges.com/nos-prochains-rdv"
@@ -10405,6 +10497,29 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 06 février 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "« Chers parents »",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "summary": "Quand leurs parents leur demandent de venir d’urgence, Pierre, Jules et Louise imaginent le pire. La nouvelle qui les attend va pourtant bousculer la famille autrement. Chers parents est programmé à l’Électron Libre samedi 6 février à 20 h 30, selon le théâtre.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/chers-parents/",
+      "practical": {
+        "date_time": "Samedi 6 février 2027 de 20 h 30 à 22 h.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/chers-parents11"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/chers-parents-2027-02-06/",
+      "start_time": "20:30",
+      "end_time": "22:00",
+      "date_label": "Samedi 6 février 2027 de 20 h 30 à 22 h."
     },
     {
       "title": "Atelier Yoga du Chant",
@@ -10498,6 +10613,54 @@
       "date_label": "Samedi 20 février 2027 de 07h00 à 19h00"
     },
     {
+      "title": "Stage de Théâtre pour les jeunes",
+      "start_date": "2027-02-23",
+      "end_date": "2027-02-25",
+      "summary": "Trois jours pour essayer le théâtre d’improvisation, même sans avoir déjà joué. Marion Lévy accueille les jeunes de 6 à 16 ans à l’Électron Libre, les 23, 24 et 25 février.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/stage-de-theatre-pour-les-jeunes/",
+      "practical": {
+        "date_time": "Les 23, 24 et 25 février 2027, de 9 h 30 à 12 h puis de 14 h à 16 h.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/stage-theatre-jeunes1"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/stage-de-theatre-pour-les-jeunes-2027-02-23/",
+      "start_time": "09:30",
+      "end_time": "16:00",
+      "date_label": "Les 23, 24 et 25 février 2027, de 9 h 30 à 12 h puis de 14 h à 16 h."
+    },
+    {
+      "title": "« Où est passé Doudou ? »",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "summary": "Bou fête ses quatre ans, mais Doudou manque à l’appel. Il lui a laissé des indices : les enfants vont pouvoir l’aider à chercher. Où est passé Doudou ? arrive à l’Électron Libre vendredi 26 février, à 10 h 30.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/ou-est-passe-doudou/",
+      "practical": {
+        "date_time": "Vendredi 26 février 2027 de 10 h 30 à 11 h 10.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/sur-la-piste-de-doudou3"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/ou-est-passe-doudou-2027-02-26/",
+      "start_time": "10:30",
+      "end_time": "11:10",
+      "date_label": "Vendredi 26 février 2027 de 10 h 30 à 11 h 10."
+    },
+    {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
       "start_date": "2027-02-27",
       "end_date": "2027-02-27",
@@ -10519,6 +10682,30 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 27 février 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "« Où est passé Doudou ? »",
+      "start_date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "summary": "Doudou se cache encore ! Le mercredi 3 mars, Bou revient à l’Électron Libre avec ses indices et ses énigmes. La représentation commence à 10 h 30 et s’adresse aux enfants à partir de 2 ans.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/ou-est-passe-doudou-2/",
+      "practical": {
+        "date_time": "Mercredi 3 mars 2027 de 10 h 30 à 11 h 10.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/sur-la-piste-de-doudou4"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/ou-est-passe-doudou-2027-03-03/",
+      "start_time": "10:30",
+      "end_time": "11:10",
+      "date_label": "Mercredi 3 mars 2027 de 10 h 30 à 11 h 10."
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -10564,6 +10751,29 @@
       "start_time": "20:00",
       "end_time": "21:10",
       "date_label": "Mercredi 10 mars 2027 de 20h00 à 21h10"
+    },
+    {
+      "title": "« Dans mon H.L.M. »",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "summary": "Trois familles, trois étages et des histoires de voisinage à inventer ensemble. La ligue d’impro de Nyons et la Cie RêVOLT présentent Dans mon H.L.M. vendredi 12 mars à 20 h 30, à l’Électron Libre.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/dans-mon-h-l-m/",
+      "practical": {
+        "date_time": "Vendredi 12 mars 2027 de 20 h 30 à 21 h 45.",
+        "location_name": "Théâtre de l’Électron Libre",
+        "address": "70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons",
+        "phone": "0777696112",
+        "email": "eeckhout.patricia@orange.fr",
+        "website": "https://www.billetweb.fr/impro-dans-mon-hlm"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/dans-mon-h-l-m-2027-03-12/",
+      "start_time": "20:30",
+      "end_time": "21:45",
+      "date_label": "Vendredi 12 mars 2027 de 20 h 30 à 21 h 45."
     },
     {
       "title": "Atelier Yoga du Chant",

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:he-toi-gervaise-2027-01-10-20270110@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270110T160000
+DTEND;TZID=Europe/Paris:20270110T173000
+SUMMARY:« Hé ! Toi\, Gervaise… »
+LOCATION:Théâtre de l’Électron Libre — 70\, allée Édouard-Farnier\
+ , zone des Laurons\, 26110 Nyons
+DESCRIPTION:Gervaise sort des pages de L’Assommoir pour raconter sa vie. 
+ Joëlle David l’interprète dimanche 10 janvier à 16 h\, à l’Électr
+ on Libre\, dans un texte de Pierrette Dupoyet.\nDimanche 10 janvier 2027 d
+ e 16 h à 17 h 30.
+URL:https://agenda.vivreanyons.fr/evenements/he-toi-gervaise-2027-01-10/
+END:VEVENT
+END:VCALENDAR

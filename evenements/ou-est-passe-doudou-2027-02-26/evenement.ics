@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ou-est-passe-doudou-2027-02-26-20270226@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270226T103000
+DTEND;TZID=Europe/Paris:20270226T111000
+SUMMARY:« Où est passé Doudou ? »
+LOCATION:Théâtre de l’Électron Libre — 70\, allée Édouard-Farnier\
+ , zone des Laurons\, 26110 Nyons
+DESCRIPTION:Bou fête ses quatre ans\, mais Doudou manque à l’appel. Il 
+ lui a laissé des indices : les enfants vont pouvoir l’aider à chercher
+ . Où est passé Doudou ? arrive à l’Électron Libre vendredi 26 févri
+ er\, à 10 h 30.\nVendredi 26 février 2027 de 10 h 30 à 11 h 10.
+URL:https://agenda.vivreanyons.fr/evenements/ou-est-passe-doudou-2027-02-26
+ /
+END:VEVENT
+END:VCALENDAR

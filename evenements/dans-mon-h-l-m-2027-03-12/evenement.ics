@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dans-mon-h-l-m-2027-03-12-20270312@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270312T203000
+DTEND;TZID=Europe/Paris:20270312T214500
+SUMMARY:« Dans mon H.L.M. »
+LOCATION:Théâtre de l’Électron Libre — 70\, allée Édouard-Farnier\
+ , zone des Laurons\, 26110 Nyons
+DESCRIPTION:Trois familles\, trois étages et des histoires de voisinage à
+  inventer ensemble. La ligue d’impro de Nyons et la Cie RêVOLT présent
+ ent Dans mon H.L.M. vendredi 12 mars à 20 h 30\, à l’Électron Libre.\
+ nVendredi 12 mars 2027 de 20 h 30 à 21 h 45.
+URL:https://agenda.vivreanyons.fr/evenements/dans-mon-h-l-m-2027-03-12/
+END:VEVENT
+END:VCALENDAR

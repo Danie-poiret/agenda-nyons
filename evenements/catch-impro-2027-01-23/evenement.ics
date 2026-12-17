@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:catch-impro-2027-01-23-20270123@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270123T203000
+DTEND;TZID=Europe/Paris:20270123T215000
+SUMMARY:Catch Impro
+LOCATION:Théâtre de l’Électron Libre — 70\, allée Édouard-Farnier\
+ , zone des Laurons\, 26110 Nyons
+DESCRIPTION:Cette fois\, les comédiens n’arrivent pas avec une pièce é
+ crite. Deux duos s’affrontent en improvisant\, et la salle participe au 
+ jeu. Catch Impro est annoncé samedi 23 janvier à 20 h 30\, à l’Élect
+ ron Libre.\nSamedi 23 janvier 2027 de 20 h 30 à 21 h 50.
+URL:https://agenda.vivreanyons.fr/evenements/catch-impro-2027-01-23/
+END:VEVENT
+END:VCALENDAR

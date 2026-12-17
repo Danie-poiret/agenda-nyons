@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:il-court-il-court-le-feydeau-2027-01-09-20270109@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270109T203000
+DTEND;TZID=Europe/Paris:20270109T220000
+SUMMARY:« Il court\, il court… le Feydeau »
+LOCATION:Théâtre de l’Électron Libre — 70\, allée Édouard-Farnier\
+ , zone des Laurons\, 26110 Nyons
+DESCRIPTION:Une maîtresse encombrante\, une épouse qui soupçonne son mar
+ i\, un prétendant peu scrupuleux… Chez Feydeau\, les couples ont rareme
+ nt la paix. La Cie Nicol David en réunit plusieurs sur la scène de l’
+ Électron Libre\, samedi 9 janvier à 20 h 30.\nSamedi 9 janvier 2027 de 2
+ 0 h 30 à 22 h.
+URL:https://agenda.vivreanyons.fr/evenements/il-court-il-court-le-feydeau-2
+ 027-01-09/
+END:VEVENT
+END:VCALENDAR
