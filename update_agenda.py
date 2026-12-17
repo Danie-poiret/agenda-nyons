@@ -1585,6 +1585,8 @@ def render_event_page(event, editorial, related_events=None, practical=None):
     related_events = related_events or []
     practical = practical or {}
     story_title, why_title = event_section_titles(event)
+    story_title = editorial.get('story_title') or story_title
+    why_title = editorial.get('why_title') or why_title
     source_notice = official_fallback_notice(event, practical)
     canonical = event_local_url(event)
     status = event_status(event)
@@ -2722,7 +2724,8 @@ def generate_seo_pages(events):
 
 
 def main():
-    events = retain_ongoing_events(merge_cinema_events(scrape_all()))
+    from event_review import apply_reviewed_dates
+    events = retain_ongoing_events(merge_cinema_events(apply_reviewed_dates(scrape_all())))
     write_agenda(events)
     generate_event_pages(events)
     generate_cinema_pages()

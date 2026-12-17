@@ -26,9 +26,27 @@ def _catalogue():
 
 def reviewed_record(event):
     row = _catalogue().get(event.get('url'))
-    if row and all(event.get(key) == row.get(key) for key in ('start_date', 'end_date')):
-        return deepcopy(row)
+    if row:
+        periods = [(row.get('start_date'), row.get('end_date'))]
+        source = row.get('source_period')
+        if source:
+            periods.append((source.get('start_date'), source.get('end_date')))
+        if (event.get('start_date'), event.get('end_date')) in periods:
+            return deepcopy(row)
     return None
+
+
+def apply_reviewed_dates(events):
+    """Apply a sourced correction only while the matching announcement is unchanged."""
+    result = []
+    for event in events:
+        row = reviewed_record(event)
+        if row:
+            event = dict(event, summary=row['editorial']['intro'])
+        if row and row.get('source_period'):
+            event = dict(event, start_date=row['start_date'], end_date=row['end_date'])
+        result.append(event)
+    return result
 
 
 def reviewed_sources(event):
