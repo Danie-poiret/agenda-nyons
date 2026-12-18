@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VivreAnyons//Cinema Nyons//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:projection-surprise-avant-premiere-du-4-janvier-2027-2027-01-04-2100@
+ agenda.vivreanyons.fr
+DTSTAMP:20261218T120835Z
+DTSTART:20270104T200000Z
+SUMMARY:Projection surprise — avant-première du 4 janvier 2027 — Ava
+ nt-première surprise
+LOCATION:28 place de la Libération\, 26110 Nyons
+DESCRIPTION:Tu réserves sans connaître le titre. C’est le principe de
+  cette avant-première coup de cœur des cinémas art et essai\, prévue
+  le lundi 4 janvier à 21 h. L’affiche garde son secret \; le programm
+ e donne seulement un petit indice en image.\nhttps://agenda.vivreanyons.
+ fr/evenements/cinema-projection-surprise-avant-premiere-du-4-janvier-202
+ 7-2027-01-04/
+URL:https://agenda.vivreanyons.fr/evenements/cinema-projection-surprise-a
+ vant-premiere-du-4-janvier-2027-2027-01-04/
+END:VEVENT
+END:VCALENDAR
