@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VivreAnyons//Cinema Nyons//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:les-souvenirs-2027-01-18-1900@agenda.vivreanyons.fr
+DTSTAMP:20261218T120836Z
+DTSTART:20270118T180000Z
+SUMMARY:Les Souvenirs — VO sous-titrée — avant-première\, soirée J
+ apon
+LOCATION:28 place de la Libération\, 26110 Nyons
+DESCRIPTION:Yuta quitte Tokyo pour aider son beau-père dans son studio p
+ hoto\, à Kyushu. Il filme les petites choses du quotidien et les envoie
+  à sa femme et à sa fille. Cette avant-première ouvre la soirée Japo
+ n du 18 janvier\, avant le repas et le second film.\nhttps://agenda.vivr
+ eanyons.fr/evenements/cinema-les-souvenirs-2027-01-18/
+URL:https://agenda.vivreanyons.fr/evenements/cinema-les-souvenirs-2027-01
+ -18/
+END:VEVENT
+END:VCALENDAR

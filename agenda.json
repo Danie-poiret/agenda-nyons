@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-17T10:23:09.486577+00:00",
-  "count": 181,
+  "updated_at": "2026-12-18T12:08:35.748190+00:00",
+  "count": 201,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -6746,9 +6746,9 @@
       "film_title": "Le Temps des animaux",
       "kind": "cinema",
       "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_label": "Séances datées du 30 novembre 2026 au 30 novembre 2026 — voir les horaires",
-      "summary": "Dans la montagne, on regarde souvent le sommet ; ici, on prend le temps d’observer ceux qui vivent à ses pieds. Ce documentaire suit la faune de Derborence, des animaux les plus visibles aux plus discrets. Une piste pour les curieux de nature. À Nyons, c’est le premier film de la soirée montagne du 30 novembre, avec échange, repas puis Louve.",
+      "end_date": "2026-12-27",
+      "date_label": "Séances datées du 30 novembre 2026 au 27 décembre 2026 — voir les horaires",
+      "summary": "Un documentaire animalier à découvrir en famille pendant les vacances. L’Arlequin l’annonce en avant-première le dimanche 27 décembre à 17 h. Le programme ne précise ni la durée ni la version de cette séance : mieux vaut les demander au cinéma si tu viens avec de jeunes enfants.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -6761,12 +6761,17 @@
           "time": "18:30",
           "version": "VF · soirée montagne",
           "price": 20
+        },
+        {
+          "date": "2026-12-27",
+          "time": "17:00",
+          "version": "Avant-première — version non précisée"
         }
       ],
       "poster": "/assets/cinema/net-nov2026-le-temps-des-animaux.jpg",
       "film": {
         "title": "Le Temps des animaux",
-        "description": "Dans la montagne, on regarde souvent le sommet ; ici, on prend le temps d’observer ceux qui vivent à ses pieds. Ce documentaire suit la faune de Derborence, des animaux les plus visibles aux plus discrets. Une piste pour les curieux de nature. À Nyons, c’est le premier film de la soirée montagne du 30 novembre, avec échange, repas puis Louve.",
+        "description": "Un documentaire animalier à découvrir en famille pendant les vacances. L’Arlequin l’annonce en avant-première le dimanche 27 décembre à 17 h. Le programme ne précise ni la durée ni la version de cette séance : mieux vaut les demander au cinéma si tu viens avec de jeunes enfants.",
         "duration": "1 h 24",
         "sessions": [
           {
@@ -6774,19 +6779,39 @@
             "time": "18:30",
             "version": "VF · soirée montagne",
             "price": 20
+          },
+          {
+            "date": "2026-12-27",
+            "time": "17:00",
+            "version": "Avant-première — version non précisée"
           }
         ],
         "poster": "/assets/cinema/net-nov2026-le-temps-des-animaux.jpg",
         "price_note": "20 € pour toute la soirée, pas par film. Réservation indispensable au cinéma avant le dimanche 29 novembre à 21 h.",
-        "special_note": "Programme du 30 novembre : 18 h 30 Le Temps des animaux ; 20 h échange avec la productrice Florence Adam ; 20 h 30 repas par Sucre et Sel par Julie ; 21 h 30 Louve, une vie dans les Alpes.",
+        "special_note": "Avant-première familiale annoncée le dimanche 27 décembre à 17 h.",
         "programme": {
           "source": "https://www.cinema-arlequin.fr/",
-          "source_pdf": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf",
-          "period_start": "2026-11-11",
-          "period_end": "2026-12-01",
-          "verified_on": "2026-11-06"
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ],
+          "archive_sources": [
+            {
+              "label": "Programme du 11 novembre 2026 au 1 décembre 2026",
+              "url": "https://documents.monnaie-services.com/site_file/EMS0177/eaf421579189c927242d43f455be6556.pdf"
+            }
+          ]
         },
-        "poster_alt": "Affiche de Le Temps des animaux",
+        "poster_alt": "Affiche de Le Temps des animaux, programmé au cinéma L’Arlequin à Nyons.",
         "poster_credit": "Affiche promotionnelle du film, version de meilleure définition issue du cinéma ou du distributeur.",
         "editorial_detail": {
           "title": "Regarder aussi les petits habitants de la montagne",
@@ -6801,7 +6826,8 @@
               "url": "https://www.senscritique.com/film/derborence_le_temps_des_animaux/critique/346465364"
             }
           ]
-        }
+        },
+        "duration_note": "Durée conservée du programme précédent ; le nouveau dépliant ne la précise pas."
       }
     },
     {
@@ -7731,9 +7757,9 @@
       "film_title": "Changer l’eau des fleurs",
       "kind": "cinema",
       "start_date": "2026-12-08",
-      "end_date": "2026-12-22",
-      "date_label": "Séances datées du 8 décembre 2026 au 22 décembre 2026 — voir les horaires",
-      "summary": "Violette travaille dans un cimetière de Bourgogne. Autour d’elle passent des visiteurs dont les confidences entrent peu à peu dans son quotidien. Le cinéma propose une avant-première le 8 décembre, puis plusieurs séances à partir du 16. Les deux rendez-vous figurent sur cette même fiche pour choisir sans se tromper de semaine.",
+      "end_date": "2027-01-05",
+      "date_label": "Séances datées du 8 décembre 2026 au 5 janvier 2027 — voir les horaires",
+      "summary": "Dans son cimetière de Bourgogne, Violette accueille les visiteurs et leurs confidences. Le film de Jean-Pierre Jeunet, avec Leïla Bekhti, revient à L’Arlequin : une nouvelle occasion de retrouver cette femme et les histoires qui passent par sa loge.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -7780,12 +7806,37 @@
           "date": "2026-12-22",
           "time": "20:30",
           "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "21:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "16:45",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "16:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:30",
+          "version": "Version non précisée dans le programme"
         }
       ],
       "poster": "/assets/cinema/dec2026-changer-leau-des-fleurs.jpg",
       "film": {
         "title": "Changer l’eau des fleurs",
-        "description": "Violette travaille dans un cimetière de Bourgogne. Autour d’elle passent des visiteurs dont les confidences entrent peu à peu dans son quotidien. Le cinéma propose une avant-première le 8 décembre, puis plusieurs séances à partir du 16. Les deux rendez-vous figurent sur cette même fiche pour choisir sans se tromper de semaine.",
+        "description": "Dans son cimetière de Bourgogne, Violette accueille les visiteurs et leurs confidences. Le film de Jean-Pierre Jeunet, avec Leïla Bekhti, revient à L’Arlequin : une nouvelle occasion de retrouver cette femme et les histoires qui passent par sa loge.",
         "duration": "2 h 12",
         "sessions": [
           {
@@ -7827,19 +7878,57 @@
             "date": "2026-12-22",
             "time": "20:30",
             "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "21:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "16:45",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "15:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "16:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "18:30",
+            "version": "Version non précisée dans le programme"
           }
         ],
         "poster": "/assets/cinema/dec2026-changer-leau-des-fleurs.jpg",
-        "poster_alt": "Affiche du film Changer l’eau des fleurs",
+        "poster_alt": "Affiche de Changer l’eau des fleurs, programmé au cinéma L’Arlequin à Nyons.",
         "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
         "programme": {
           "source": "https://www.cinema-arlequin.fr/",
-          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
-          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
-          "period_start": "2026-12-02",
-          "period_end": "2026-12-22",
-          "next_check_date": "2026-12-23",
-          "verified_on": "2026-11-30"
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ],
+          "archive_sources": [
+            {
+              "label": "Programme du 2 décembre 2026 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ]
         },
         "editorial_detail": {
           "title": "Le film en quelques repères",
@@ -7852,7 +7941,7 @@
           ],
           "verified_on": "2026-11-30"
         },
-        "special_note": "Avant-première le mardi 8 décembre à 18 h. La programmation régulière reprend du 16 au 22 décembre.",
+        "special_note": "Reprise annoncée dans le programme.",
         "faq": [
           [
             "Où voir Changer l’eau des fleurs à Nyons ?",
@@ -8798,9 +8887,9 @@
       "film_title": "Astérix – Le Royaume de Nubie",
       "kind": "cinema",
       "start_date": "2026-12-16",
-      "end_date": "2026-12-22",
-      "date_label": "Séances datées du 16 décembre 2026 au 22 décembre 2026 — voir les horaires",
-      "summary": "La potion magique réserve cette fois une drôle de surprise au village gaulois : ses habitants se retrouvent transformés en enfants. Cette aventure animée est annoncée dès 6 ans. Le dimanche 20 décembre à 11 h, une séance avec petit déjeuner complète les autres horaires de la semaine ; elle se réserve au cinéma.",
+      "end_date": "2027-01-03",
+      "date_label": "Séances datées du 16 décembre 2026 au 3 janvier 2027 — voir les horaires",
+      "summary": "Un accident de potion magique et voilà le village transformé en enfants. Les irréductibles Gaulois ont connu bien des ennuis, mais celui-ci demande un nouveau voyage. Le programme annonce les derniers passages du film pendant les vacances, à partir de 3 ans.",
       "categories": [
         "Cinéma",
         "Culture"
@@ -8858,12 +8947,32 @@
           "date": "2026-12-22",
           "time": "18:30",
           "version": "Version non précisée"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "15:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:30",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "18:00",
+          "version": "Version non précisée dans le programme"
         }
       ],
       "poster": "/assets/cinema/dec2026-asterix-le-royaume-de-nubie.jpg",
       "film": {
         "title": "Astérix – Le Royaume de Nubie",
-        "description": "La potion magique réserve cette fois une drôle de surprise au village gaulois : ses habitants se retrouvent transformés en enfants. Cette aventure animée est annoncée dès 6 ans. Le dimanche 20 décembre à 11 h, une séance avec petit déjeuner complète les autres horaires de la semaine ; elle se réserve au cinéma.",
+        "description": "Un accident de potion magique et voilà le village transformé en enfants. Les irréductibles Gaulois ont connu bien des ennuis, mais celui-ci demande un nouveau voyage. Le programme annonce les derniers passages du film pendant les vacances, à partir de 3 ans.",
         "duration": "1 h 28",
         "sessions": [
           {
@@ -8916,19 +9025,52 @@
             "date": "2026-12-22",
             "time": "18:30",
             "version": "Version non précisée"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "15:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "19:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "17:30",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "18:00",
+            "version": "Version non précisée dans le programme"
           }
         ],
         "poster": "/assets/cinema/dec2026-asterix-le-royaume-de-nubie.jpg",
-        "poster_alt": "Affiche du film Astérix – Le Royaume de Nubie",
+        "poster_alt": "Affiche de Astérix – Le Royaume de Nubie, programmé au cinéma L’Arlequin à Nyons.",
         "poster_credit": "Affiche reproduite dans le programme du cinéma L’Arlequin, du 2 au 22 décembre 2026.",
         "programme": {
           "source": "https://www.cinema-arlequin.fr/",
-          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
-          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf",
-          "period_start": "2026-12-02",
-          "period_end": "2026-12-22",
-          "next_check_date": "2026-12-23",
-          "verified_on": "2026-11-30"
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ],
+          "archive_sources": [
+            {
+              "label": "Programme du 2 décembre 2026 au 22 décembre 2026",
+              "url": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-2-22-decembre-2026.pdf"
+            }
+          ]
         },
         "editorial_detail": {
           "title": "Le film en quelques repères",
@@ -8941,8 +9083,8 @@
           ],
           "verified_on": "2026-11-30"
         },
-        "age": "À partir de 6 ans",
-        "special_note": "Ciné gourmand le dimanche 20 décembre à 11 h : accueil avec buffet petit déjeuner, tarif unique de 5 € sur réservation au cinéma. Les autres séances suivent les tarifs habituels.",
+        "age": "À partir de 3 ans.",
+        "special_note": "Derniers passages annoncés dans ce programme.",
         "faq": [
           [
             "Où voir Astérix – Le Royaume de Nubie à Nyons ?",
@@ -9752,6 +9894,589 @@
       "date_label": "Mercredi 23 décembre 2026 de 10h00 à 16h00"
     },
     {
+      "title": "Cinéma — Angry Birds – La grande envolée",
+      "film_title": "Angry Birds – La grande envolée",
+      "kind": "cinema",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "date_label": "Séances datées du 23 décembre 2026 au 29 décembre 2026 — voir les horaires",
+      "summary": "Un Angry Bird découvre la paternité, avec le monde à sauver en plus. Les enfants retrouveront les oiseaux du jeu, les parents reconnaîtront peut-être quelques petites catastrophes du quotidien. Les séances sont proposées en 2D et en 3D.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-angry-birds-la-grande-envolee-2026-12-23/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-angry-birds-la-grande-envolee-2026-12-23/",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "18:00",
+          "version": "2D"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "14:00",
+          "version": "3D"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "16:00",
+          "version": "2D"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "18:00",
+          "version": "3D"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "11:00",
+          "version": "2D — Ciné Gourmand, buffet petit déjeuner",
+          "price": 5
+        },
+        {
+          "date": "2026-12-28",
+          "time": "15:00",
+          "version": "3D"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00",
+          "version": "2D"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:00",
+          "version": "3D"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRBRB61/M2UKWPRE.webp",
+      "film": {
+        "title": "Angry Birds – La grande envolée",
+        "duration": "1 h 38",
+        "description": "Un Angry Bird découvre la paternité, avec le monde à sauver en plus. Les enfants retrouveront les oiseaux du jeu, les parents reconnaîtront peut-être quelques petites catastrophes du quotidien. Les séances sont proposées en 2D et en 3D.",
+        "sessions": [
+          {
+            "date": "2026-12-23",
+            "time": "18:00",
+            "version": "2D"
+          },
+          {
+            "date": "2026-12-24",
+            "time": "14:00",
+            "version": "3D"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "16:00",
+            "version": "2D"
+          },
+          {
+            "date": "2026-12-26",
+            "time": "18:00",
+            "version": "3D"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "11:00",
+            "version": "2D — Ciné Gourmand, buffet petit déjeuner",
+            "price": 5
+          },
+          {
+            "date": "2026-12-28",
+            "time": "15:00",
+            "version": "3D"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "16:00",
+            "version": "2D"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "21:00",
+            "version": "3D"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "age": "À partir de 6 ans.",
+        "special_note": "Le 27 décembre à 11 h : Ciné Gourmand en 2D avec buffet petit déjeuner, 5 € sur réservation. Les autres séances en 3D sont soumises à la majoration de 1 €.",
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRBRB61/M2UKWPRE.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Angry Birds – La grande envolée, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Dune : Troisième partie",
+      "film_title": "Dune : Troisième partie",
+      "kind": "cinema",
+      "start_date": "2026-12-23",
+      "end_date": "2027-01-05",
+      "date_label": "Séances datées du 23 décembre 2026 au 5 janvier 2027 — voir les horaires",
+      "summary": "Paul Atréides est devenu empereur. Vingt ans ont passé, mais le pouvoir n’a rien réglé : les alliances se retournent et son règne lui revient en pleine figure. Regarde bien la version choisie : L’Arlequin propose le film en français et en VO sous-titrée.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie-2026-12-23/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie-2026-12-23/",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "15:00",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "16:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "18:15",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "11:00",
+          "version": "VF — Ciné Gourmand, buffet petit déjeuner",
+          "price": 5
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "18:00",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "16:30",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "19:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "12:00",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:45",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "15:30",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "20:30",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRI7FBI/ZV9433TK.webp",
+      "film": {
+        "title": "Dune : Troisième partie",
+        "duration": "2 h 31",
+        "description": "Paul Atréides est devenu empereur. Vingt ans ont passé, mais le pouvoir n’a rien réglé : les alliances se retournent et son règne lui revient en pleine figure. Regarde bien la version choisie : L’Arlequin propose le film en français et en VO sous-titrée.",
+        "sessions": [
+          {
+            "date": "2026-12-23",
+            "time": "15:00",
+            "version": "VF"
+          },
+          {
+            "date": "2026-12-23",
+            "time": "20:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-24",
+            "time": "16:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "18:15",
+            "version": "VF"
+          },
+          {
+            "date": "2026-12-26",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "11:00",
+            "version": "VF — Ciné Gourmand, buffet petit déjeuner",
+            "price": 5
+          },
+          {
+            "date": "2026-12-27",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "18:00",
+            "version": "VF"
+          },
+          {
+            "date": "2026-12-30",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "16:30",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "19:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "12:00",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "19:45",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "15:30",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "20:30",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "special_note": "Le 27 décembre à 11 h : Ciné Gourmand avec buffet petit déjeuner, 5 € sur réservation au cinéma.",
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRI7FBI/ZV9433TK.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Dune : Troisième partie, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — La Bola Negra",
+      "film_title": "La Bola Negra",
+      "kind": "cinema",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "date_label": "Séances datées du 23 décembre 2026 au 29 décembre 2026 — voir les horaires",
+      "summary": "Trois hommes, trois époques en Espagne : 1932, 1937 et 2017. Javier Calvo et Javier Ambrossi relient leurs histoires par le désir, les blessures et ce qui se transmet d’une génération à l’autre. Prévois une longue séance : le programme annonce 2 h 40.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-la-bola-negra-2026-12-23/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-la-bola-negra-2026-12-23/",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "19:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "16:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "20:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "20:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRI2R5U/7WIK5W0D.webp",
+      "film": {
+        "title": "La Bola Negra",
+        "duration": "2 h 40",
+        "description": "Trois hommes, trois époques en Espagne : 1932, 1937 et 2017. Javier Calvo et Javier Ambrossi relient leurs histoires par le désir, les blessures et ce qui se transmet d’une génération à l’autre. Prévois une longue séance : le programme annonce 2 h 40.",
+        "sessions": [
+          {
+            "date": "2026-12-23",
+            "time": "19:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-24",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "16:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-26",
+            "time": "20:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "20:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "16:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRI2R5U/7WIK5W0D.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de La Bola Negra, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Solo Mamma",
+      "film_title": "Solo Mamma",
+      "kind": "cinema",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "date_label": "Séances datées du 23 décembre 2026 au 29 décembre 2026 — voir les horaires",
+      "summary": "Édith élève seule son fils. Lorsqu’elle retrouve le donneur à l’origine de sa naissance, sa curiosité prend le dessus : cet homme crée des jeux vidéo, et elle voudrait comprendre la part d’inconnu de leur histoire. Une rencontre qui risque de bousculer bien davantage que ses questions de départ.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-solo-mamma-2026-12-23/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-solo-mamma-2026-12-23/",
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "13:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "19:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRMW4I9/GX681YJT.webp",
+      "film": {
+        "title": "Solo Mamma",
+        "duration": "1 h 40",
+        "description": "Édith élève seule son fils. Lorsqu’elle retrouve le donneur à l’origine de sa naissance, sa curiosité prend le dessus : cet homme crée des jeux vidéo, et elle voudrait comprendre la part d’inconnu de leur histoire. Une rencontre qui risque de bousculer bien davantage que ses questions de départ.",
+        "sessions": [
+          {
+            "date": "2026-12-23",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-26",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "13:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "19:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRMW4I9/GX681YJT.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Solo Mamma, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
       "title": "Exposition de l’atelier de Laines et de Colliers d’ANIMA",
       "start_date": "2026-12-23",
       "end_date": "2027-01-01",
@@ -9773,6 +10498,205 @@
       "start_time": "14:00",
       "end_time": "18:00",
       "date_label": "Du mercredi 23 décembre 2026 de 14h00 au vendredi 01 janvier 2027 à 18h00"
+    },
+    {
+      "title": "Cinéma — Je vois des immeubles tomber comme la foudre",
+      "film_title": "Je vois des immeubles tomber comme la foudre",
+      "kind": "cinema",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-29",
+      "date_label": "Séances datées du 24 décembre 2026 au 29 décembre 2026 — voir les horaires",
+      "summary": "Ils étaient cinq copains, toujours ensemble dans la cour et dans leurs projets. À trente ans, le quotidien les a rattrapés. Clio Barnard retrouve ces liens d’amitié à l’âge où les promesses de jeunesse se confrontent aux vies que chacun s’est construites.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-24/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-24/",
+      "sessions": [
+        {
+          "date": "2026-12-24",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "15:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRIVIW9/A4OSBCQF.webp",
+      "film": {
+        "title": "Je vois des immeubles tomber comme la foudre",
+        "duration": "1 h 49",
+        "description": "Ils étaient cinq copains, toujours ensemble dans la cour et dans leurs projets. À trente ans, le quotidien les a rattrapés. Clio Barnard retrouve ces liens d’amitié à l’âge où les promesses de jeunesse se confrontent aux vies que chacun s’est construites.",
+        "sessions": [
+          {
+            "date": "2026-12-24",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-26",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-26",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "15:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRIVIW9/A4OSBCQF.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Je vois des immeubles tomber comme la foudre, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Billie, à la croisée des mondes",
+      "film_title": "Billie, à la croisée des mondes",
+      "kind": "cinema",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-29",
+      "date_label": "Séances datées du 26 décembre 2026 au 29 décembre 2026 — voir les horaires",
+      "summary": "Billie découvre des pouvoirs qu’elle ne savait pas posséder. Sa mère Alice, elle, aime que les choses restent à leur place. Entre les deux, l’aventure déborde vite du cadre familial : un film d’animation Disney annoncé pour les enfants à partir de 8 ans.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-billie-a-la-croisee-des-mondes-2026-12-26/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-billie-a-la-croisee-des-mondes-2026-12-26/",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "21:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "17:30",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "19:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:00",
+          "version": "Version non précisée dans le programme"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRYZMGE/K4JYYVPI.webp",
+      "film": {
+        "title": "Billie, à la croisée des mondes",
+        "duration": "1 h 50",
+        "description": "Billie découvre des pouvoirs qu’elle ne savait pas posséder. Sa mère Alice, elle, aime que les choses restent à leur place. Entre les deux, l’aventure déborde vite du cadre familial : un film d’animation Disney annoncé pour les enfants à partir de 8 ans.",
+        "sessions": [
+          {
+            "date": "2026-12-26",
+            "time": "21:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "17:30",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2026-12-28",
+            "time": "19:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "14:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2026-12-29",
+            "time": "19:00",
+            "version": "Version non précisée dans le programme"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "age": "À partir de 8 ans.",
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRYZMGE/K4JYYVPI.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Billie, à la croisée des mondes, programmé au cinéma L’Arlequin à Nyons."
+      }
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -9818,6 +10742,328 @@
       "start_time": "15:00",
       "end_time": "16:00",
       "date_label": "Mardi 29 décembre 2026 de 15h00 à 16h00"
+    },
+    {
+      "title": "Cinéma — Avengers : Doomsday",
+      "film_title": "Avengers : Doomsday",
+      "kind": "cinema",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-05",
+      "date_label": "Séances datées du 30 décembre 2026 au 5 janvier 2027 — voir les horaires",
+      "summary": "Des héros venus de plusieurs univers se retrouvent face à une menace commune. Pour les habitués de Marvel, c’est le rendez-vous des vacances ; pour choisir ta séance, le détail utile reste la version, française ou sous-titrée.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-2026-12-30/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-2026-12-30/",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "time": "18:00",
+          "version": "VF"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "19:30",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "12:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:30",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "20:00",
+          "version": "VF"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "15:30",
+          "version": "VF"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRLJKKR/RPBU96XR.webp",
+      "film": {
+        "title": "Avengers : Doomsday",
+        "duration": "2 h 30",
+        "description": "Des héros venus de plusieurs univers se retrouvent face à une menace commune. Pour les habitués de Marvel, c’est le rendez-vous des vacances ; pour choisir ta séance, le détail utile reste la version, française ou sous-titrée.",
+        "sessions": [
+          {
+            "date": "2026-12-30",
+            "time": "18:00",
+            "version": "VF"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "19:30",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "12:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "17:30",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "20:00",
+            "version": "VF"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "15:30",
+            "version": "VF"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRLJKKR/RPBU96XR.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Avengers : Doomsday, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Le Procès",
+      "film_title": "Le Procès",
+      "kind": "cinema",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-05",
+      "date_label": "Séances datées du 30 décembre 2026 au 5 janvier 2027 — voir les horaires",
+      "summary": "Hein revient sur son île après quatorze ans d’absence. Mais les habitants refusent de le reconnaître. Pour retrouver sa place, il lui faudra défendre jusqu’à son identité devant ceux qu’il pensait connaître : un retour au pays qui tourne au procès.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-le-proces-2026-12-30/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-le-proces-2026-12-30/",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "18:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRF00CW/0BE59T99.webp",
+      "film": {
+        "title": "Le Procès",
+        "duration": "2 h 02",
+        "description": "Hein revient sur son île après quatorze ans d’absence. Mais les habitants refusent de le reconnaître. Pour retrouver sa place, il lui faudra défendre jusqu’à son identité devant ceux qu’il pensait connaître : un retour au pays qui tourne au procès.",
+        "sessions": [
+          {
+            "date": "2026-12-30",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "18:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRF00CW/0BE59T99.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Le Procès, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — The Baltimorons – Noël à Baltimore",
+      "film_title": "The Baltimorons – Noël à Baltimore",
+      "kind": "cinema",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-05",
+      "date_label": "Séances datées du 30 décembre 2026 au 5 janvier 2027 — voir les horaires",
+      "summary": "Une dent cassée le soir de Noël : Cliff n’avait sûrement pas prévu cette rencontre avec Didi, dentiste de garde. Leur soirée les entraîne dans Baltimore. Deux personnes cabossées, une ville en plein hiver et une sortie qui prend une tournure inattendue.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-the-baltimorons-noel-a-baltimore-2026-12-30/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-the-baltimorons-noel-a-baltimore-2026-12-30/",
+      "sessions": [
+        {
+          "date": "2026-12-30",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "14:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:30",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FRNMJ5S/G3JY9TKO.webp",
+      "film": {
+        "title": "The Baltimorons – Noël à Baltimore",
+        "duration": "1 h 40",
+        "description": "Une dent cassée le soir de Noël : Cliff n’avait sûrement pas prévu cette rencontre avec Didi, dentiste de garde. Leur soirée les entraîne dans Baltimore. Deux personnes cabossées, une ville en plein hiver et une sortie qui prend une tournure inattendue.",
+        "sessions": [
+          {
+            "date": "2026-12-30",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-02",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-03",
+            "time": "20:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-04",
+            "time": "14:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-05",
+            "time": "18:30",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FRNMJ5S/G3JY9TKO.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de The Baltimorons – Noël à Baltimore, programmé au cinéma L’Arlequin à Nyons."
+      }
     },
     {
       "title": "Réveillon du Jour de l’An du Comité des Fêtes",
@@ -9906,6 +11152,116 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 02 janvier 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "Cinéma — Macbeth — Metropolitan Opera",
+      "film_title": "Macbeth — Metropolitan Opera",
+      "kind": "cinema",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "date_label": "Séances datées du 4 janvier 2027 au 4 janvier 2027 — voir les horaires",
+      "summary": "L’opéra arrive sur grand écran le lundi 4 janvier à 13 h 30. L’Arlequin propose une rediffusion de Macbeth du Metropolitan Opera de New York. C’est une séance à part dans le programme, avec sa propre grille de tarifs.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-macbeth-metropolitan-opera-2027-01-04/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-macbeth-metropolitan-opera-2027-01-04/",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "time": "13:30",
+          "version": "Rediffusion d’opéra"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FR2DRZK/1TUSM7N5.webp",
+      "film": {
+        "title": "Macbeth — Metropolitan Opera",
+        "duration": "",
+        "description": "L’opéra arrive sur grand écran le lundi 4 janvier à 13 h 30. L’Arlequin propose une rediffusion de Macbeth du Metropolitan Opera de New York. C’est une séance à part dans le programme, avec sa propre grille de tarifs.",
+        "sessions": [
+          {
+            "date": "2027-01-04",
+            "time": "13:30",
+            "version": "Rediffusion d’opéra"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "price_note": "Plein tarif : 20 € ; tarif réduit : 15 € ; enfant de moins de 14 ans : 10 €. La durée et la langue ne sont pas précisées dans le programme fourni.",
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FR2DRZK/1TUSM7N5.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Macbeth — Metropolitan Opera, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Projection surprise — avant-première du 4 janvier 2027",
+      "film_title": "Projection surprise — avant-première du 4 janvier 2027",
+      "kind": "cinema",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "date_label": "Séances datées du 4 janvier 2027 au 4 janvier 2027 — voir les horaires",
+      "summary": "Tu réserves sans connaître le titre. C’est le principe de cette avant-première coup de cœur des cinémas art et essai, prévue le lundi 4 janvier à 21 h. L’affiche garde son secret ; le programme donne seulement un petit indice en image.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-projection-surprise-avant-premiere-du-4-janvier-2027-2027-01-04/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-projection-surprise-avant-premiere-du-4-janvier-2027-2027-01-04/",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "time": "21:00",
+          "version": "Avant-première surprise"
+        }
+      ],
+      "poster": "/assets/cinema/dec2026-projection-surprise-avant-premiere-du-7-decembre.png",
+      "film": {
+        "title": "Projection surprise — avant-première du 4 janvier 2027",
+        "duration": "",
+        "description": "Tu réserves sans connaître le titre. C’est le principe de cette avant-première coup de cœur des cinémas art et essai, prévue le lundi 4 janvier à 21 h. L’affiche garde son secret ; le programme donne seulement un petit indice en image.",
+        "sessions": [
+          {
+            "date": "2027-01-04",
+            "time": "21:00",
+            "version": "Avant-première surprise"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "anonymous": true,
+        "poster": "/assets/cinema/dec2026-projection-surprise-avant-premiere-du-7-decembre.png",
+        "poster_credit": "Visuel du rendez-vous surprise reproduit dans le programme de L’Arlequin.",
+        "poster_alt": "Affiche de Projection surprise — avant-première du 4 janvier 2027, programmé au cinéma L’Arlequin à Nyons."
+      }
     },
     {
       "title": "Conférence de l’UNTL sur « Essai de toponymie locale »",
@@ -10113,6 +11469,735 @@
       "date_label": "Mardi 12 janvier 2027 de 18h30 à 20h00"
     },
     {
+      "title": "Cinéma — En haut de la pile",
+      "film_title": "En haut de la pile",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Arthur et Maxime veulent devenir parents. Autour d’eux, chacun croit avoir la bonne idée, et les proches se mêlent bientôt de ce qui devrait rester leur projet. Louis-Julien Petit réunit Anthony Bajon, Aliocha Schneider et Alexandra Lamy pour cette comédie dramatique.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-en-haut-de-la-pile-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-en-haut-de-la-pile-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "14:30",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "21:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "19:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "16:30",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "19:15",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "14:45",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "19:00",
+          "version": "Version non précisée dans le programme"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/en-haut-de-la-pile-programme.webp",
+      "film": {
+        "title": "En haut de la pile",
+        "duration": "1 h 40",
+        "description": "Arthur et Maxime veulent devenir parents. Autour d’eux, chacun croit avoir la bonne idée, et les proches se mêlent bientôt de ce qui devrait rester leur projet. Louis-Julien Petit réunit Anthony Bajon, Aliocha Schneider et Alexandra Lamy pour cette comédie dramatique.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "14:30",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-13",
+            "time": "21:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "19:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "16:30",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "19:15",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-18",
+            "time": "14:45",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "19:00",
+            "version": "Version non précisée dans le programme"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/en-haut-de-la-pile-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de En haut de la pile, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — I Play Rocky",
+      "film_title": "I Play Rocky",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Avant Rocky, il y a un acteur inconnu persuadé qu’il doit jouer lui-même le rôle qu’il a écrit. Peter Farrelly revient sur cette obstination, avec Anthony Ippolito, Matt Dillon et AnnaSophia Robb. Une histoire de cinéma à voir en VO sous-titrée.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-i-play-rocky-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-i-play-rocky-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "20:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "16:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "18:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "14:45",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/i-play-rocky-programme.webp",
+      "film": {
+        "title": "I Play Rocky",
+        "duration": "2 h 08",
+        "description": "Avant Rocky, il y a un acteur inconnu persuadé qu’il doit jouer lui-même le rôle qu’il a écrit. Peter Farrelly revient sur cette obstination, avec Anthony Ippolito, Matt Dillon et AnnaSophia Robb. Une histoire de cinéma à voir en VO sous-titrée.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "20:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "16:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-18",
+            "time": "18:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "14:45",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/i-play-rocky-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de I Play Rocky, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Les Cœurs affamés",
+      "film_title": "Les Cœurs affamés",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Une inconnue en robe de mariée entre sur le court pendant une partie de tennis, échange quelques balles avec Matteo puis disparaît. Il n’arrive plus à l’oublier. Nanni Moretti part de cette rencontre étrange pour une comédie romantique avec Louis Garrel et Jasmine Trinca.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-les-curs-affames-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-les-curs-affames-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "16:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "14:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "18:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "21:30",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "16:45",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/les-curs-affames-programme.webp",
+      "film": {
+        "title": "Les Cœurs affamés",
+        "duration": "1 h 43",
+        "description": "Une inconnue en robe de mariée entre sur le court pendant une partie de tennis, échange quelques balles avec Matteo puis disparaît. Il n’arrive plus à l’oublier. Nanni Moretti part de cette rencontre étrange pour une comédie romantique avec Louis Garrel et Jasmine Trinca.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "16:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "14:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "18:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-18",
+            "time": "21:30",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "16:45",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/les-curs-affames-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de Les Cœurs affamés, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Les Filles d’Abraham",
+      "film_title": "Les Filles d’Abraham",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Myriam et Eva se retrouvent pendant les vacances après plusieurs années de séparation. L’une vient d’une famille musulmane, l’autre d’une famille juive. À Marseille, elles essaient de vivre leur jeunesse à leur façon, au-delà des cadres que leur entourage leur propose.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-les-filles-dabraham-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-les-filles-dabraham-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "21:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "14:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "16:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "17:15",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/les-filles-dabraham-programme.webp",
+      "film": {
+        "title": "Les Filles d’Abraham",
+        "duration": "1 h 33",
+        "description": "Myriam et Eva se retrouvent pendant les vacances après plusieurs années de séparation. L’une vient d’une famille musulmane, l’autre d’une famille juive. À Marseille, elles essaient de vivre leur jeunesse à leur façon, au-delà des cadres que leur entourage leur propose.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "21:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-18",
+            "time": "14:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-18",
+            "time": "16:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "17:15",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/les-filles-dabraham-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de Les Filles d’Abraham, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Les Jours d’après",
+      "film_title": "Les Jours d’après",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Louise revient vider sa maison d’enfance. Il y a les pièces à ranger, les amis à revoir, les enfants et le mari qui passent. Au milieu de ce remue-ménage, cette femme d’une cinquantaine d’années retrouve peu à peu l’envie de prendre un nouveau départ.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-les-jours-dapres-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-les-jours-dapres-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "19:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "15:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "17:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "21:00",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "17:15",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "14:45",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "21:00",
+          "version": "Version non précisée dans le programme"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/les-jours-dapres-programme.webp",
+      "film": {
+        "title": "Les Jours d’après",
+        "duration": "1 h 30",
+        "description": "Louise revient vider sa maison d’enfance. Il y a les pièces à ranger, les amis à revoir, les enfants et le mari qui passent. Au milieu de ce remue-ménage, cette femme d’une cinquantaine d’années retrouve peu à peu l’envie de prendre un nouveau départ.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "19:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "15:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "17:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "21:00",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "17:15",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "14:45",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "21:00",
+            "version": "Version non précisée dans le programme"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/les-jours-dapres-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de Les Jours d’après, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — The Last Pickpocket in New York",
+      "film_title": "The Last Pickpocket in New York",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Harry vit de ses talents de pickpocket à New York. Une clef USB volée à la mauvaise personne suffit à retourner sa vie : une organisation criminelle se met à sa poursuite. John Turturro, Steve Buscemi et Giancarlo Esposito sont à l’affiche de ce thriller.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-the-last-pickpocket-in-new-york-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-the-last-pickpocket-in-new-york-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "18:45",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "21:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "15:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "19:15",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "17:00",
+          "version": "VO sous-titrée"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "19:00",
+          "version": "VO sous-titrée"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/the-last-pickpocket-in-new-york-programme.webp",
+      "film": {
+        "title": "The Last Pickpocket in New York",
+        "duration": "1 h 29",
+        "description": "Harry vit de ses talents de pickpocket à New York. Une clef USB volée à la mauvaise personne suffit à retourner sa vie : une organisation criminelle se met à sa poursuite. John Turturro, Steve Buscemi et Giancarlo Esposito sont à l’affiche de ce thriller.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "18:45",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-16",
+            "time": "21:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "15:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "19:15",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-18",
+            "time": "17:00",
+            "version": "VO sous-titrée"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "19:00",
+            "version": "VO sous-titrée"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/the-last-pickpocket-in-new-york-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de The Last Pickpocket in New York, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Wildwood : la prophétie de la forêt",
+      "film_title": "Wildwood : la prophétie de la forêt",
+      "kind": "cinema",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-19",
+      "date_label": "Séances datées du 13 janvier 2027 au 19 janvier 2027 — voir les horaires",
+      "summary": "Le petit frère de Prue a disparu dans une forêt interdite. Elle part le chercher parmi des créatures enchantées, avec des alliés à trouver et des adversaires à éviter. Travis Knight signe cette aventure annoncée à partir de 10 ans ; attention à sa durée si tu prévois une sortie en famille.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-wildwood-la-prophetie-de-la-foret-2027-01-13/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-wildwood-la-prophetie-de-la-foret-2027-01-13/",
+      "sessions": [
+        {
+          "date": "2027-01-13",
+          "time": "14:30",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "18:45",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "16:45",
+          "version": "Version non précisée dans le programme"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "20:45",
+          "version": "Version non précisée dans le programme"
+        }
+      ],
+      "poster": "https://agenda.vivreanyons.fr/assets/cinema/wildwood-la-prophetie-de-la-foret-programme.webp",
+      "film": {
+        "title": "Wildwood : la prophétie de la forêt",
+        "duration": "2 h 11",
+        "description": "Le petit frère de Prue a disparu dans une forêt interdite. Elle part le chercher parmi des créatures enchantées, avec des alliés à trouver et des adversaires à éviter. Travis Knight signe cette aventure annoncée à partir de 10 ans ; attention à sa durée si tu prévois une sortie en famille.",
+        "sessions": [
+          {
+            "date": "2027-01-13",
+            "time": "14:30",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-15",
+            "time": "18:45",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-17",
+            "time": "16:45",
+            "version": "Version non précisée dans le programme"
+          },
+          {
+            "date": "2027-01-19",
+            "time": "20:45",
+            "version": "Version non précisée dans le programme"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "age": "À partir de 10 ans.",
+        "poster": "https://agenda.vivreanyons.fr/assets/cinema/wildwood-la-prophetie-de-la-foret-programme.webp",
+        "poster_credit": "Affiche extraite du programme fourni par le cinéma.",
+        "poster_alt": "Affiche de Wildwood : la prophétie de la forêt, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
       "title": "Réunion pour la mise en place du Conseil Municipal des Jeunes",
       "start_date": "2027-01-13",
       "end_date": "2027-01-13",
@@ -10225,6 +12310,118 @@
       "start_time": "17:00",
       "end_time": "18:15",
       "date_label": "Dimanche 17 janvier 2027 à 17 h ; créneau municipal jusqu’à 18 h 15."
+    },
+    {
+      "title": "Cinéma — Fais-moi un signe",
+      "film_title": "Fais-moi un signe",
+      "kind": "cinema",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "date_label": "Séances datées du 18 janvier 2027 au 18 janvier 2027 — voir les horaires",
+      "summary": "Dai a grandi avec des parents sourds. Enfant, cette vie lui semblait toute simple ; en grandissant, il découvre le regard des autres et les difficultés que sa famille rencontre. Le film de Mipo O clôt la soirée Japon, après le repas partagé au cinéma.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-fais-moi-un-signe-2027-01-18/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-fais-moi-un-signe-2027-01-18/",
+      "sessions": [
+        {
+          "date": "2027-01-18",
+          "time": "21:30",
+          "version": "VO sous-titrée — soirée Japon"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FR5GZ5T/CI9I9DV7.webp",
+      "film": {
+        "title": "Fais-moi un signe",
+        "duration": "1 h 45",
+        "description": "Dai a grandi avec des parents sourds. Enfant, cette vie lui semblait toute simple ; en grandissant, il découvre le regard des autres et les difficultés que sa famille rencontre. Le film de Mipo O clôt la soirée Japon, après le repas partagé au cinéma.",
+        "sessions": [
+          {
+            "date": "2027-01-18",
+            "time": "21:30",
+            "version": "VO sous-titrée — soirée Japon"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "special_note": "Le lundi 18 janvier, soirée 100 % Japon : Les Souvenirs à 19 h, repas à 20 h 30 préparé par Sucre et Sel par Julie, puis Fais-moi un signe à 21 h 30. Tarif unique de 20 € pour toute la soirée. Réservation indispensable au cinéma avant le dimanche 17 janvier à 21 h.",
+        "price_note": "20 € pour les deux films et le repas de la soirée Japon. Réservation obligatoire avant le 17 janvier à 21 h.",
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FR5GZ5T/CI9I9DV7.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Fais-moi un signe, programmé au cinéma L’Arlequin à Nyons."
+      }
+    },
+    {
+      "title": "Cinéma — Les Souvenirs",
+      "film_title": "Les Souvenirs",
+      "kind": "cinema",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "date_label": "Séances datées du 18 janvier 2027 au 18 janvier 2027 — voir les horaires",
+      "summary": "Yuta quitte Tokyo pour aider son beau-père dans son studio photo, à Kyushu. Il filme les petites choses du quotidien et les envoie à sa femme et à sa fille. Cette avant-première ouvre la soirée Japon du 18 janvier, avant le repas et le second film.",
+      "categories": [
+        "Cinéma",
+        "Culture"
+      ],
+      "url": "https://agenda.vivreanyons.fr/evenements/cinema-les-souvenirs-2027-01-18/",
+      "page_url": "https://agenda.vivreanyons.fr/evenements/cinema-les-souvenirs-2027-01-18/",
+      "sessions": [
+        {
+          "date": "2027-01-18",
+          "time": "19:00",
+          "version": "VO sous-titrée — avant-première, soirée Japon"
+        }
+      ],
+      "poster": "https://images.monnaie-services.com/movie_poster/600/FR2UN7P/1TVSDPIA.webp",
+      "film": {
+        "title": "Les Souvenirs",
+        "duration": "1 h 37",
+        "description": "Yuta quitte Tokyo pour aider son beau-père dans son studio photo, à Kyushu. Il filme les petites choses du quotidien et les envoie à sa femme et à sa fille. Cette avant-première ouvre la soirée Japon du 18 janvier, avant le repas et le second film.",
+        "sessions": [
+          {
+            "date": "2027-01-18",
+            "time": "19:00",
+            "version": "VO sous-titrée — avant-première, soirée Japon"
+          }
+        ],
+        "programme": {
+          "source": "https://www.cinema-arlequin.fr/",
+          "source_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "local_pdf": "https://agenda.vivreanyons.fr/assets/documents/programme-arlequin-nyons-23-decembre-2026-19-janvier-2027.pdf",
+          "period_start": "2026-12-23",
+          "period_end": "2027-01-19",
+          "next_check_date": "2027-01-20",
+          "verified_on": "2026-12-18",
+          "closure_periods": [
+            {
+              "start": "2027-01-06",
+              "end": "2027-01-12",
+              "label": "Fermeture annuelle du 6 au 12 janvier inclus, à Nyons et à Vaison."
+            }
+          ]
+        },
+        "special_note": "Le lundi 18 janvier, soirée 100 % Japon : Les Souvenirs à 19 h, repas à 20 h 30 préparé par Sucre et Sel par Julie, puis Fais-moi un signe à 21 h 30. Tarif unique de 20 € pour toute la soirée. Réservation indispensable au cinéma avant le dimanche 17 janvier à 21 h.",
+        "price_note": "20 € pour les deux films et le repas de la soirée Japon. Réservation obligatoire avant le 17 janvier à 21 h.",
+        "poster": "https://images.monnaie-services.com/movie_poster/600/FR2UN7P/1TVSDPIA.webp",
+        "poster_credit": "Affiche promotionnelle du film, publiée par le cinéma et sa billetterie.",
+        "poster_alt": "Affiche de Les Souvenirs, programmé au cinéma L’Arlequin à Nyons."
+      }
     },
     {
       "title": "Conférence de l’UNTL : « Les marchands ruraux dans le Dauphiné au XVIIIe siècle »",

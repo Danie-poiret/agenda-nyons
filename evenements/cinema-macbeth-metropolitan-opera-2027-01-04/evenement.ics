@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VivreAnyons//Cinema Nyons//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:macbeth-metropolitan-opera-2027-01-04-1330@agenda.vivreanyons.fr
+DTSTAMP:20261218T120836Z
+DTSTART:20270104T123000Z
+SUMMARY:Macbeth — Metropolitan Opera — Rediffusion d’opéra
+LOCATION:28 place de la Libération\, 26110 Nyons
+DESCRIPTION:L’opéra arrive sur grand écran le lundi 4 janvier à 13 h
+  30. L’Arlequin propose une rediffusion de Macbeth du Metropolitan Ope
+ ra de New York. C’est une séance à part dans le programme\, avec sa 
+ propre grille de tarifs.\nhttps://agenda.vivreanyons.fr/evenements/cinem
+ a-macbeth-metropolitan-opera-2027-01-04/
+URL:https://agenda.vivreanyons.fr/evenements/cinema-macbeth-metropolitan-
+ opera-2027-01-04/
+END:VEVENT
+END:VCALENDAR

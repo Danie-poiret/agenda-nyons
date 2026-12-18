@@ -23,6 +23,11 @@ def alternate_path(e):
 def fmt(raw):
     d=date.fromisoformat(raw);return f'{d.day} {MONTHS[d.month]} {d.year}'
 def load_programme():return json.loads((ROOT/'cinema-programme.json').read_text(encoding='utf-8'))
+
+def closure_notice(config):
+    periods=config.get('closure_periods',[])
+    if not periods:return ''
+    return '<p class="archive">'+html.escape(' '.join(p['label'] for p in periods))+'</p>'
 def film_event(f):
     dates=sorted({s['date'] for s in f['sessions']})
     title=f.get('event_title') or 'Cinéma — '+f['title']
@@ -84,6 +89,7 @@ def render_film(e,config,today=None):
     price=f.get('price_note') or (f"{f['price']:.2f} € la place pour tous.".replace('.',',') if 'price' in f else 'Plein tarif : 8 € ; réduit sur justificatif : 7,50 € ; enfant de moins de 14 ans : 6 €. Dix entrées : 56 €, valables un an et aussi à Vaison. Supplément 3D : 1 €.')
     body='<header class="hero"><span>🎬 CINÉMA À NYONS</span><h1>'+esc(f['title'])+' : séances à Nyons</h1><p>Au cinéma L’Arlequin · programme du '+esc(fmt(config['period_start']))+' au '+esc(fmt(config['period_end']))+'</p></header>'
     if e['end_date']<today.isoformat():body+='<p class="archive">Ce programme est terminé. Consulte les nouveaux films dans la rubrique cinéma.</p>'
+    body+=closure_notice(config)
     body+='<div class="film-layout"><figure class="poster"><img src="'+esc(f['poster'],quote=True)+'" alt="'+esc(f['poster_alt'],quote=True)+'" width="320" decoding="async" fetchpriority="high"><figcaption>'+esc(f.get('poster_credit') or 'Affiche de '+f['title']+'. Un coup d’œil, puis choisis ta séance.')+'</figcaption></figure><div><section class="section"><h2>Le petit mot de Papy</h2><p>'+esc(f['description'])+'</p>'
     if f.get('age'):body+='<p><strong>'+esc(f['age'])+'</strong></p>'
     if f.get('duration'):body+='<p>Durée annoncée : '+esc(f['duration'])+'.</p>'
@@ -119,6 +125,7 @@ def generate_cinema_pages(today=None,film_titles=None):
             (alias_folder/'index.html').write_text(redirect,encoding='utf-8')
     active=sorted([e for e in events if e['end_date']>=today.isoformat()],key=lambda e:(next(s['date']+'T'+s['time'] for s in e['sessions'] if s['date']>=today.isoformat()),e['title']))
     body='<header class="hero"><h1>Cinéma à Nyons : films et horaires de L’Arlequin</h1><p>Un film, une fiche, toutes ses séances. Choisis ton affiche, puis regarde les dates et la version avant de partir.</p></header><section class="section" style="margin-top:22px"><h2>Le nouveau programme</h2><p>Du '+fmt(cfg['period_start'])+' au '+fmt(cfg['period_end'])+'. Les dernières séances encore à venir du programme précédent restent également affichées. Les films dont la dernière séance est passée quittent cette sélection.</p><p><a href="'+html.escape(cfg['source_pdf'],quote=True)+'">Télécharger le programme officiel en PDF</a> · Vérifié le '+fmt(cfg['verified_on'])+'.</p></section><section class="cards">'+cards(active,today)+'</section>'
+    body=body.replace('<section class="cards">',closure_notice(cfg)+'<section class="cards">',1)
     if not active:body+='<p class="archive">Le programme précédent est terminé. Consulte le site officiel de L’Arlequin en attendant la prochaine mise à jour.</p>'
     body+='<p class="source"><a href="https://www.cinema-arlequin.fr/">Programme officiel de L’Arlequin</a> · <a href="https://www.vivreanyons.fr/infos-pratiques-nyons/cinema-nyons/">Adresse et tarifs du cinéma de Nyons</a></p>'
     folder=ROOT/'cinema';folder.mkdir(exist_ok=True)
@@ -128,6 +135,7 @@ def generate_cinema_pages(today=None,film_titles=None):
         source=home.read_text(encoding='utf-8')
         upcoming=[e for e in active if e['start_date']>=cfg['period_start']]
         block='<!-- CINEMA_FILMS_START --><section class="box"><h2>🎬 Les prochains films à Nyons</h2><p>Le nouveau programme du '+fmt(cfg['period_start'])+' au '+fmt(cfg['period_end'])+' est disponible. Ouvre une fiche pour retrouver ses séances et ses versions.</p><div class="cinema-home-cards" data-cinema-from="'+cfg['period_start']+'">'+cards(upcoming[:6],today)+'</div><p><a class="btn" href="/cinema/">Voir tous les films, les dernières séances du programme précédent et les horaires →</a></p></section><!-- CINEMA_FILMS_END -->'
+        block=block.replace('<div class="cinema-home-cards"',closure_notice(cfg)+'<div class="cinema-home-cards"',1)
         if '<!-- CINEMA_FILMS_START -->' in source:source=re.sub(r'<!-- CINEMA_FILMS_START -->.*?<!-- CINEMA_FILMS_END -->',lambda _:block,source,flags=re.S)
         else:source=source.replace('<section class="box local">',block+'<section class="box local">',1)
         if '.cinema-home-cards{' not in source:source=source.replace('</style>','.cinema-home-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.cinema-home-cards .film-card{display:block;padding:14px;background:#fff;border:1px solid #ddd;border-radius:14px;text-decoration:none}.cinema-home-cards img{width:120px;max-width:100%;height:170px;object-fit:contain;display:block;margin:auto}.cinema-home-cards h2{font-size:19px}.cinema-home-cards p{font-size:14px}@media(max-width:700px){.cinema-home-cards{grid-template-columns:1fr}}</style>',1)
