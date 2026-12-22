@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paule-reemploie-sinvente-avec-vous-2027-01-11-20270111@agenda.vivreanyo
+ ns.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270111T180000
+DTEND;TZID=Europe/Paris:20270111T200000
+SUMMARY:Paule réemploie s’invente avec vous !
+LOCATION:Le Sophora — 11 rue Gambetta - Nyons
+DESCRIPTION:Que devient la matériauthèque\, et comment faire vivre le fut
+ ur atelier bois ? Paule réemploie ouvre la discussion le 11 janvier au So
+ phora\, autour d’un repas partagé.\nLundi 11 janvier 2027 de 18h00 à 2
+ 0h00
+URL:https://agenda.vivreanyons.fr/evenements/paule-reemploie-sinvente-avec-
+ vous-2027-01-11/
+END:VEVENT
+END:VCALENDAR

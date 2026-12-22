@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-creatif-maquillage-huile-dolive-2027-03-20-20270320@agenda.vivr
+ eanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270320T100000
+DTEND;TZID=Europe/Paris:20270320T110000
+SUMMARY:Atelier Créatif – Maquillage & huile d’olive
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Trois sticks de maquillage à préparer avant le Corso : c’es
+ t la proposition du 20 mars à la Maison des Huiles et Olives de France. L
+ a séance du matin dure une heure.\nSamedi 20 mars 2027 de 10h00 à 11h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-creatif-maquillage-hui
+ le-dolive-2027-03-20/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-culinaire-galette-des-rois-2027-01-09-20270109@agenda.vivreanyo
+ ns.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270109T140000
+DTEND;TZID=Europe/Paris:20270109T163000
+SUMMARY:Atelier Culinaire – Galette des Rois
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Une galette préparée de bout en bout\, avec Muriel : voilà l
+ e programme du 9 janvier à la Maison des Huiles et Olives de France. L’
+ huile d’olive entre aussi dans la recette.\nSamedi 9 janvier 2027 de 14h
+ 00 à 16h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-galette-des-
+ rois-2027-01-09/
+END:VEVENT
+END:VCALENDAR

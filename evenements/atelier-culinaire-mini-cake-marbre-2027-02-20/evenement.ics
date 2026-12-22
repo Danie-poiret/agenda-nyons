@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-culinaire-mini-cake-marbre-2027-02-20-20270220@agenda.vivreanyo
+ ns.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270220T140000
+DTEND;TZID=Europe/Paris:20270220T163000
+SUMMARY:Atelier Culinaire – Mini Cake Marbré
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Vanille et chocolat se partagent la pâte de ces petits cakes. 
+ À la Maison des Huiles et Olives de France\, Muriel propose de les réali
+ ser avec de l’huile d’olive à la place du beurre.\nSamedi 20 février
+  2027 de 14h00 à 16h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-mini-cake-ma
+ rbre-2027-02-20/
+END:VEVENT
+END:VCALENDAR

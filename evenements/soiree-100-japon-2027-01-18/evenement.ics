@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:soiree-100-japon-2027-01-18-20270118@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270118T190000
+DTEND;TZID=Europe/Paris:20270118T231500
+SUMMARY:Soirée 100% Japon
+LOCATION:Cinéma Arlequin — 28 Place de la Libération - 26110 NYONS
+DESCRIPTION:Le 18 janvier\, L’Arlequin consacre la soirée au cinéma jap
+ onais. Deux films entourent un repas préparé par Sucre et sel par Julie.
+  La formule complète coûte 20 €.\nLundi 18 janvier 2027 de 19h00 à en
+ viron 23h15
+URL:https://agenda.vivreanyons.fr/evenements/soiree-100-japon-2027-01-18/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-culinaire-gressins-tapenades-et-tartinables-2027-02-25-20270225
+ @agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270225T140000
+DTEND;TZID=Europe/Paris:20270225T160000
+SUMMARY:Atelier Culinaire – Gressins\, Tapenades et tartinables
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Des gressins à façonner\, des tapenades à préparer et des h
+ uiles à goûter : Muriel consacre cet atelier aux recettes de l’apérit
+ if\, à la Maison des Huiles et Olives de France.\nJeudi 25 février 2027 
+ de 14h00 à 16h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-gressins-tap
+ enades-et-tartinables-2027-02-25/
+END:VEVENT
+END:VCALENDAR

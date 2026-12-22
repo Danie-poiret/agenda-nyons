@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:loto-de-lusbn-2027-01-24@agenda.vivreanyons.fr
+DTSTAMP:20261222T052711Z
+DTSTART;TZID=Europe/Paris:20270124T140000
+DTEND;TZID=Europe/Paris:20270124T180000
+SUMMARY:Loto de l’USBN
+DESCRIPTION:Au Centre régional de boule sportive & pétanque de Nyons\, 125 rue Félix-Maurent\, ZAC des Laurons II à 14h.\nhttps://agenda.vivreanyons.fr/evenements/loto-de-lusbn-2027-01-24/
+LOCATION:Centre régional de boule sportive & pétanque de Nyons — 125 rue Félix-Maurent\, ZAC des Laurons II - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/loto-de-lusbn-2027-01-24/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-cosmetique-lhuile-dolive-pour-vos-cheveux-2027-03-06-20270306@a
+ genda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270306T140000
+DTEND;TZID=Europe/Paris:20270306T153000
+SUMMARY:Atelier Cosmétique – L’huile d’olive pour vos cheveux
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Le 6 mars\, la Maison des Huiles et Olives de France propose de
+  fabriquer trois préparations pour les cheveux. L’huile d’olive entre
+  dans chacune des recettes.\nSamedi 6 mars 2027 de 14h00 à 15h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-cosmetique-lhuile-doli
+ ve-pour-vos-cheveux-2027-03-06/
+END:VEVENT
+END:VCALENDAR

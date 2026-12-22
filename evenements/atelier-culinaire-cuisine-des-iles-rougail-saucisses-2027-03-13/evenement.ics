@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-culinaire-cuisine-des-iles-rougail-saucisses-2027-03-13-2027031
+ 3@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270313T140000
+DTEND;TZID=Europe/Paris:20270313T163000
+SUMMARY:Atelier Culinaire – Cuisine des îles : Rougail Saucisses
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Le 13 mars\, Muriel met le rougail saucisses au programme de so
+ n atelier à Nyons. La recette associe une sauce épicée\, du riz créole
+  et un condiment au citron confit.\nSamedi 13 mars 2027 de 14h00 à 16h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-cuisine-des-
+ iles-rougail-saucisses-2027-03-13/
+END:VEVENT
+END:VCALENDAR

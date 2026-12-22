@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stage-de-self-defense-feminine-2027-03-07-20270307@agenda.vivreanyons.f
+ r
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270307T140000
+DTEND;TZID=Europe/Paris:20270307T170000
+SUMMARY:Stage de self-défense féminine
+LOCATION:L'Ile Verte — 1 avenue Frédéric Mistral - 26110 NYONS
+DESCRIPTION:Le 7 mars\, l’association Krav Maga Global – Baronnies prop
+ ose trois heures de self-défense pour les femmes. Le stage se déroule au
+  dojo de l’Île Verte et accueille les participantes dès 14 ans.\nDiman
+ che 07 mars 2027 de 14h00 à 17h00
+URL:https://agenda.vivreanyons.fr/evenements/stage-de-self-defense-feminine
+ -2027-03-07/
+END:VEVENT
+END:VCALENDAR

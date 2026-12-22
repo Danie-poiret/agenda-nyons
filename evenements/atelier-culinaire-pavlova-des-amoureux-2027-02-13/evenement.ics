@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-culinaire-pavlova-des-amoureux-2027-02-13-20270213@agenda.vivre
+ anyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270213T140000
+DTEND;TZID=Europe/Paris:20270213T163000
+SUMMARY:Atelier Culinaire – Pavlova des Amoureux
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Une meringue en forme de cœur\, du chocolat noir et une crème
+  vanillée : Muriel propose de préparer une pavlova le 13 février à Nyo
+ ns. Tu peux venir seul ou à deux.\nSamedi 13 février 2027 de 14h00 à 16
+ h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-pavlova-des-
+ amoureux-2027-02-13/
+END:VEVENT
+END:VCALENDAR

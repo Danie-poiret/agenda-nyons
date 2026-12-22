@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-cosmetique-soin-corps-dhiver-2027-01-16-20270116@agenda.vivrean
+ yons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270116T140000
+DTEND;TZID=Europe/Paris:20270116T153000
+SUMMARY:Atelier Cosmétique – Soin corps d’hiver
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Une crème fouettée pour le corps et un baume pour les lèvres
+  : le 16 janvier\, tu peux apprendre à préparer ces deux produits à la 
+ Maison des Huiles et Olives de France.\nSamedi 16 janvier 2027 de 14h00 à
+  15h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-cosmetique-soin-corps-
+ dhiver-2027-01-16/
+END:VEVENT
+END:VCALENDAR

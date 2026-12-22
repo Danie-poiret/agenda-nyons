@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-17",
-  "temperature": 14.0,
-  "observation": "12 h 00",
+  "date": "2026-12-22",
+  "temperature": 6.0,
+  "observation": "06 h 00",
   "isForecast": true,
-  "min": 11.0,
-  "max": 14.0,
-  "rain": 0.3,
-  "wind": 22.0,
+  "min": 4.0,
+  "max": 9.0,
+  "rain": 2.6,
+  "wind": 10.0,
   "windMax": 24.0,
-  "description": "Couvert",
-  "fetched_at": "2026-12-17T11:23:24.284750+01:00"
+  "description": "Pluie légère",
+  "fetched_at": "2026-12-22T06:27:14.355399+01:00"
 }

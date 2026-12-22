@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-culinaire-st-jacques-sur-gousse-de-vanille-et-cremeux-depeautre
+ -2027-01-23-20270123@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270123T140000
+DTEND;TZID=Europe/Paris:20270123T163000
+SUMMARY:Atelier Culinaire – St Jacques sur Gousse de Vanille et Crémeux 
+ d’Epeautre
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Le 23 janvier\, Muriel propose de travailler les Saint-Jacques 
+ et l’épeautre à la Maison des Huiles et Olives de France. La vanille s
+ ert aussi de support aux brochettes.\nSamedi 23 janvier 2027 de 14h00 à 1
+ 6h30
+URL:https://agenda.vivreanyons.fr/evenements/atelier-culinaire-st-jacques-s
+ ur-gousse-de-vanille-et-cremeux-depeautre-2027-01-23/
+END:VEVENT
+END:VCALENDAR

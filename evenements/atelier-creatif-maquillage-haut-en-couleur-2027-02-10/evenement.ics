@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-creatif-maquillage-haut-en-couleur-2027-02-10-20270210@agenda.v
+ ivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270210T100000
+DTEND;TZID=Europe/Paris:20270210T110000
+SUMMARY:Atelier Créatif – Maquillage haut en couleur
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Le Carnaval se prépare aussi à l’atelier : le 10 février\,
+  la Maison des Huiles et Olives de France propose de fabriquer trois stick
+ s de maquillage à base d’huile d’olive.\nMercredi 10 février 2027 de
+  10h00 à 11h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-creatif-maquillage-hau
+ t-en-couleur-2027-02-10/
+END:VEVENT
+END:VCALENDAR

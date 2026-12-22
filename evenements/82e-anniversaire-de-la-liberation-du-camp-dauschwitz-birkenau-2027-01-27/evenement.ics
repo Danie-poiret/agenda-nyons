@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82e-anniversaire-de-la-liberation-du-camp-dauschwitz-birkenau-2027-01-2
+ 7-20270127@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270127T103000
+DTEND;TZID=Europe/Paris:20270127T120000
+SUMMARY:82e Anniversaire de la Libération du camp d’Auschwitz-Birkenau
+LOCATION:Square des Récollets — Promenade de la Digue\, 26110 Nyons
+DESCRIPTION:Le 27 janvier 2027\, Nyons commémore les 82 ans de la libérat
+ ion d’Auschwitz-Birkenau. La cérémonie commence au square des Récolle
+ ts\, sur la promenade de la Digue.\nMercredi 27 janvier 2027 de 10h30 à 1
+ 2h00
+URL:https://agenda.vivreanyons.fr/evenements/82e-anniversaire-de-la-liberat
+ ion-du-camp-dauschwitz-birkenau-2027-01-27/
+END:VEVENT
+END:VCALENDAR

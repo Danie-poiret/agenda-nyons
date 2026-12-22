@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-creatif-du-noyaux-dolive-au-baton-de-pluie-2027-02-24-20270224@
+ agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270224T140000
+DTEND;TZID=Europe/Paris:20270224T150000
+SUMMARY:Atelier Créatif – Du noyaux d’olive au bâton de pluie
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Les noyaux d’olive peuvent aussi devenir un instrument. Le 24
+  février\, la Maison des Huiles et Olives de France propose aux enfants d
+ e fabriquer un bâton de pluie avec un adulte.\nMercredi 24 février 2027 
+ de 14h00 à 15h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-creatif-du-noyaux-doli
+ ve-au-baton-de-pluie-2027-02-24/
+END:VEVENT
+END:VCALENDAR

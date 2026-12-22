@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-creatif-pate-a-modeler-a-lhuile-dolive-2027-02-17-20270217@agen
+ da.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270217T140000
+DTEND;TZID=Europe/Paris:20270217T150000
+SUMMARY:Atelier Créatif – Pâte à modeler à l’huile d’olive
+LOCATION:Maison des Huiles et Olives de France — 40 place de la Libérati
+ on\, 26110 Nyons
+DESCRIPTION:Et si l’huile d’olive quittait un instant la cuisine ? Le 1
+ 7 février\, un atelier à Nyons l’utilise pour préparer de la pâte à
+  modeler en trois couleurs.\nMercredi 17 février 2027 de 14h00 à 15h00
+URL:https://agenda.vivreanyons.fr/evenements/atelier-creatif-pate-a-modeler
+ -a-lhuile-dolive-2027-02-17/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-dansant-pour-seniors-2027-01-15@agenda.vivreanyons.fr
+DTSTAMP:20261222T052711Z
+DTSTART;TZID=Europe/Paris:20270115T150000
+DTEND;TZID=Europe/Paris:20270115T173000
+SUMMARY:Thé dansant pour Seniors
+DESCRIPTION:Organisé par le CCAS de Nyons.\nhttps://agenda.vivreanyons.fr/evenements/the-dansant-pour-seniors-2027-01-15/
+LOCATION:Maison de Pays — 128 Promenade de la Digue - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/the-dansant-pour-seniors-2027-01-15/
+END:VEVENT
+END:VCALENDAR

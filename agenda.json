@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-18T12:08:35.748190+00:00",
-  "count": 201,
+  "updated_at": "2026-12-22T05:26:48.146552+00:00",
+  "count": 212,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -9604,230 +9604,6 @@
       }
     },
     {
-      "title": "Conseil municipal",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "summary": "Le conseil municipal de Nyons se réunit le jeudi 17 décembre à l’Hôtel de Ville. La séance, annoncée de 18 h 30 à 20 h, est accessible au public.",
-      "categories": [
-        "Administratif"
-      ],
-      "url": "https://www.nyons.com/agenda/conseil-municipal/",
-      "practical": {
-        "date_time": "Jeudi 17 décembre 2026 de 18h30 à 20h00",
-        "location_name": "Hôtel de ville",
-        "address": "Nyons",
-        "phone": "04 75 26 50 06",
-        "email": "a.schneider@nyons.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/conseil-municipal-2026-12-17/",
-      "start_time": "18:30",
-      "end_time": "20:00",
-      "date_label": "Jeudi 17 décembre 2026 de 18h30 à 20h00"
-    },
-    {
-      "title": "Peter Pan ou l’Enfant Jamais",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "summary": "D’après «Peter Pan» de James Matthew Barrie, par le TRAC de Beaumes de Venise, dans le cadre de «Nyons en Fêtes».",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/peter-pan-ou-lenfant-jamais/",
-      "practical": {
-        "date_time": "Vendredi 18 décembre 2026 de 20h00 à 22h00",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "04 75 26 50 10",
-        "email": "l.flouret@nyons.com",
-        "website": "https://www.le-trac.org/event-details/peter-pan-ou-lenfant-jamais-11"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/peter-pan-ou-lenfant-jamais-2026-12-18/",
-      "start_time": "20:00",
-      "end_time": "22:00",
-      "date_label": "Vendredi 18 décembre 2026 de 20h00 à 22h00"
-    },
-    {
-      "title": "Après-midi de Noël",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "summary": "Le samedi 19 décembre, la Municipalité et le Comité des Fêtes consacrent l’après-midi aux animations de Noël sur la place du Dr Bourdongle.",
-      "categories": [
-        "Enfance / Jeunesse",
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/apres-midi-de-noel/",
-      "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 14h30 à 17h30",
-        "location_name": "",
-        "address": "Place du Dr Bourdongle - 26110 NYONS",
-        "phone": "",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/apres-midi-de-noel-2026-12-19/",
-      "start_time": "14:30",
-      "end_time": "17:30",
-      "date_label": "Samedi 19 décembre 2026 de 14h30 à 17h30"
-    },
-    {
-      "title": "Fête de l’Olive Piquée 2026",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "summary": "La Tanche est au cœur de la Fête de l’Olive piquée du samedi 19 décembre. Le programme se partage entre la place de la Libération Sud et la Maison des Huiles d’olive et Olives de France.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/fete-de-lolive-piquee-2026/",
-      "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 09h00 à 17h30",
-        "location_name": "",
-        "address": "Place de la Libération Sud et Maison des Huiles d’olive & Olives de France - 26110 NYONS",
-        "phone": "04 75 26 90 90",
-        "email": "",
-        "website": "https://maisondeshuilesetolives.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/fete-de-lolive-piquee-2026-2026-12-19/",
-      "start_time": "09:00",
-      "end_time": "17:30",
-      "date_label": "Samedi 19 décembre 2026 de 09h00 à 17h30"
-    },
-    {
-      "title": "Les Arcades fêtent Noël",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "summary": "Les Arcades fêtent Noël le samedi 19 décembre devant la librairie Pinet, sur la place du Dr Bourdongle.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/les-arcades-fetent-noel/",
-      "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 10 h à 17 h (programme détaillé).",
-        "location_name": "",
-        "address": "Devant la librairie Pinet, place du Dr Bourdongle - 26110 NYONS",
-        "phone": "0475264126",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/les-arcades-fetent-noel-2026-12-19/",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "date_label": "Samedi 19 décembre 2026 de 10 h à 17 h (programme détaillé)."
-    },
-    {
-      "title": "Sortie hebdomadaire du Ski Club Nyonsais",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "summary": "Inscriptions et renseignements sur le site skiclubnyonsais.fr",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/sortie-hebdomadaire-du-ski-club-nyonsais-2/",
-      "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 07h00 à 19h00",
-        "location_name": "",
-        "address": "Place Olivier de Serres (Coopérative du Nyonsais) - 26110 NYONS",
-        "phone": "0681661833",
-        "email": "",
-        "website": "https://skiclubnyonsais.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2026-12-19/",
-      "start_time": "07:00",
-      "end_time": "19:00",
-      "date_label": "Samedi 19 décembre 2026 de 07h00 à 19h00"
-    },
-    {
-      "title": "Toupetituli",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "summary": "Des histoires racontées par les bibliothécaires pour les tout-petits.",
-      "categories": [
-        "Enfance / Jeunesse",
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/toupetituli-3/",
-      "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 11h00 à 12h00",
-        "location_name": "Médiathèque",
-        "address": "9 rue Albin Vilhet, à Nyons",
-        "phone": "04 75 26 48 26",
-        "email": "mddp-nyons@ladrome.fr",
-        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/toupetituli-2026-12-19/",
-      "start_time": "11:00",
-      "end_time": "12:00",
-      "date_label": "Samedi 19 décembre 2026 de 11h00 à 12h00"
-    },
-    {
-      "title": "Vente de clémentines bio",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "summary": "Les clémentines de la région de Nulès accompagnent la Fête de l’Olive piquée le samedi 19 décembre, sur la place de la Libération Sud.",
-      "categories": [
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/vente-de-clementines-bio/",
-      "practical": {
-        "date_time": "Samedi 19 décembre 2026 de 09h30 à 16h00",
-        "location_name": "",
-        "address": "Place de la Libération Sud - 26110 NYONS",
-        "phone": "0663192728",
-        "email": "nyonsnules@gmail.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/vente-de-clementines-bio-2026-12-19/",
-      "start_time": "09:30",
-      "end_time": "16:00",
-      "date_label": "Samedi 19 décembre 2026 de 09h30 à 16h00"
-    },
-    {
-      "title": "Concert de Noël au Temple",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "summary": "Le dimanche 20 décembre, le Temple de Nyons réunit des voix et l’orgue pour un concert de Noël. Jean-Paul et Isabelle Finck sont annoncés avec le Chœur des Trois Vallées, à partir de 16 h.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/concert-de-noel-au-temple/",
-      "practical": {
-        "date_time": "Dimanche 20 décembre 2026 de 16h00 à 18h00",
-        "location_name": "Temple",
-        "address": "1 avenue Paul Laurens - 26110 NYONS",
-        "phone": "0686830451",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-de-noel-au-temple-2026-12-20/",
-      "start_time": "16:00",
-      "end_time": "18:00",
-      "date_label": "Dimanche 20 décembre 2026 de 16h00 à 18h00"
-    },
-    {
-      "title": "Journée de Noël du Trait d’Union",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "summary": "Le Trait d’Union installe son rendez-vous de Noël dans le cabanon en bois de la place du Dr Bourdongle. Dimanche 20 décembre 2026, l’association y accueille les visiteurs entre 10 h et 17 h pour soutenir les projets de ses jeunes.",
-      "categories": [
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/journee-de-noel-du-trait-dunion/",
-      "practical": {
-        "date_time": "Dimanche 20 décembre 2026 de 10 h à 17 h.",
-        "location_name": "Cabanon en bois, place du Dr Bourdongle",
-        "address": "Place du Dr Bourdongle - 26110 NYONS",
-        "phone": "0672532577",
-        "email": "remyrambure@orange.fr",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/journee-de-noel-du-trait-dunion-2026-12-20/",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "date_label": "Dimanche 20 décembre 2026 de 10 h à 17 h."
-    },
-    {
       "title": "Ciné-goûter de Noël",
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
@@ -11208,26 +10984,27 @@
       "date_label": "Vendredi 01 janvier 2027 de 17h00 à 18h10"
     },
     {
-      "title": "Atelier de yoga du visage",
-      "start_date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "summary": "Le samedi 2 janvier, Annabel Djila consacre une heure aux mouvements et aux gestes autour de la bouche. Cet atelier de yoga du visage se tient de 10 h 30 à 11 h 30, au collectif Le Papillon, à Nyons.",
+      "title": "Loto de Nyons Pétanque",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "summary": "Au Centre régional de boule sportive & pétanque de Nyons, 125 rue Félix-Maurent, ZAC des Laurons II à 15h30.",
       "categories": [
-        "Solidarité / Santé"
+        "Sport / Loisirs",
+        "Vie associative"
       ],
-      "url": "https://www.nyons.com/agenda/atelier-de-yoga-du-visage-2/",
+      "url": "https://www.nyons.com/agenda/loto-de-nyons-petanque/",
       "practical": {
-        "date_time": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30.",
-        "location_name": "Collectif Le Papillon",
-        "address": "10, avenue Jules-Bernard, 26110 Nyons",
-        "phone": "06 81 80 05 73",
-        "email": "djilanab@yahoo.fr",
-        "website": "https://www.annabeldjila.com/les-ateliers/"
+        "date_time": "Vendredi 01 janvier 2027 de 15h30 à 18h00",
+        "location_name": "Centre régional de boule sportive & pétanque de Nyons",
+        "address": "125 rue Félix-Maurent, ZAC des Laurons II - 26110 NYONS",
+        "phone": "0475264021",
+        "email": "cl26-3007@francepetanque.com",
+        "website": "https://www.nyons-petanque.com/"
       },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027-01-02/",
-      "start_time": "10:30",
-      "end_time": "11:30",
-      "date_label": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30."
+      "page_url": "https://agenda.vivreanyons.fr/evenements/loto-de-nyons-petanque-2027-01-01/",
+      "start_time": "15:30",
+      "end_time": "18:00",
+      "date_label": "Vendredi 01 janvier 2027 de 15h30 à 18h00"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -11453,6 +11230,29 @@
       "date_label": "Du vendredi 08 janvier 2027 de 07h00 au dimanche 10 janvier 2027 à 19h00"
     },
     {
+      "title": "Atelier Culinaire – Galette des Rois",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "summary": "Une galette préparée de bout en bout, avec Muriel : voilà le programme du 9 janvier à la Maison des Huiles et Olives de France. L’huile d’olive entre aussi dans la recette.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-galette-des-rois-2/",
+      "practical": {
+        "date_time": "Samedi 9 janvier 2027 de 14h00 à 16h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-galette-des-rois-2027-01-09/",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "date_label": "Samedi 9 janvier 2027 de 14h00 à 16h30"
+    },
+    {
       "title": "Atelier Yoga du Chant",
       "start_date": "2027-01-09",
       "end_date": "2027-01-09",
@@ -11566,6 +11366,28 @@
       "start_time": "15:00",
       "end_time": "17:00",
       "date_label": "Lundi 11 janvier 2027 de 15h00 à 17h00"
+    },
+    {
+      "title": "Paule réemploie s’invente avec vous !",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "summary": "Que devient la matériauthèque, et comment faire vivre le futur atelier bois ? Paule réemploie ouvre la discussion le 11 janvier au Sophora, autour d’un repas partagé.",
+      "categories": [
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/paule-reemploie-sinvente-avec-vous/",
+      "practical": {
+        "date_time": "Lundi 11 janvier 2027 de 18h00 à 20h00",
+        "location_name": "Le Sophora",
+        "address": "11 rue Gambetta - Nyons",
+        "phone": "0674238804",
+        "email": "contact@larboretum.co",
+        "website": "https://www.larboretum.co/paule-reemploie/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/paule-reemploie-sinvente-avec-vous-2027-01-11/",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "date_label": "Lundi 11 janvier 2027 de 18h00 à 20h00"
     },
     {
       "title": "Cérémonie des vœux du Maire",
@@ -12419,6 +12241,51 @@
       "date_label": "Mercredi 13 janvier 2027 de 17h00 à 19h00"
     },
     {
+      "title": "Thé dansant pour Seniors",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "summary": "Organisé par le CCAS de Nyons.",
+      "categories": [
+        "Solidarité / Santé"
+      ],
+      "url": "https://www.nyons.com/agenda/the-dansant-pour-seniors/",
+      "practical": {
+        "date_time": "Vendredi 15 janvier 2027 de 15h00 à 17h30",
+        "location_name": "Maison de Pays",
+        "address": "128 Promenade de la Digue - 26110 NYONS",
+        "phone": "04 75 26 50 27",
+        "email": "ccas@nyons.com",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/the-dansant-pour-seniors-2027-01-15/",
+      "start_time": "15:00",
+      "end_time": "17:30",
+      "date_label": "Vendredi 15 janvier 2027 de 15h00 à 17h30"
+    },
+    {
+      "title": "Atelier Cosmétique – Soin corps d’hiver",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "summary": "Une crème fouettée pour le corps et un baume pour les lèvres : le 16 janvier, tu peux apprendre à préparer ces deux produits à la Maison des Huiles et Olives de France.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-cosmetique-soin-corps-dhiver/",
+      "practical": {
+        "date_time": "Samedi 16 janvier 2027 de 14h00 à 15h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-cosmetique-soin-corps-dhiver-2027-01-16/",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "date_label": "Samedi 16 janvier 2027 de 14h00 à 15h30"
+    },
+    {
       "title": "Constellation familiale",
       "start_date": "2027-01-16",
       "end_date": "2027-01-16",
@@ -12644,6 +12511,28 @@
       }
     },
     {
+      "title": "Soirée 100% Japon",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "summary": "Le 18 janvier, L’Arlequin consacre la soirée au cinéma japonais. Deux films entourent un repas préparé par Sucre et sel par Julie. La formule complète coûte 20 €.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/soiree-100-japon/",
+      "practical": {
+        "date_time": "Lundi 18 janvier 2027 de 19h00 à environ 23h15",
+        "location_name": "Cinéma Arlequin",
+        "address": "28 Place de la Libération - 26110 NYONS",
+        "phone": "04 75 26 01 41",
+        "email": "",
+        "website": "https://www.cinema-arlequin.fr/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/soiree-100-japon-2027-01-18/",
+      "start_time": "19:00",
+      "end_time": "23:15",
+      "date_label": "Lundi 18 janvier 2027 de 19h00 à environ 23h15"
+    },
+    {
       "title": "Conférence de l’UNTL : « Les marchands ruraux dans le Dauphiné au XVIIIe siècle »",
       "start_date": "2027-01-21",
       "end_date": "2027-01-21",
@@ -12691,24 +12580,47 @@
     {
       "title": "Les Rencontres Barjavel 2027",
       "start_date": "2027-01-22",
-      "end_date": "2027-01-23",
+      "end_date": "2027-01-24",
       "summary": "Nyons célèbre René Barjavel, ce fils de boulanger né dans notre cité en 1911, devenu journaliste puis écrivain à succès.",
       "categories": [
         "Patrimoine / Culture vivante"
       ],
       "url": "https://www.nyons.com/agenda/les-rencontres-barjavel-2027/",
       "practical": {
-        "date_time": "Du vendredi 22 janvier 2027 de 09h00 au samedi 23 janvier 2027 à 19h00",
+        "date_time": "Du vendredi 22 janvier 2027 de 14h15 au dimanche 24 janvier 2027 à 13h00",
         "location_name": "",
         "address": "",
-        "phone": "0475265036",
+        "phone": "04 75 26 10 35",
         "email": "l.flouret@nyons.com",
         "website": ""
       },
       "page_url": "https://agenda.vivreanyons.fr/evenements/les-rencontres-barjavel-2027-2027-01-22/",
-      "start_time": "09:00",
-      "end_time": "19:00",
-      "date_label": "Du vendredi 22 janvier 2027 de 09h00 au samedi 23 janvier 2027 à 19h00"
+      "start_time": "14:15",
+      "end_time": "13:00",
+      "date_label": "Du vendredi 22 janvier 2027 de 14h15 au dimanche 24 janvier 2027 à 13h00"
+    },
+    {
+      "title": "Atelier Culinaire – St Jacques sur Gousse de Vanille et Crémeux d’Epeautre",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "summary": "Le 23 janvier, Muriel propose de travailler les Saint-Jacques et l’épeautre à la Maison des Huiles et Olives de France. La vanille sert aussi de support aux brochettes.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-st-jacques-sur-gousse-de-vanille-et-cremeux-depeautre/",
+      "practical": {
+        "date_time": "Samedi 23 janvier 2027 de 14h00 à 16h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-st-jacques-sur-gousse-de-vanille-et-cremeux-depeautre-2027-01-23/",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "date_label": "Samedi 23 janvier 2027 de 14h00 à 16h30"
     },
     {
       "title": "Catch Impro",
@@ -12780,6 +12692,29 @@
       "date_label": "Samedi 23 janvier 2027 de 07h00 à 19h00"
     },
     {
+      "title": "Loto de l’USBN",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "summary": "Au Centre régional de boule sportive & pétanque de Nyons, 125 rue Félix-Maurent, ZAC des Laurons II à 14h.",
+      "categories": [
+        "Sport / Loisirs",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/loto-de-lusbn/",
+      "practical": {
+        "date_time": "Dimanche 24 janvier 2027 de 14h00 à 18h00",
+        "location_name": "Centre régional de boule sportive & pétanque de Nyons",
+        "address": "125 rue Félix-Maurent, ZAC des Laurons II - 26110 NYONS",
+        "phone": "0632542912",
+        "email": "usbn.nyons@gmail.com",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/loto-de-lusbn-2027-01-24/",
+      "start_time": "14:00",
+      "end_time": "18:00",
+      "date_label": "Dimanche 24 janvier 2027 de 14h00 à 18h00"
+    },
+    {
       "title": "Séjour du Ski Club Nyonsais",
       "start_date": "2027-01-24",
       "end_date": "2027-01-27",
@@ -12801,6 +12736,28 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Du dimanche 24 janvier 2027 de 07h00 au mercredi 27 janvier 2027 à 19h00"
+    },
+    {
+      "title": "82e Anniversaire de la Libération du camp d’Auschwitz-Birkenau",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "summary": "Le 27 janvier 2027, Nyons commémore les 82 ans de la libération d’Auschwitz-Birkenau. La cérémonie commence au square des Récollets, sur la promenade de la Digue.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/81e-anniversaire-de-la-liberation-du-camp-dauschwitz-birkenau/",
+      "practical": {
+        "date_time": "Mercredi 27 janvier 2027 de 10h30 à 12h00",
+        "location_name": "Square des Récollets",
+        "address": "Promenade de la Digue, 26110 Nyons",
+        "phone": "",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/82e-anniversaire-de-la-liberation-du-camp-dauschwitz-birkenau-2027-01-27/",
+      "start_time": "10:30",
+      "end_time": "12:00",
+      "date_label": "Mercredi 27 janvier 2027 de 10h30 à 12h00"
     },
     {
       "title": "Conférence de l’UNTL sur « Guernica » de Pablo Picasso",
@@ -12939,6 +12896,52 @@
       "date_label": "Samedi 6 février 2027 de 20 h 30 à 22 h."
     },
     {
+      "title": "Atelier Créatif – Maquillage haut en couleur",
+      "start_date": "2027-02-10",
+      "end_date": "2027-02-10",
+      "summary": "Le Carnaval se prépare aussi à l’atelier : le 10 février, la Maison des Huiles et Olives de France propose de fabriquer trois sticks de maquillage à base d’huile d’olive.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-creatif-maquillage-haut-en-couleur/",
+      "practical": {
+        "date_time": "Mercredi 10 février 2027 de 10h00 à 11h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-creatif-maquillage-haut-en-couleur-2027-02-10/",
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "date_label": "Mercredi 10 février 2027 de 10h00 à 11h00"
+    },
+    {
+      "title": "Atelier Culinaire – Pavlova des Amoureux",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "summary": "Une meringue en forme de cœur, du chocolat noir et une crème vanillée : Muriel propose de préparer une pavlova le 13 février à Nyons. Tu peux venir seul ou à deux.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-pavlova-des-amoureux/",
+      "practical": {
+        "date_time": "Samedi 13 février 2027 de 14h00 à 16h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-pavlova-des-amoureux-2027-02-13/",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "date_label": "Samedi 13 février 2027 de 14h00 à 16h30"
+    },
+    {
       "title": "Atelier Yoga du Chant",
       "start_date": "2027-02-13",
       "end_date": "2027-02-13",
@@ -12985,6 +12988,52 @@
       "date_label": "Samedi 13 février 2027 de 07h00 à 19h00"
     },
     {
+      "title": "Atelier Créatif – Pâte à modeler à l’huile d’olive",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-17",
+      "summary": "Et si l’huile d’olive quittait un instant la cuisine ? Le 17 février, un atelier à Nyons l’utilise pour préparer de la pâte à modeler en trois couleurs.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-creatif-pate-a-modeler-a-lhuile-dolive/",
+      "practical": {
+        "date_time": "Mercredi 17 février 2027 de 14h00 à 15h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-creatifs/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-creatif-pate-a-modeler-a-lhuile-dolive-2027-02-17/",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "date_label": "Mercredi 17 février 2027 de 14h00 à 15h00"
+    },
+    {
+      "title": "Atelier Culinaire – Gressins, Tapenades et tartinables",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "summary": "Des gressins à façonner, des tapenades à préparer et des huiles à goûter : Muriel consacre cet atelier aux recettes de l’apéritif, à la Maison des Huiles et Olives de France.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-gressins-tapenades-et-tartinables/",
+      "practical": {
+        "date_time": "Jeudi 18 février 2027 de 14h00 à 16h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-gressins-tapenades-et-tartinables-2027-02-18/",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "date_label": "Jeudi 18 février 2027 de 14h00 à 16h00"
+    },
+    {
       "title": "Blue Maqam de Renaud Garcia-Fons",
       "start_date": "2027-02-19",
       "end_date": "2027-02-19",
@@ -13005,6 +13054,29 @@
       "start_time": "20:00",
       "end_time": "21:15",
       "date_label": "Vendredi 19 février 2027 de 20h00 à 21h15"
+    },
+    {
+      "title": "Atelier Culinaire – Mini Cake Marbré",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "summary": "Vanille et chocolat se partagent la pâte de ces petits cakes. À la Maison des Huiles et Olives de France, Muriel propose de les réaliser avec de l’huile d’olive à la place du beurre.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-mini-cake-marbre/",
+      "practical": {
+        "date_time": "Samedi 20 février 2027 de 14h00 à 16h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-mini-cake-marbre-2027-02-20/",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "date_label": "Samedi 20 février 2027 de 14h00 à 16h30"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -13054,6 +13126,52 @@
       "date_label": "Les 23, 24 et 25 février 2027, de 9 h 30 à 12 h puis de 14 h à 16 h."
     },
     {
+      "title": "Atelier Créatif – Du noyaux d’olive au bâton de pluie",
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "summary": "Les noyaux d’olive peuvent aussi devenir un instrument. Le 24 février, la Maison des Huiles et Olives de France propose aux enfants de fabriquer un bâton de pluie avec un adulte.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-creatif-du-noyaux-dolive-au-baton-de-pluie/",
+      "practical": {
+        "date_time": "Mercredi 24 février 2027 de 14h00 à 15h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-creatifs/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-creatif-du-noyaux-dolive-au-baton-de-pluie-2027-02-24/",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "date_label": "Mercredi 24 février 2027 de 14h00 à 15h00"
+    },
+    {
+      "title": "Atelier Culinaire – Gressins, Tapenades et tartinables",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "summary": "Des gressins à façonner, des tapenades à préparer et des huiles à goûter : Muriel consacre cet atelier aux recettes de l’apéritif, à la Maison des Huiles et Olives de France.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-gressins-tapenades-et-tartinables-2/",
+      "practical": {
+        "date_time": "Jeudi 25 février 2027 de 14h00 à 16h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-gressins-tapenades-et-tartinables-2027-02-25/",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "date_label": "Jeudi 25 février 2027 de 14h00 à 16h00"
+    },
+    {
       "title": "« Où est passé Doudou ? »",
       "start_date": "2027-02-26",
       "end_date": "2027-02-26",
@@ -13076,6 +13194,29 @@
       "start_time": "10:30",
       "end_time": "11:10",
       "date_label": "Vendredi 26 février 2027 de 10 h 30 à 11 h 10."
+    },
+    {
+      "title": "Atelier Culinaire – Mini Cake Marbré",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "summary": "Vanille et chocolat se partagent la pâte de ces petits cakes. À la Maison des Huiles et Olives de France, Muriel propose de les réaliser avec de l’huile d’olive à la place du beurre.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-mini-cake-marbre-2/",
+      "practical": {
+        "date_time": "Samedi 27 février 2027 de 14h00 à 16h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-mini-cake-marbre-2027-02-27/",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "date_label": "Samedi 27 février 2027 de 14h00 à 16h30"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -13125,6 +13266,29 @@
       "date_label": "Mercredi 3 mars 2027 de 10 h 30 à 11 h 10."
     },
     {
+      "title": "Atelier Cosmétique – L’huile d’olive pour vos cheveux",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "summary": "Le 6 mars, la Maison des Huiles et Olives de France propose de fabriquer trois préparations pour les cheveux. L’huile d’olive entre dans chacune des recettes.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-cosmetique-lhuile-dolive-pour-vos-cheveux/",
+      "practical": {
+        "date_time": "Samedi 6 mars 2027 de 14h00 à 15h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-cosmetique-lhuile-dolive-pour-vos-cheveux-2027-03-06/",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "date_label": "Samedi 6 mars 2027 de 14h00 à 15h30"
+    },
+    {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
       "start_date": "2027-03-06",
       "end_date": "2027-03-06",
@@ -13146,6 +13310,29 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 06 mars 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "Stage de self-défense féminine",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "summary": "Le 7 mars, l’association Krav Maga Global – Baronnies propose trois heures de self-défense pour les femmes. Le stage se déroule au dojo de l’Île Verte et accueille les participantes dès 14 ans.",
+      "categories": [
+        "Sport / Loisirs",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/stage-de-self-defense-feminine/",
+      "practical": {
+        "date_time": "Dimanche 07 mars 2027 de 14h00 à 17h00",
+        "location_name": "L'Ile Verte",
+        "address": "1 avenue Frédéric Mistral - 26110 NYONS",
+        "phone": "0761606734",
+        "email": "morgan.kravmaga@gmail.com",
+        "website": "https://kravmagaglobal.fr/ecoles-krav-maga-global-france/krav-maga-global-baronnies/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/stage-de-self-defense-feminine-2027-03-07/",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "date_label": "Dimanche 07 mars 2027 de 14h00 à 17h00"
     },
     {
       "title": "Quand je serai grande, je serai Patrick Swayze",
@@ -13191,6 +13378,29 @@
       "start_time": "20:30",
       "end_time": "21:45",
       "date_label": "Vendredi 12 mars 2027 de 20 h 30 à 21 h 45."
+    },
+    {
+      "title": "Atelier Culinaire – Cuisine des îles : Rougail Saucisses",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "summary": "Le 13 mars, Muriel met le rougail saucisses au programme de son atelier à Nyons. La recette associe une sauce épicée, du riz créole et un condiment au citron confit.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-cuisine-des-iles-rougail-saucisses/",
+      "practical": {
+        "date_time": "Samedi 13 mars 2027 de 14h00 à 16h30",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-cuisine-des-iles-rougail-saucisses-2027-03-13/",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "date_label": "Samedi 13 mars 2027 de 14h00 à 16h30"
     },
     {
       "title": "Atelier Yoga du Chant",
@@ -13305,6 +13515,52 @@
       "start_time": "20:00",
       "end_time": "21:30",
       "date_label": "Vendredi 19 mars 2027 de 20h00 à 21h30"
+    },
+    {
+      "title": "Atelier Créatif – Maquillage & huile d’olive",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-20",
+      "summary": "Trois sticks de maquillage à préparer avant le Corso : c’est la proposition du 20 mars à la Maison des Huiles et Olives de France. La séance du matin dure une heure.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-creatif-maquillage-huile-dolive/",
+      "practical": {
+        "date_time": "Samedi 20 mars 2027 de 10h00 à 11h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-creatif-maquillage-huile-dolive-2027-03-20/",
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "date_label": "Samedi 20 mars 2027 de 10h00 à 11h00"
+    },
+    {
+      "title": "Atelier Culinaire – Fritures de Pâques aux Trois Chocolats",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-20",
+      "summary": "Noir, lait ou blanc : le 20 mars, Muriel propose de préparer des petits chocolats de Pâques à Nyons. Cet atelier de trois heures se déroule à la Maison des Huiles et Olives de France.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-fritures-de-paques-aux-trois-chocolats/",
+      "practical": {
+        "date_time": "Samedi 20 mars 2027 de 14h00 à 17h00",
+        "location_name": "Maison des Huiles et Olives de France",
+        "address": "40 place de la Libération, 26110 Nyons",
+        "phone": "04 75 26 90 90",
+        "email": "oliveetsens@gmail.com",
+        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-fritures-de-paques-aux-trois-chocolats-2027-03-20/",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "date_label": "Samedi 20 mars 2027 de 14h00 à 17h00"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
