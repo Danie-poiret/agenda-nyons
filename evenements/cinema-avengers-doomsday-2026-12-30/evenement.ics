@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:avengers-doomsday-2026-12-30-1800@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20261230T170000Z
 SUMMARY:Avengers : Doomsday — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -18,7 +18,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2026-12-31-1400@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20261231T130000Z
 SUMMARY:Avengers : Doomsday — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -32,7 +32,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2027-01-02-1930@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20270102T183000Z
 SUMMARY:Avengers : Doomsday — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -46,7 +46,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2027-01-03-1200@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20270103T110000Z
 SUMMARY:Avengers : Doomsday — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -60,7 +60,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2027-01-03-1730@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20270103T163000Z
 SUMMARY:Avengers : Doomsday — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -74,7 +74,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2027-01-04-1700@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20270104T160000Z
 SUMMARY:Avengers : Doomsday — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -88,7 +88,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2027-01-04-2000@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20270104T190000Z
 SUMMARY:Avengers : Doomsday — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -102,7 +102,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-avengers-doomsday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:avengers-doomsday-2027-01-05-1530@agenda.vivreanyons.fr
-DTSTAMP:20261222T052711Z
+DTSTAMP:20261222T140812Z
 DTSTART:20270105T143000Z
 SUMMARY:Avengers : Doomsday — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
