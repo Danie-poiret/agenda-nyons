@@ -58,7 +58,9 @@ def enrich(events,detail_cache,event_cache):
         editorial=reviewed_editorial(e)
         if editorial:e['summary']=editorial['intro']
         e['practical']=p
-        if cached.get('slug'):e['page_url']='https://agenda.vivreanyons.fr/evenements/'+cached['slug']+'/'
+        row=reviewed_record(e)
+        page_slug=(row or {}).get('slug') or cached.get('slug')
+        if page_slug:e['page_url']='https://agenda.vivreanyons.fr/evenements/'+page_slug+'/'
         times=re.findall(r'\b([01]?\d|2[0-3])\s*h\s*([0-5]\d)?\b',p.get('date_time',''))
         if times:e['start_time']=times[0][0].zfill(2)+':'+(times[0][1] or '00')
         if len(times)>1:e['end_time']=times[-1][0].zfill(2)+':'+(times[-1][1] or '00')

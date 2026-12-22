@@ -20,6 +20,7 @@ class OriginalityGuardTests(unittest.TestCase):
             with patch.multiple(agenda, EVENTS_DIR=root/'pages', EVENT_CACHE_FILE=root/'cache.json',
                                 EVENT_DETAIL_CACHE_FILE=root/'details.json', OpenAI=None), \
                  patch.dict(os.environ, {'OPENAI_API_KEY': ''}), \
+                 patch.object(agenda, 'paris_today', return_value=agenda.parse_iso(event['start_date'])), \
                  patch.object(agenda, 'get_event_detail', return_value={'text': source, 'practical': {}}), \
                  contextlib.redirect_stdout(io.StringIO()):
                 with self.assertRaisesRegex(ValueError, 'RELECTURE REQUISE'):

@@ -39,12 +39,19 @@ def reviewed_record(event):
 def apply_reviewed_dates(events):
     """Apply a sourced correction only while the matching announcement is unchanged."""
     result = []
+    reviewed_slugs = set()
     for event in events:
         row = reviewed_record(event)
         if row:
             event = dict(event, summary=row['editorial']['intro'])
         if row and row.get('source_period'):
             event = dict(event, start_date=row['start_date'], end_date=row['end_date'])
+        # Two dated announcements may refer to the same explicitly reviewed page.
+        # Do not merge unrelated events merely because their titles are similar.
+        if row and row.get('slug'):
+            if row['slug'] in reviewed_slugs:
+                continue
+            reviewed_slugs.add(row['slug'])
         result.append(event)
     return result
 
