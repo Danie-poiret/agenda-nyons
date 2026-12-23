@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-les-faces-cieux-2027-02-03@agenda.vivreanyons.fr
+DTSTAMP:20261223T135356Z
+DTSTART;TZID=Europe/Paris:20270203T103000
+DTEND;TZID=Europe/Paris:20270203T120000
+SUMMARY:Atelier « Les Faces & Cieux »
+DESCRIPTION:Par Claire Braud et la Cie I.R.E.A.L.\nhttps://agenda.vivreanyons.fr/evenements/atelier-les-faces-cieux-2027-02-03/
+LOCATION:Médiathèque — 9 rue Albin Vilhet - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/atelier-les-faces-cieux-2027-02-03/
+END:VEVENT
+END:VCALENDAR

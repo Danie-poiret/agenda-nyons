@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atelier-make-me-fly-2027-02-16@agenda.vivreanyons.fr
+DTSTAMP:20261223T135356Z
+DTSTART;TZID=Europe/Paris:20270216T150000
+DTEND;TZID=Europe/Paris:20270216T170000
+SUMMARY:Atelier « Make me fly »
+DESCRIPTION:Avec le 8Fablab de Crest à la Médiathèque.\nhttps://agenda.vivreanyons.fr/evenements/atelier-make-me-fly-2027-02-16/
+LOCATION:Médiathèque — 9 rue Albin Vilhet - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/atelier-make-me-fly-2027-02-16/
+END:VEVENT
+END:VCALENDAR

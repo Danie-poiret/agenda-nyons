@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nuit-de-la-lecture-2027-01-22@agenda.vivreanyons.fr
+DTSTAMP:20261223T135356Z
+DTSTART;TZID=Europe/Paris:20270122T180000
+DTEND;TZID=Europe/Paris:20270122T220000
+SUMMARY:Nuit de la lecture
+DESCRIPTION:Lectures\, création collective et jeux à la Médiathèque dès 18h.\nhttps://agenda.vivreanyons.fr/evenements/nuit-de-la-lecture-2027-01-22/
+LOCATION:Médiathèque — 9 rue Albin Vilhet - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/nuit-de-la-lecture-2027-01-22/
+END:VEVENT
+END:VCALENDAR

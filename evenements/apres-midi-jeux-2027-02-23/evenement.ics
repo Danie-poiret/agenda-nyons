@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:apres-midi-jeux-2027-02-23@agenda.vivreanyons.fr
+DTSTAMP:20261223T135356Z
+DTSTART;TZID=Europe/Paris:20270223T150000
+DTEND;TZID=Europe/Paris:20270223T180000
+SUMMARY:Après-midi jeux
+DESCRIPTION:Avec Mistigri\, la ludothèque des Baronnies à la Médiathèque.\nhttps://agenda.vivreanyons.fr/evenements/apres-midi-jeux-2027-02-23/
+LOCATION:Médiathèque — 9 rue Albin Vilhet - 26110 NYONS
+URL:https://agenda.vivreanyons.fr/evenements/apres-midi-jeux-2027-02-23/
+END:VEVENT
+END:VCALENDAR

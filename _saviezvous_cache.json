@@ -1976,6 +1976,78 @@
       "version": 1,
       "generated_at": "2026-12-22T05:27:13.149737+00:00",
       "source_url": "https://www.nyons.com/agenda/atelier-culinaire-fritures-de-paques-aux-trois-chocolats/"
+    },
+    "toupetituli-2027-01-09": {
+      "text": "À retenir pour Toupetituli : Des histoires racontées par les bibliothécaires pour les tout-petits. Pour les moins de 4 ans.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.368974+00:00",
+      "source_url": "https://www.nyons.com/agenda/toupetituli-4/"
+    },
+    "nuit-de-la-lecture-2027-01-22": {
+      "text": "À retenir pour Nuit de la lecture : Nuit de la lecture vendredi 22 janvier à la Vendredi 22 janvier 2027 de 18h00 à 22h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.376089+00:00",
+      "source_url": "https://www.nyons.com/agenda/nuit-de-la-lecture/"
+    },
+    "une-photo-des-histoires-2027-01-28": {
+      "text": "À retenir pour « Une photo, des histoires » : « Une photo, des histoires » Conférence, causerie, par le photographe Claude Tauleigne, le dernier jeudi du mois aux 3 Platanes à 19h.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.380092+00:00",
+      "source_url": "https://www.nyons.com/agenda/une-photo-des-histoires/"
+    },
+    "exposition-archeo-paleo-secrets-de-notre-territoire-2027-02-02": {
+      "text": "À retenir pour Exposition « Archéo-Paléo, secrets de notre Territoire » : Exposition « Archéo-Paléo, secrets de notre Territoire » par l’Association HPNB (Histoire et Patrimoine du Nyonsais et des Baronnies) à la",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.381443+00:00",
+      "source_url": "https://www.nyons.com/agenda/exposition-archeo-paleo-secrets-de-notre-territoire/"
+    },
+    "exposition-les-cartes-quil-nous-faut-2027-02-02": {
+      "text": "À retenir pour Exposition « Les cartes qu’il nous faut » : Exposition « Les cartes qu’il nous faut » par la Républiques des Cartes à la",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.381881+00:00",
+      "source_url": "https://www.nyons.com/agenda/exposition-les-cartes-quil-nous-faut/"
+    },
+    "atelier-les-faces-cieux-2027-02-03": {
+      "text": "À retenir pour Atelier « Les Faces & Cieux » : Atelier « Les Faces & Cieux » par Claire Braud et la Cie I.R.E.A.L. à la",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.382279+00:00",
+      "source_url": "https://www.nyons.com/agenda/atelier-les-faces-cieux/"
+    },
+    "geo-balade-2027-02-06": {
+      "text": "À retenir pour Géo-balade : Géo-balade Promenade géologique avec Ludovic Durand, guide-géologue, pour public adulte. Samedi 6 février de 14h30 à 17h30 (rendez-vous à la",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.383159+00:00",
+      "source_url": "https://www.nyons.com/agenda/geo-balade/"
+    },
+    "atelier-make-me-fly-2027-02-16": {
+      "text": "À retenir pour Atelier « Make me fly » : Atelier « Make me fly » avec le 8Fablab de Crest à à la",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.386614+00:00",
+      "source_url": "https://www.nyons.com/agenda/atelier-make-me-fly/"
+    },
+    "apres-midi-jeux-2027-02-23": {
+      "text": "À retenir pour Après-midi jeux : Après-midi avec Mistigri, la ludothèque des Baronnies à la Mardi 23 février 2027 de 15h00 à 18h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-23T13:53:58.389288+00:00",
+      "source_url": "https://www.nyons.com/agenda/apres-midi-jeux/"
     }
   }
 }

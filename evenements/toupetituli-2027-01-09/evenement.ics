@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toupetituli-2027-01-09@agenda.vivreanyons.fr
+DTSTAMP:20261223T135357Z
+DTSTART;TZID=Europe/Paris:20270109T110000
+DTEND;TZID=Europe/Paris:20270109T120000
+SUMMARY:Toupetituli
+DESCRIPTION:Des histoires racontées par les bibliothécaires pour les tout-petits.\nhttps://agenda.vivreanyons.fr/evenements/toupetituli-2027-01-09/
+LOCATION:Médiathèque — 9 rue Albin Vilhet\, à Nyons
+URL:https://agenda.vivreanyons.fr/evenements/toupetituli-2027-01-09/
+END:VEVENT
+END:VCALENDAR

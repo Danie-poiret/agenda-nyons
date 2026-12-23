@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-22T14:08:07.995982+00:00",
-  "count": 212,
+  "updated_at": "2026-12-23T13:53:37.844192+00:00",
+  "count": 223,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -9604,29 +9604,6 @@
       }
     },
     {
-      "title": "Ciné-goûter de Noël",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "summary": "Le lundi 21 décembre, l’Arlequin propose de commencer l’après-midi par un goûter à 16 h 30, avant la séance de 17 h. Le film annoncé est « Le Noël d’Ernest et Célestine ».",
-      "categories": [
-        "Enfance / Jeunesse",
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/cine-gouter-de-noel/",
-      "practical": {
-        "date_time": "Lundi 21 décembre 2026 de 16h30 à 18h15",
-        "location_name": "Cinéma l'Arlequin",
-        "address": "28 place de la Libération - 26110 NYONS",
-        "phone": "0475260141",
-        "email": "l.flouret@nyons.com",
-        "website": "https://www.cinema-arlequin.fr/#home"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/cine-gouter-de-noel-2026-12-21/",
-      "start_time": "16:30",
-      "end_time": "18:15",
-      "date_label": "Lundi 21 décembre 2026 de 16h30 à 18h15"
-    },
-    {
       "title": "Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu",
       "start_date": "2026-12-23",
       "end_date": "2026-12-23",
@@ -11007,6 +10984,28 @@
       "date_label": "Vendredi 01 janvier 2027 de 15h30 à 18h00"
     },
     {
+      "title": "Atelier de yoga du visage",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "summary": "Le samedi 2 janvier, Annabel Djila consacre une heure aux mouvements et aux gestes autour de la bouche. Cet atelier de yoga du visage se tient de 10 h 30 à 11 h 30, au collectif Le Papillon, à Nyons.",
+      "categories": [
+        "Solidarité / Santé"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-de-yoga-du-visage-2/",
+      "practical": {
+        "date_time": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30.",
+        "location_name": "Collectif Le Papillon",
+        "address": "10, avenue Jules-Bernard, 26110 Nyons",
+        "phone": "06 81 80 05 73",
+        "email": "djilanab@yahoo.fr",
+        "website": "https://www.annabeldjila.com/les-ateliers/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-de-yoga-du-visage-2027-01-02/",
+      "start_time": "10:30",
+      "end_time": "11:30",
+      "date_label": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30."
+    },
+    {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
@@ -11297,6 +11296,29 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 09 janvier 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "Toupetituli",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "summary": "Des histoires racontées par les bibliothécaires pour les tout-petits.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/toupetituli-4/",
+      "practical": {
+        "date_time": "Samedi 09 janvier 2027 de 11h00 à 12h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet, à Nyons",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/toupetituli-2027-01-09/",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "date_label": "Samedi 09 janvier 2027 de 11h00 à 12h00"
     },
     {
       "title": "« Il court, il court… le Feydeau »",
@@ -12600,6 +12622,30 @@
       "date_label": "Du vendredi 22 janvier 2027 de 14h15 au dimanche 24 janvier 2027 à 13h00"
     },
     {
+      "title": "Nuit de la lecture",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "summary": "Lectures, création collective et jeux à la Médiathèque dès 18h.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/nuit-de-la-lecture/",
+      "practical": {
+        "date_time": "Vendredi 22 janvier 2027 de 18h00 à 22h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/nuit-de-la-lecture-2027-01-22/",
+      "start_time": "18:00",
+      "end_time": "22:00",
+      "date_label": "Vendredi 22 janvier 2027 de 18h00 à 22h00"
+    },
+    {
       "title": "Atelier Culinaire – St Jacques sur Gousse de Vanille et Crémeux d’Epeautre",
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
@@ -12783,6 +12829,29 @@
       "date_label": "Mercredi 27 janvier 2027 de 18h00 à 20h00"
     },
     {
+      "title": "« Une photo, des histoires »",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "summary": "Conférence, causerie, par le photographe Claude Tauleigne, le dernier jeudi du mois aux 3 Platanes.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/une-photo-des-histoires/",
+      "practical": {
+        "date_time": "Jeudi 28 janvier 2027 de 19h00 à 21h00",
+        "location_name": "Les 3 Platanes",
+        "address": "63 rue de la Maladrerie - 26110 NYONS",
+        "phone": "0620046099",
+        "email": "gaia.durivau@wanadoo.fr",
+        "website": "https://www.les3platanes.com/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/une-photo-des-histoires-2027-01-28/",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "date_label": "Jeudi 28 janvier 2027 de 19h00 à 21h00"
+    },
+    {
       "title": "Concert d’Ingrid Courrèges",
       "start_date": "2027-01-29",
       "end_date": "2027-01-29",
@@ -12826,6 +12895,95 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 30 janvier 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "Exposition « Archéo-Paléo, secrets de notre Territoire »",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-27",
+      "summary": "Par l'Association HPNB (Histoire et Patrimoine du Nyonsais et des Baronnies) à la Médiathèque, du 2 au 27 février.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/exposition-archeo-paleo-secrets-de-notre-territoire/",
+      "practical": {
+        "date_time": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-archeo-paleo-secrets-de-notre-territoire-2027-02-02/",
+      "start_time": "13:30",
+      "end_time": "18:00",
+      "date_label": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00"
+    },
+    {
+      "title": "Exposition « Les cartes qu’il nous faut »",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-27",
+      "summary": "Par la Républiques des Cartes à la Médiathèque, du 2 au 27 février.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/exposition-les-cartes-quil-nous-faut/",
+      "practical": {
+        "date_time": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-les-cartes-quil-nous-faut-2027-02-02/",
+      "start_time": "13:30",
+      "end_time": "18:00",
+      "date_label": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00"
+    },
+    {
+      "title": "Atelier « Les Faces & Cieux »",
+      "start_date": "2027-02-03",
+      "end_date": "2027-02-03",
+      "summary": "Par Claire Braud et la Cie I.R.E.A.L.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-les-faces-cieux/",
+      "practical": {
+        "date_time": "Mercredi 03 février 2027 de 10h30 à 12h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-les-faces-cieux-2027-02-03/",
+      "start_time": "10:30",
+      "end_time": "12:00",
+      "date_label": "Mercredi 03 février 2027 de 10h30 à 12h00"
+    },
+    {
+      "title": "Géo-balade",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "summary": "Promenade géologique avec Ludovic Durand, guide-géologue.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/geo-balade/",
+      "practical": {
+        "date_time": "Samedi 06 février 2027 de 14h30 à 17h30",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/geo-balade-2027-02-06/",
+      "start_time": "14:30",
+      "end_time": "17:30",
+      "date_label": "Samedi 06 février 2027 de 14h30 à 17h30"
     },
     {
       "title": "Les Grands Chemins",
@@ -12988,6 +13146,52 @@
       "date_label": "Samedi 13 février 2027 de 07h00 à 19h00"
     },
     {
+      "title": "Toupetituli",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "summary": "Des histoires racontées par les bibliothécaires pour les tout-petits.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/toupetituli-5/",
+      "practical": {
+        "date_time": "Samedi 13 février 2027 de 11h00 à 12h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet, à Nyons",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/toupetituli-2027-02-13/",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "date_label": "Samedi 13 février 2027 de 11h00 à 12h00"
+    },
+    {
+      "title": "Atelier « Make me fly »",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-16",
+      "summary": "Avec le 8Fablab de Crest à la Médiathèque.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/atelier-make-me-fly/",
+      "practical": {
+        "date_time": "Mardi 16 février 2027 de 15h00 à 17h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-make-me-fly-2027-02-16/",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "date_label": "Mardi 16 février 2027 de 15h00 à 17h00"
+    },
+    {
       "title": "Atelier Créatif – Pâte à modeler à l’huile d’olive",
       "start_date": "2027-02-17",
       "end_date": "2027-02-17",
@@ -13102,6 +13306,29 @@
       "date_label": "Samedi 20 février 2027 de 07h00 à 19h00"
     },
     {
+      "title": "Après-midi jeux",
+      "start_date": "2027-02-23",
+      "end_date": "2027-02-23",
+      "summary": "Avec Mistigri, la ludothèque des Baronnies à la Médiathèque.",
+      "categories": [
+        "Enfance / Jeunesse",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/apres-midi-jeux/",
+      "practical": {
+        "date_time": "Mardi 23 février 2027 de 15h00 à 18h00",
+        "location_name": "Médiathèque",
+        "address": "9 rue Albin Vilhet - 26110 NYONS",
+        "phone": "04 75 26 48 26",
+        "email": "mddp-nyons@ladrome.fr",
+        "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/apres-midi-jeux-2027-02-23/",
+      "start_time": "15:00",
+      "end_time": "18:00",
+      "date_label": "Mardi 23 février 2027 de 15h00 à 18h00"
+    },
+    {
       "title": "Stage de Théâtre pour les jeunes",
       "start_date": "2027-02-23",
       "end_date": "2027-02-25",
@@ -13170,6 +13397,29 @@
       "start_time": "14:00",
       "end_time": "16:00",
       "date_label": "Jeudi 25 février 2027 de 14h00 à 16h00"
+    },
+    {
+      "title": "« Une photo, des histoires »",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "summary": "Conférence, causerie, par le photographe Claude Tauleigne, le dernier jeudi du mois aux 3 Platanes.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/une-photo-des-histoires-2/",
+      "practical": {
+        "date_time": "Jeudi 25 février 2027 de 19h00 à 21h00",
+        "location_name": "Les 3 Platanes",
+        "address": "63 rue de la Maladrerie - 26110 NYONS",
+        "phone": "0620046099",
+        "email": "gaia.durivau@wanadoo.fr",
+        "website": "https://www.les3platanes.com/"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/une-photo-des-histoires-2027-02-25/",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "date_label": "Jeudi 25 février 2027 de 19h00 à 21h00"
     },
     {
       "title": "« Où est passé Doudou ? »",
