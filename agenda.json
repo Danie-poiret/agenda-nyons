@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-23T13:53:37.844192+00:00",
-  "count": 223,
+  "updated_at": "2026-12-24T13:57:54.143831+00:00",
+  "count": 222,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -9604,49 +9604,6 @@
       }
     },
     {
-      "title": "Atelier Culinaire – Bûche de Noël façon « Entremet » Tiramisu",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "summary": "Le tiramisu prend la forme d’une bûche ronde lors de l’atelier du 23 décembre. Muriel accueille les participants à 14 h pour trois heures de pâtisserie à la Maison des Huiles d’Olive et Olives de France.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Sport / Loisirs"
-      ],
-      "url": "https://www.nyons.com/agenda/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu/",
-      "practical": {
-        "date_time": "Mercredi 23 décembre 2026 de 14h00 à 17h00",
-        "location_name": "Maison des Huiles d'Olive et Olives de France",
-        "address": "40 Pl. de la Libération",
-        "phone": "0475269090",
-        "email": "oliveetsens@gmail.com",
-        "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23/",
-      "start_time": "14:00",
-      "end_time": "17:00",
-      "date_label": "Mercredi 23 décembre 2026 de 14h00 à 17h00"
-    },
-    {
-      "title": "Balade en calèche",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "summary": "Une promenade en calèche est proposée dans le centre-ville de Nyons le mercredi 23 décembre, à l’initiative de l’UEN.",
-      "categories": [],
-      "url": "https://www.nyons.com/agenda/balade-en-caleche/",
-      "practical": {
-        "date_time": "Mercredi 23 décembre 2026 de 10h00 à 16h00",
-        "location_name": "",
-        "address": "Centre-ville de Nyons",
-        "phone": "",
-        "email": "uennyons@gmail.com",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/balade-en-caleche-2026-12-23/",
-      "start_time": "10:00",
-      "end_time": "16:00",
-      "date_label": "Mercredi 23 décembre 2026 de 10h00 à 16h00"
-    },
-    {
       "title": "Cinéma — Angry Birds – La grande envolée",
       "film_title": "Angry Birds – La grande envolée",
       "kind": "cinema",
@@ -11182,6 +11139,29 @@
       "start_time": "15:00",
       "end_time": "17:00",
       "date_label": "Lundi 04 janvier 2027 de 15h00 à 17h00"
+    },
+    {
+      "title": "« Un de Baumugnes » : Une heure avec Jean Giono",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "summary": "Lecture par Marc-Henri Boisse",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/un-de-baumugnes-une-heure-avec-jean-giono/",
+      "practical": {
+        "date_time": "Jeudi 07 janvier 2027 de 18h00 à 19h00",
+        "location_name": "",
+        "address": "Maison de Pays (salle 3), 128 proemande de la Digue - 26110 NYONS",
+        "phone": "06 87 48 90 14",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07/",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "date_label": "Jeudi 07 janvier 2027 de 18h00 à 19h00"
     },
     {
       "title": "Au Nom du Père, du Fils et de Jackie Chan",
