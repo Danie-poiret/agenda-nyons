@@ -4,7 +4,7 @@ PRODID:-//VivreAnyons//Cinema Nyons//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-23-1500@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261223T140000Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -19,7 +19,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-23-2000@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261223T190000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -34,7 +34,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-24-1615@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261224T151500Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -49,7 +49,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-25-1815@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261225T171500Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -64,7 +64,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-26-1500@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261226T140000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -79,7 +79,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-27-1100@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261227T100000Z
 SUMMARY:Dune : Troisième partie — VF — Ciné Gourmand\, buffet petit
   déjeuner
@@ -95,7 +95,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-27-1900@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261227T180000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -110,7 +110,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-28-1700@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261228T160000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -125,7 +125,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-29-1800@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261229T170000Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -140,7 +140,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-30-1500@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261230T140000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -155,7 +155,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2026-12-31-1630@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20261231T153000Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -170,7 +170,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2027-01-02-1930@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20270102T183000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -185,7 +185,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2027-01-03-1200@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20270103T110000Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -200,7 +200,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2027-01-03-1500@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20270103T140000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -215,7 +215,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2027-01-03-1945@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20270103T184500Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -230,7 +230,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2027-01-05-1530@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20270105T143000Z
 SUMMARY:Dune : Troisième partie — VF
 LOCATION:28 place de la Libération\, 26110 Nyons
@@ -245,7 +245,7 @@ URL:https://agenda.vivreanyons.fr/evenements/cinema-dune-troisieme-partie
 END:VEVENT
 BEGIN:VEVENT
 UID:dune-troisieme-partie-2027-01-05-2030@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART:20270105T193000Z
 SUMMARY:Dune : Troisième partie — VO sous-titrée
 LOCATION:28 place de la Libération\, 26110 Nyons

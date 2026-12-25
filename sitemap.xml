@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://agenda.vivreanyons.fr/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/cinema/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/aujourdhui/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/cinema/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/aujourdhui/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-1-fevrier-2027/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-1-mars-2027/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-10-mai-2027/</loc><lastmod>2026-11-17</lastmod></url>
@@ -20,7 +20,7 @@
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-19-avril-2027/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-19-octobre-2026/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-2-novembre-2026/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-21-decembre-2026/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-21-decembre-2026/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-21-septembre-2026/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-22-fevrier-2027/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-22-mars-2027/</loc><lastmod>2026-11-22</lastmod></url>
@@ -40,8 +40,8 @@
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-8-fevrier-2027/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-8-mars-2027/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/semaines/semaine-9-novembre-2026/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/1er-tour-des-elections-presidentielles-2027-04-18/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/2nd-tour-des-elections-presidentielles-2027-05-02/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/1er-tour-des-elections-presidentielles-2027-04-18/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/2nd-tour-des-elections-presidentielles-2027-05-02/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/4-seasons-jam-2026-10-10/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/50-ans-de-planning-familial-2026-12-02/</loc><lastmod>2026-12-15</lastmod></url>
@@ -112,7 +112,7 @@
   <url><loc>https://agenda.vivreanyons.fr/evenements/cafe-rencontre-unafam-2026-11-14/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/catch-impro-2027-01-23/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/ceremonie-de-cacao-2026-09-26/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/ceremonie-des-vux-du-maire-2027-01-12/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/ceremonie-des-vux-du-maire-2027-01-12/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/ceremonie-des-vux-du-mairie-2027-01-12/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/ceremonie-dhommage-aux-morts-pour-la-france-2026-11-01/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/ceremonie-dhommage-aux-morts-pour-la-france-2026-12-05/</loc><lastmod>2026-12-15</lastmod></url>
@@ -362,7 +362,7 @@
   <url><loc>https://agenda.vivreanyons.fr/evenements/les-documentaires-de-luntl-lopera-de-lyon-jean-nouvel-2026-10-14/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/les-grands-chemins-2027-02-06/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/les-journees-nationales-des-artistes-a-nyons-2026-10-02/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/les-rencontres-barjavel-2027-2027-01-22/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/les-rencontres-barjavel-2027-2027-01-22/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/les-turlupinades-2026-12-05/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/lettres-de-noel-solidaires-2026-11-02/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/linstant-papillon-2026-10-08/</loc><lastmod>2026-11-17</lastmod></url>
@@ -384,7 +384,7 @@
   <url><loc>https://agenda.vivreanyons.fr/evenements/noel-des-3-platanes-2026-12-05/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/nuit-de-la-lecture-2027-01-22/</loc></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/ode-a-lolive-2026-11-13/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://agenda.vivreanyons.fr/evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://agenda.vivreanyons.fr/evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/on-ne-badine-pas-avec-lamour-2027-05-20/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/opera-follies-2026-11-11/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://agenda.vivreanyons.fr/evenements/ou-est-passe-doudou-2027-02-26/</loc><lastmod>2026-12-23</lastmod></url>

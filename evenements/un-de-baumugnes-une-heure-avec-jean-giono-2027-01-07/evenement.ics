@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07@agenda.vivreanyons.fr
-DTSTAMP:20261224T135845Z
+DTSTAMP:20261225T135327Z
 DTSTART;TZID=Europe/Paris:20270107T180000
 DTEND;TZID=Europe/Paris:20270107T190000
 SUMMARY:« Un de Baumugnes » : Une heure avec Jean Giono

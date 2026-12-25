@@ -2,24 +2,24 @@
   "version": 1,
   "pages": {
     "index.html": {
-      "hash": "0737248c4f378151cb1b108cbfe343bfca5d4575523227eba1ed6c24151cbe3a",
-      "lastmod": "2026-12-24"
+      "hash": "dd45f12c04d140c7c45572eee36a9edaac786ce855e7fcace98a9c35cb3bdbbe",
+      "lastmod": "2026-12-25"
     },
     "semaines/index.html": {
       "hash": "9e2e194153608a211836291850c5dbaf4fe823b96f3177c6836543a8aded3c18",
       "lastmod": "2026-12-24"
     },
     "evenements/index.html": {
-      "hash": "8ac307067f797b4457c8964ebd2ead399e4baab2fbed69a8816f6f7b66e83f2f",
-      "lastmod": "2026-12-24"
+      "hash": "957e956aeff075630e54e6f3712f2cb50a0cd05956cf46163c2c4d431ad24248",
+      "lastmod": "2026-12-25"
     },
     "cinema/index.html": {
-      "hash": "25e19472aff7de69534857461c29d80ea3d26af3fa1cec56f7c5417c7ec67046",
-      "lastmod": "2026-12-24"
+      "hash": "00e5f4a50fac6a299456acc7f70d0c61d489c078ce1e8260f4bc757bb9880cf0",
+      "lastmod": "2026-12-25"
     },
     "aujourdhui/index.html": {
-      "hash": "b0045d6a63aba95b8c25f1f8b2cd97e1662119c0ab7c4bdb90989852c1a98e84",
-      "lastmod": "2026-12-24"
+      "hash": "37d08f5dcd90fdf74bb1a7c8de900d3a4ec1d9007eecbac39828bf4508960f65",
+      "lastmod": "2026-12-25"
     },
     "semaines/semaine-1-fevrier-2027/index.html": {
       "hash": "d35e2cd530ebdd49052a673562909f4f0ce82b1cb4995dd08879593840dc4b14",
@@ -82,8 +82,8 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-21-decembre-2026/index.html": {
-      "hash": "f3d9efa4c2a225b0122d792c8baf2a2e584124f1215d6d358f9ea9ef2def8ee5",
-      "lastmod": "2026-12-24"
+      "hash": "9ddb1ed79c2c46180f7de6d8ee8c9bbe094d62ad37155c4591ce3d26233a9b84",
+      "lastmod": "2026-12-25"
     },
     "semaines/semaine-21-septembre-2026/index.html": {
       "hash": "b4761d02fa22f42ed80b3dee4ec0b2286e0499643c5a6b7ec803b20907fcee3c",
@@ -162,12 +162,12 @@
       "lastmod": "2026-11-16"
     },
     "evenements/1er-tour-des-elections-presidentielles-2027-04-18/index.html": {
-      "hash": "29f26677351fc82103e5bd9327235ca1b6cc536f3d1e87af7bb0264db274433c",
-      "lastmod": "2026-12-24"
+      "hash": "63c867bcc920257ab51dff36b3a0fe24c4a6c9891b58956ce71d2aa12cd81b85",
+      "lastmod": "2026-12-25"
     },
     "evenements/2nd-tour-des-elections-presidentielles-2027-05-02/index.html": {
-      "hash": "f8c12d8e56521571ac7c9689982f2e355da778c57deb943f9604251996fe6a24",
-      "lastmod": "2026-12-24"
+      "hash": "3d21f4e62a3d027bfacad705d82db1dd194e6bba6e69fdfe002f276c46d93f4a",
+      "lastmod": "2026-12-25"
     },
     "evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/index.html": {
       "hash": "e4dce6f9bbd3d7740bba912196bffe1c52ea1ccba2f1ddbe94b5fbcb3209e178",
@@ -450,8 +450,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/ceremonie-des-vux-du-maire-2027-01-12/index.html": {
-      "hash": "17850ba657f71b5e1d5e98a4c6a8eaf08483a68b3faffe62fc05d48615f43580",
-      "lastmod": "2026-12-24"
+      "hash": "511e1c27073fe71c7e6ea929971185da0f46ede8b9c0011d2914795fd40c3aca",
+      "lastmod": "2026-12-25"
     },
     "evenements/ceremonie-des-vux-du-mairie-2027-01-12/index.html": {
       "hash": "8d8e16137a4880d6a7ceebd008c52bc4f1617e40e5b5dd1c9039b1b7c6a7e701",
@@ -1542,8 +1542,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/les-rencontres-barjavel-2027-2027-01-22/index.html": {
-      "hash": "bbc05fd202bdd2aeb26a2f33d2741587c956e33cab078732c0ea11d0b88e9014",
-      "lastmod": "2026-12-24"
+      "hash": "32a06601346ee79c08165710d15ff594f9738f9fd42a5d4d8fe52ec4f5c4a5b3",
+      "lastmod": "2026-12-25"
     },
     "evenements/les-turlupinades-2026-12-05/index.html": {
       "hash": "6f026a2569d44454c74784f9a6dfa82766ccaf301a16bcb47bdff1f5a7b480e1",
@@ -1630,8 +1630,8 @@
       "lastmod": "2026-12-06"
     },
     "evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/index.html": {
-      "hash": "e8f662fa31bad6368248e30bcfb0e2ec494b23837d31ee21c30c73919ce01d3c",
-      "lastmod": "2026-12-24"
+      "hash": "7d3a9b5cf1ef3b1dfad449a254ad82b374267ae00e5366b4d88574d12771fb95",
+      "lastmod": "2026-12-25"
     },
     "evenements/on-ne-badine-pas-avec-lamour-2027-05-20/index.html": {
       "hash": "8cd8d10efb39c0d0cc4bea111d23289d9a40cca2106aca9751de9314d249f501",
