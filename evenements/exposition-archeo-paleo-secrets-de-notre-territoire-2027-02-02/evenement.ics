@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:exposition-archeo-paleo-secrets-de-notre-territoire-2027-02-02@agenda.vivreanyons.fr
-DTSTAMP:20261225T135326Z
+DTSTAMP:20261226T131210Z
 DTSTART;TZID=Europe/Paris:20270202T133000
 DTEND;TZID=Europe/Paris:20270227T180000
 SUMMARY:Exposition « Archéo-Paléo\, secrets de notre Territoire »
