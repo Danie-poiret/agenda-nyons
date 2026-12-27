@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-26T13:11:50.963851+00:00",
-  "count": 222,
+  "updated_at": "2026-12-27T13:24:48.379493+00:00",
+  "count": 221,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -11139,29 +11139,6 @@
       "start_time": "15:00",
       "end_time": "17:00",
       "date_label": "Lundi 04 janvier 2027 de 15h00 à 17h00"
-    },
-    {
-      "title": "« Un de Baumugnes » : Une heure avec Jean Giono",
-      "start_date": "2027-01-07",
-      "end_date": "2027-01-07",
-      "summary": "Lecture par Marc-Henri Boisse",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/un-de-baumugnes-une-heure-avec-jean-giono/",
-      "practical": {
-        "date_time": "Jeudi 07 janvier 2027 de 18h00 à 19h00",
-        "location_name": "",
-        "address": "Maison de Pays (salle 3), 128 proemande de la Digue - 26110 NYONS",
-        "phone": "06 87 48 90 14",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07/",
-      "start_time": "18:00",
-      "end_time": "19:00",
-      "date_label": "Jeudi 07 janvier 2027 de 18h00 à 19h00"
     },
     {
       "title": "Au Nom du Père, du Fils et de Jackie Chan",
