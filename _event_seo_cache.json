@@ -2762,7 +2762,7 @@
       "reader_question": "Avec qui viendras-tu tenter ta chance au loto ?",
       "_reviewed": "actualisation-2026-12-29",
       "practical": "Dimanche 17 janvier 2027 de 14h00 à 17h00. Maison de Pays. 128 promenade de la Digue - 26110 NYONS. 5 € le carton, 20 € les cinq, 30 € les huit. Restauration sur place. Contacts : 04 75 26 18 90 et 06 81 93 20 72.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 17 janvier 2027 de 14h00 à 17h00",
@@ -2772,7 +2772,7 @@
       "email": "drambure@orange.fr",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:41.158501+00:00",
+    "generated_at": "2026-12-29T15:05:08.457329+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-f3b9dffff389005d",
@@ -3574,7 +3574,7 @@
       "practical": "Vendredi 1er janvier 2027, de 17h à 18h10. Renseignements : 04 75 26 50 10, l.flouret@nyons.com. Site de Rebecca Chaillot : rebeccachaillot.fr.",
       "reader_question": "Envie de commencer l’année 2027 en musique avec ce concerto à Nyons ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 01 janvier 2027 de 17h00 à 18h10",
@@ -3613,7 +3613,7 @@
       "practical": "Lundi 4 janvier 2027, de 15 h à 17 h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Renseignements : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Quels noms de lieux de Nyons vous intriguent le plus ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Lundi 04 janvier 2027 de 15h00 à 17h00",
@@ -3651,7 +3651,7 @@
       "practical": "Vendredi 8 janvier 2027, de 20h à 21h20. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com. Site : compagnielehomardbleu.com/jackiechan.",
       "reader_question": "Quel écho vous inspire ce lien entre kung-fu, enfance et pop cantonaise ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 08 janvier 2027 de 20h00 à 21h20",
@@ -3690,7 +3690,7 @@
       "practical": "Samedi 9 janvier 2027, de 10h à 12h, à l’Ile Verte, 1 avenue Frédéric Mistral à Nyons. Contact : 06 20 88 60 35 ou peroliere@gmail.com.",
       "reader_question": "Avez-vous envie de participer à cet atelier Yoga du Chant à Nyons ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "samedi 9 janvier 2027 de 10h à 12h",
@@ -3729,7 +3729,7 @@
       "practical": "Lundi 11 janvier 2027, de 15h à 17h, à la Maison de Pays, 128 promenade de la Digue, 26110 Nyons. Renseignements : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Souhaitez-vous découvrir Albert Camus à travers le thème de la voix de la pauvreté ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Lundi 11 janvier 2027 de 15h00 à 17h00",
@@ -3768,7 +3768,7 @@
       "practical": "Jeudi 21 janvier 2027, de 15h à 17h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Renseignements : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Vous intéressez-vous à l’histoire rurale du Dauphiné au XVIIIe siècle ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 21 janvier 2027 de 15h00 à 17h00",
@@ -3845,7 +3845,7 @@
       "practical": "Mercredi 27 janvier 2027, de 18h à 20h, à la Maison de Pays, 128 Promenade de la Digue à Nyons. Renseignements : 04 75 26 41 37, contact@untl.net, untl.net.",
       "reader_question": "Avez-vous envie de découvrir « Guernica » de Picasso lors de cette conférence à Nyons ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 27 janvier 2027 de 18h00 à 20h00",
@@ -3884,7 +3884,7 @@
       "reader_question": "Quel économiste aimerais-tu mieux comprendre ?",
       "_reviewed": "actualisation-2026-12-29",
       "practical": "Mercredi 28 avril 2027 de 18h00 à 20h00. Maison de Pays. 128 Promenade de la Digue - 26110 NYONS. Adhérents : 5 € sur présentation de la carte. Non-adhérents : 8 €. Date confirmée par l’annonce municipale : 28 avril 2027, de 18 h à 20 h.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 28 avril 2027 de 18h00 à 20h00",
@@ -3894,7 +3894,7 @@
       "email": "contact@untl.net",
       "website": "http://www.untl.net"
     },
-    "generated_at": "2026-12-29T10:58:51.666164+00:00",
+    "generated_at": "2026-12-29T15:05:36.513955+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-f31a6b7196fb3789",
@@ -3922,7 +3922,7 @@
       "practical": "Samedi 6 février 2027, de 19h à 20h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com.",
       "reader_question": "Connaissez-vous le livre « Les grands chemins » de Jean Giono ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 06 février 2027 de 19h00 à 20h00",
@@ -3961,7 +3961,7 @@
       "practical": "Samedi 13 février 2027, de 10h à 12h, à l’Ile Verte, 1 avenue Frédéric Mistral, 26110 Nyons. Contact : 06 20 88 60 35 ou peroliere@gmail.com.",
       "reader_question": "Avez-vous envie de découvrir le yoga du chant avec l’association Amate ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "samedi 13 février 2027 de 10h à 12h",
@@ -3999,7 +3999,7 @@
       "practical": "Vendredi 19 février 2027, de 20h à 21h15. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com. Site : renaudgarciafons.com.",
       "reader_question": "Avez-vous envie de découvrir Blue Maqam et son dialogue entre jazz et musiques orientales ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 19 février 2027 de 20h00 à 21h15",
@@ -4037,7 +4037,7 @@
       "practical": "Mercredi 10 mars 2027, de 20h à 21h10. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com. Informations complémentaires sur le site de la Comédie de Valence.",
       "reader_question": "Les histoires d’amour vous font-elles davantage penser aux contes de fées ou à la vraie vie ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 10 mars 2027 de 20h00 à 21h10",
@@ -4076,7 +4076,7 @@
       "practical": "Samedi 13 mars 2027, de 10h à 12h. Île Verte, 1 avenue Frédéric Mistral, 26110 Nyons. Contact : 06 20 88 60 35 ou peroliere@gmail.com.",
       "reader_question": "Avez-vous déjà participé à un atelier de Yoga du Chant ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "samedi 13 mars 2027 de 10h à 12h",
@@ -4115,7 +4115,7 @@
       "practical": "Dimanche 14 mars 2027, de 15h à 17h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Contact : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Que souhaiteriez-vous savoir sur Pi ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 14 mars 2027 de 15h00 à 17h00",
@@ -4154,7 +4154,7 @@
       "practical": "Mercredi 17 mars 2027, de 18h à 20h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Renseignements : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Que vous évoquent les notions de servilité et de fidélité dans la domesticité ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 17 mars 2027 de 18h00 à 20h00",
@@ -4192,7 +4192,7 @@
       "practical": "Vendredi 19 mars 2027, de 20h à 21h30, à la Maison de Pays, 128 promenade de la Digue à Nyons. Tél. 04 75 26 50 10. Contact : l.flouret@nyons.com. Site : cddv-vaucluse.com.",
       "reader_question": "Envie de regarder l’amour en face à travers ce rituel théâtral ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 19 mars 2027 de 20h00 à 21h30",
@@ -4231,7 +4231,7 @@
       "practical": "Mercredi 24 mars 2027, de 18h à 20h, à la Maison de Pays, 128 Promenade de la Digue à Nyons. Renseignements : 04 75 26 41 37, contact@untl.net, untl.net.",
       "reader_question": "Le thème de la glaciation ordovicienne du Gondwana vous intéresse-t-il ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 24 mars 2027 de 18h00 à 20h00",
@@ -4270,7 +4270,7 @@
       "practical": "Mercredi 31 mars 2027, de 18h30 à 20h30, à la Maison de Pays, 128 Promenade de la Digue à Nyons. Contact : 04 75 26 41 37 · contact@untl.net · untl.net.",
       "reader_question": "Souhaitez-vous assister à la conférence « Sapienza Galiarda » proposée par l’UNTL ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 31 mars 2027 de 18h30 à 20h30",
@@ -4308,7 +4308,7 @@
       "practical": "Vendredi 2 avril 2027, de 20h30 à 21h30, à la Maison de Pays, 128 Promenade de la Digue à Nyons. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com.",
       "reader_question": "Avez-vous envie de découvrir cette rencontre entre poésie, accordéon, violoncelle et voix ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 02 avril 2027 de 20h30 à 21h30",
@@ -4347,7 +4347,7 @@
       "practical": "Mercredi 7 avril 2027, de 18h à 20h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Contact : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Souhaitez-vous découvrir « Les Jeux d’Enfants » de Pieter Bruegel l’ancien avec Sabine Schütz ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 07 avril 2027 de 18h00 à 20h00",
@@ -4386,7 +4386,7 @@
       "practical": "Samedi 10 avril 2027, de 10h à 12h. Île Verte, 1 avenue Frédéric-Mistral, 26110 Nyons. Contact : 06 20 88 60 35 ou peroliere@gmail.com.",
       "reader_question": "Avez-vous envie de découvrir le Yoga du Chant avec l’association Amate à Nyons ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "samedi 10 avril 2027 de 10h à 12h",
@@ -4424,7 +4424,7 @@
       "practical": "Vendredi 23 avril 2027, de 20h30 à 21h40. Renseignements : 04 75 26 50 10, l.flouret@nyons.com. Site : cie-xpress.org/landingf.",
       "reader_question": "Cette phrase, « Tomber n’est pas la fin du mouvement », vous parle-t-elle ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 23 avril 2027 de 20h30 à 21h40",
@@ -4463,7 +4463,7 @@
       "practical": "Lundi 26 avril 2027, de 15h à 17h, à la Maison de Pays, 128 promenade de la Digue à Nyons. Contact : 04 75 26 41 37 ou contact@untl.net.",
       "reader_question": "Souhaitez-vous découvrir l’histoire de l’éducation populaire avec Philippe Fréchet ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Lundi 26 avril 2027 de 15h00 à 17h00",
@@ -4502,7 +4502,7 @@
       "practical": "Samedi 8 mai 2027, de 10 h à 12 h. Île Verte, 1 avenue Frédéric-Mistral, 26110 Nyons. Contact : 06 20 88 60 35 ou peroliere@gmail.com.",
       "reader_question": "Souhaitez-vous participer à l’atelier Yoga du Chant du samedi matin ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "samedi 8 mai 2027 de 10h à 12h",
@@ -4540,7 +4540,7 @@
       "practical": "Vendredi 14 mai 2027, de 10h30 à 15h20. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com. Site : jmfrance.org/spectacles/boite-a-cordees.",
       "reader_question": "Quelle vibration musicale vous intrigue le plus dans cette Boite à cordées ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 14 mai 2027 de 10h30 à 15h20",
@@ -4578,7 +4578,7 @@
       "practical": "Jeudi 20 mai 2027, de 20h30 à 22h00, à la Maison de Pays, 128 promenade de la Digue à Nyons. Renseignements : 04 75 26 50 10.",
       "reader_question": "Avez-vous envie de retrouver Alfred de Musset sur la scène de la Maison de Pays ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 20 mai 2027 de 20h30 à 22h00",
@@ -7934,7 +7934,7 @@
       "practical": "Du mercredi 23 décembre 2026 à 14 h au vendredi 1er janvier 2027 à 18 h. Espace Roumanille, place de la Libération, 26110 Nyons. Contact : 06 89 33 48 54 — anima-ong@orange.fr.",
       "reader_question": "Irez-vous découvrir l’exposition de l’atelier de laines et de colliers d’ANIMA ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Du mercredi 23 décembre 2026 de 14h00 au vendredi 01 janvier 2027 à 18h00",
@@ -14951,7 +14951,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:36.653121+00:00",
+    "generated_at": "2026-12-29T15:04:59.890587+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b7978bc5a169f929",
@@ -15427,7 +15427,7 @@
       "reader_question": "Préférez-vous le repas ou le bal lors d’un réveillon associatif ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée. Maison de Pays. 128 Promenade de la Digue - 26110 NYONS.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée.",
@@ -15437,7 +15437,7 @@
       "email": "comitefetesnyons@orange.fr",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:36.853249+00:00",
+    "generated_at": "2026-12-29T15:05:01.310129+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-86c68e2972cd8b74",
@@ -15853,7 +15853,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 2 janvier 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 2 janvier 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 2 janvier 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -15892,7 +15892,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Week-end du Ski Club Nyonsais à la Joue du Loup — 8 au 10 janvier 2027",
       "meta_description": "Week-end ski à la Joue du Loup du 8 au 10 janvier 2027 : chalet aux Flocons du Soleil, forfait et transport individuel. Tarif annoncé : 120 €.",
       "intro": "Le Ski Club Nyonsais propose un week-end à la Joue du Loup du vendredi 8 au dimanche 10 janvier 2027. La formule annoncée associe un hébergement en chalet à la résidence Les Flocons du Soleil et le forfait de remontées mécaniques.",
@@ -15931,7 +15931,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 9 janvier 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 9 janvier 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 9 janvier 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -15970,7 +15970,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 16 janvier 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 16 janvier 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 16 janvier 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16009,7 +16009,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 23 janvier 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 23 janvier 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 23 janvier 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16048,7 +16048,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Séjour du Ski Club Nyonsais aux 3 Vallées — 24 au 27 janvier 2027",
       "meta_description": "Du 24 au 27 janvier 2027, séjour aux 3 Vallées avec le Ski Club Nyonsais : hôtel en demi-pension, forfait et car. Environ 560 €, acompte de 100 €.",
       "intro": "Le Ski Club Nyonsais organise un séjour aux 3 Vallées du dimanche 24 au mercredi 27 janvier 2027. Hébergement en demi-pension à l’Hôtel Les Chalets ***, forfait de remontées mécaniques et transport en car composent la formule annoncée.",
@@ -16087,7 +16087,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 30 janvier 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 30 janvier 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 30 janvier 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16126,7 +16126,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 6 février 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 6 février 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 6 février 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16165,7 +16165,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 13 février 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 13 février 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 13 février 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16204,7 +16204,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 20 février 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 20 février 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 20 février 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16243,7 +16243,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 27 février 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 27 février 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 27 février 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16282,7 +16282,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 6 mars 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 6 mars 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 6 mars 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16321,7 +16321,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 13 mars 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 13 mars 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 13 mars 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16360,7 +16360,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 20 mars 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 20 mars 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 20 mars 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -16399,7 +16399,7 @@
     },
     "editorial": {
       "_fallback": false,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "seo_title": "Ski Club Nyonsais : sortie à la Joue du Loup le 27 mars 2027",
       "meta_description": "Sortie de ski au départ de Nyons le 27 mars 2027 : car à 7 h vers la Joue du Loup, tarifs et inscription avant le jeudi à 19 h.",
       "intro": "Le 27 mars 2027, le Ski Club Nyonsais organise une journée à la Joue du Loup. Le car part à 7 h de la place Olivier de Serres, près de la Coopérative du Nyonsais. La plage horaire annoncée pour cette sortie va de 7 h à 19 h.",
@@ -19753,7 +19753,7 @@
       "email": "",
       "website": "https://www.ingridcourreges.com/nos-prochains-rdv"
     },
-    "generated_at": "2026-12-29T10:58:44.632731+00:00",
+    "generated_at": "2026-12-29T15:05:16.350795+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9787d4ef82fd384c",
@@ -19905,7 +19905,7 @@
       "email": "o.morin@nyons.com",
       "website": "https://www.baronnies-provencales.fr/projet/obligations-legales-de-debroussaillement-old/"
     },
-    "generated_at": "2026-12-29T10:58:42.197766+00:00",
+    "generated_at": "2026-12-29T15:05:10.028186+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-833f813476b0b650",
@@ -19981,7 +19981,7 @@
       "email": "djilanab@yahoo.fr",
       "website": "https://www.annabeldjila.com/les-ateliers/"
     },
-    "generated_at": "2026-12-29T10:58:37.374613+00:00",
+    "generated_at": "2026-12-29T15:05:01.937461+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3790385d8fc6b4ae",
@@ -20021,7 +20021,7 @@
       "email": "servicejeunesse@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:41.155868+00:00",
+    "generated_at": "2026-12-29T15:05:06.419735+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-16728c111b944d3b",
@@ -20050,7 +20050,7 @@
       "reader_question": "Quelles informations souhaitez-vous demander à l’organisation avant de participer ?",
       "_reviewed": "january-2026-12-15",
       "practical": "Samedi 16 janvier 2027 de 13 h 30 à 19 h 30. Collectif Le Papillon. 10, avenue Jules-Bernard, 26110 Nyons. Tarif non précisé dans l’annonce. Renseignements et inscription auprès du contact indiqué.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 16 janvier 2027 de 13 h 30 à 19 h 30.",
@@ -20060,7 +20060,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:41.157152+00:00",
+    "generated_at": "2026-12-29T15:05:07.049392+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-2d6f06fb98431a44",
@@ -20089,7 +20089,7 @@
       "reader_question": "Quelles informations souhaitez-vous demander à l’organisation avant de participer ?",
       "_reviewed": "january-2026-12-15",
       "practical": "Samedi 23 janvier 2027 de 13 h 30 à 19 h 30. Collectif Le Papillon. 10, avenue Jules-Bernard, 26110 Nyons. Tarif non précisé dans l’annonce. Renseignements et inscription auprès du contact indiqué.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 23 janvier 2027 de 13 h 30 à 19 h 30.",
@@ -20099,7 +20099,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:43.102572+00:00",
+    "generated_at": "2026-12-29T15:05:11.719969+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-864726741263ac8c",
@@ -20140,7 +20140,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/il-court-il-court-le-feydeau1"
     },
-    "generated_at": "2026-12-29T10:58:39.937754+00:00",
+    "generated_at": "2026-12-29T15:05:04.489884+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-06660bc77c77f08d",
@@ -20181,7 +20181,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/he-toi-gervaise1"
     },
-    "generated_at": "2026-12-29T10:58:40.443790+00:00",
+    "generated_at": "2026-12-29T15:05:04.908328+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-07d3daf805884af7",
@@ -20222,7 +20222,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/par-la-fenetre"
     },
-    "generated_at": "2026-12-29T10:58:41.698892+00:00",
+    "generated_at": "2026-12-29T15:05:08.860076+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-888ec616b3adcc0d",
@@ -20263,7 +20263,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/catch-impro16"
     },
-    "generated_at": "2026-12-29T10:58:43.101831+00:00",
+    "generated_at": "2026-12-29T15:05:11.321854+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-dbaef97a568eef2b",
@@ -20304,7 +20304,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/chers-parents11"
     },
-    "generated_at": "2026-12-29T10:58:47.450065+00:00",
+    "generated_at": "2026-12-29T15:05:18.500351+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-30c137d22c0c8084",
@@ -20346,7 +20346,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/stage-theatre-jeunes1"
     },
-    "generated_at": "2026-12-29T10:58:49.451822+00:00",
+    "generated_at": "2026-12-29T15:05:22.534461+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-e8d5f52faf282aa2",
@@ -20388,7 +20388,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/sur-la-piste-de-doudou3"
     },
-    "generated_at": "2026-12-29T10:58:50.453047+00:00",
+    "generated_at": "2026-12-29T15:05:24.184884+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-ba0e0c48a923c9db",
@@ -20430,7 +20430,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/sur-la-piste-de-doudou4"
     },
-    "generated_at": "2026-12-29T10:58:50.960108+00:00",
+    "generated_at": "2026-12-29T15:05:25.050772+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9bb2b6881636b6a0",
@@ -20471,7 +20471,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/impro-dans-mon-hlm"
     },
-    "generated_at": "2026-12-29T10:58:51.459157+00:00",
+    "generated_at": "2026-12-29T15:05:27.822129+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-cfa9503976c81735",
@@ -21757,7 +21757,7 @@
       "practical": "Vendredi 01 janvier 2027 de 15h30 à 18h00, Centre régional de boule sportive & pétanque de Nyons, 125 rue Félix-Maurent, ZAC des Laurons II - 26110 NYONS. Renseignements : 04 75 26 40 21 ou cl26-3007@francepetanque.com.",
       "reader_question": "À la pétanque, vous préférez pointer ou tirer ?",
       "_fallback": true,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 01 janvier 2027 de 15h30 à 18h00",
@@ -21767,7 +21767,7 @@
       "email": "cl26-3007@francepetanque.com",
       "website": "https://www.nyons-petanque.com/"
     },
-    "generated_at": "2026-12-29T10:58:36.854852+00:00",
+    "generated_at": "2026-12-29T15:05:01.936830+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-4fee07c11458f07c",
@@ -21941,7 +21941,7 @@
       "why_title": "Une séance annoncée complète",
       "reader_question": "Tu as déjà tenté une galette avec de l’huile d’olive ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 9 janvier 2027 de 14h00 à 16h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. À partir de 12 ans avec un adulte. Tarif organisateur : 25 €, ou 20 € pour les adhérents. La mention municipale de 30 € pour les adhérents est erronée. Réservation auprès de la Maison ; séance annoncée complète le 21 décembre 2026. Apporte une boîte hermétique."
     },
     "practical": {
@@ -21952,7 +21952,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:38.409293+00:00",
+    "generated_at": "2026-12-29T15:05:03.445614+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-434fbb6c57b4ce24",
@@ -21981,7 +21981,7 @@
       "why_title": "Une discussion autour du repas",
       "reader_question": "Quelle place aimerais-tu prendre dans ce projet de réemploi ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Lundi 11 janvier 2027 de 18h00 à 20h00. Le Sophora. 11 rue Gambetta - Nyons. Repas partagé. Aucun tarif n’est précisé dans l’annonce. Renseignements auprès de l’Arboretum."
     },
     "practical": {
@@ -21992,7 +21992,7 @@
       "email": "contact@larboretum.co",
       "website": "https://www.larboretum.co/paule-reemploie/"
     },
-    "generated_at": "2026-12-29T10:58:40.445066+00:00",
+    "generated_at": "2026-12-29T15:05:05.524123+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-30a9ee0eb10a47bc",
@@ -22868,7 +22868,7 @@
       "practical": "Vendredi 15 janvier 2027 de 15h00 à 17h30, Maison de Pays, 128 Promenade de la Digue - 26110 NYONS. Renseignements : 04 75 26 50 27 ou ccas@nyons.com.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 15 janvier 2027 de 15h00 à 17h30",
@@ -22878,7 +22878,7 @@
       "email": "ccas@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:41.156294+00:00",
+    "generated_at": "2026-12-29T15:05:06.629304+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-86d00de3b653928c",
@@ -22908,7 +22908,7 @@
       "why_title": "Les renseignements avant de réserver",
       "reader_question": "Tu souhaites découvrir la fabrication d’un baume ou celle d’une crème fouettée ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 16 janvier 2027 de 14h00 à 15h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 20 €, ou 15 € pour les adhérents. Dès 12 ans, accompagné d’un adulte selon l’annonce municipale."
     },
     "practical": {
@@ -22919,7 +22919,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-29T10:58:41.156619+00:00",
+    "generated_at": "2026-12-29T15:05:06.836764+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-50604397bb6877d0",
@@ -23094,7 +23094,7 @@
       "why_title": "Réserver la formule avant le 17 janvier",
       "reader_question": "Tu viens pour l’avant-première, pour le second film ou pour toute la soirée ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Lundi 18 janvier 2027 de 19h00 à environ 23h15. Cinéma Arlequin. 28 Place de la Libération - 26110 NYONS. 20 € pour les deux films et le repas. Réservation indispensable au cinéma ou par courrier avec paiement par chèque, au plus tard le 17 janvier à 21 h. Repas annoncé à 20 h 30 ; deuxième film à 21 h 30. Fin estimée vers 23 h 15, hors éventuel retard."
     },
     "practical": {
@@ -23105,7 +23105,7 @@
       "email": "",
       "website": "https://www.cinema-arlequin.fr/"
     },
-    "generated_at": "2026-12-29T10:58:41.699793+00:00",
+    "generated_at": "2026-12-29T15:05:09.067792+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-fe9c812ecfa36d8c",
@@ -23135,7 +23135,7 @@
       "why_title": "Prévoir sa boîte",
       "reader_question": "Tu as déjà cuisiné l’épeautre comme un risotto ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 23 janvier 2027 de 14h00 à 16h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. Adultes. 30 €, ou 25 € pour les adhérents. Apporte une boîte hermétique."
     },
     "practical": {
@@ -23146,7 +23146,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:42.591614+00:00",
+    "generated_at": "2026-12-29T15:05:10.644531+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-65de34d581a91a75",
@@ -23175,7 +23175,7 @@
       "practical": "Dimanche 24 janvier 2027 de 14h00 à 18h00, Centre régional de boule sportive & pétanque de Nyons, 125 rue Félix-Maurent, ZAC des Laurons II - 26110 NYONS. Renseignements : 06 32 54 29 12 ou usbn.nyons@gmail.com.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 24 janvier 2027 de 14h00 à 18h00",
@@ -23185,7 +23185,7 @@
       "email": "usbn.nyons@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:43.103826+00:00",
+    "generated_at": "2026-12-29T15:05:12.791307+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-883720ddcd84209c",
@@ -23225,7 +23225,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:43.621948+00:00",
+    "generated_at": "2026-12-29T15:05:13.909212+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3d5e2fdd4cfedd93",
@@ -23255,7 +23255,7 @@
       "why_title": "Une heure avec un adulte",
       "reader_question": "Quel personnage aimerais-tu préparer pour le Carnaval ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Mercredi 10 février 2027 de 10h00 à 11h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 10 €. Dès 5 ans avec un adulte, selon la fiche municipale. Réservation auprès de la Maison."
     },
     "practical": {
@@ -23266,7 +23266,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-29T10:58:47.450942+00:00",
+    "generated_at": "2026-12-29T15:05:18.904470+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3df29ff75d30a701",
@@ -23296,7 +23296,7 @@
       "why_title": "Emporter son dessert",
       "reader_question": "Tu préfères travailler la meringue ou préparer la ganache ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 13 février 2027 de 14h00 à 16h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. Adultes. 25 €, ou 20 € pour les adhérents. Prévois une boîte hermétique."
     },
     "practical": {
@@ -23307,7 +23307,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:47.451387+00:00",
+    "generated_at": "2026-12-29T15:05:19.611146+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-6fafc95f48a49378",
@@ -23337,7 +23337,7 @@
       "why_title": "Un décalage d’horaire à connaître",
       "reader_question": "Tu cherches une activité à fabriquer avec ton enfant pendant les vacances ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Mercredi 17 février 2027 de 14h00 à 15h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 15 €. Enfant accompagné d’un adulte ; dès 5 ans selon la Ville. Créneau organisateur : 14 h–15 h, au lieu de 15 h–16 h dans l’agenda municipal. Horaire à confirmer lors de la réservation."
     },
     "practical": {
@@ -23348,7 +23348,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-creatifs/"
     },
-    "generated_at": "2026-12-29T10:58:48.456996+00:00",
+    "generated_at": "2026-12-29T15:05:20.665606+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-0cf887d1fdb094ef",
@@ -23378,7 +23378,7 @@
       "why_title": "Deux heures selon la Maison",
       "reader_question": "Tapenade verte ou noire : laquelle as-tu envie de préparer ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Jeudi 18 février 2027 de 14h00 à 16h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 20 €, ou 15 € pour les adhérents. Enfant bienvenu avec un adulte selon l’organisateur. Apporte des contenants hermétiques et de quoi transporter les gressins. Durée organisateur : 2 h, contre 2 h 30 dans la fiche municipale."
     },
     "practical": {
@@ -23389,7 +23389,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:48.457518+00:00",
+    "generated_at": "2026-12-29T15:05:20.873279+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3ab1185a96847096",
@@ -23419,7 +23419,7 @@
       "why_title": "Repartir avec ses petits cakes",
       "reader_question": "Tu réussis tes marbrures au premier essai, ou tu laisses le hasard dessiner ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 20 février 2027 de 14h00 à 16h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 20 €, ou 15 € pour les adhérents. Enfant bienvenu avec un adulte. Boîte hermétique à apporter."
     },
     "practical": {
@@ -23430,7 +23430,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:48.459141+00:00",
+    "generated_at": "2026-12-29T15:05:21.679845+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-c5c4597054cdb689",
@@ -23460,7 +23460,7 @@
       "why_title": "Vérifier l’heure avant de venir",
       "reader_question": "Tu as déjà entendu le son d’un bâton de pluie ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Mercredi 24 février 2027 de 14h00 à 15h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 10 €. Enfant avec un adulte ; dès 5 ans selon la Ville. Horaire organisateur retenu : 14 h–15 h, contre 15 h–16 h dans l’agenda municipal."
     },
     "practical": {
@@ -23471,7 +23471,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-creatifs/"
     },
-    "generated_at": "2026-12-29T10:58:49.452717+00:00",
+    "generated_at": "2026-12-29T15:05:23.367468+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-a08f5b92b698b722",
@@ -23501,7 +23501,7 @@
       "why_title": "Deux heures selon la Maison",
       "reader_question": "Tapenade verte ou noire : laquelle as-tu envie de préparer ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Jeudi 25 février 2027 de 14h00 à 16h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 20 €, ou 15 € pour les adhérents. Enfant bienvenu avec un adulte selon l’organisateur. Apporte des contenants hermétiques et de quoi transporter les gressins. Durée organisateur : 2 h, contre 2 h 30 dans la fiche municipale."
     },
     "practical": {
@@ -23512,7 +23512,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:49.453264+00:00",
+    "generated_at": "2026-12-29T15:05:23.767283+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -23540,7 +23540,7 @@
       "why_title": "Repartir avec ses petits cakes",
       "reader_question": "Tu réussis tes marbrures au premier essai, ou tu laisses le hasard dessiner ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 27 février 2027 de 14h00 à 16h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 20 €, ou 15 € pour les adhérents. Enfant bienvenu avec un adulte. Boîte hermétique à apporter."
     },
     "practical": {
@@ -23551,7 +23551,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:50.453846+00:00",
+    "generated_at": "2026-12-29T15:05:24.391654+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -23579,7 +23579,7 @@
       "why_title": "Durée et public à vérifier",
       "reader_question": "Tu veux comprendre comment se fabrique un shampoing solide ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 6 mars 2027 de 14h00 à 15h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 25 €. Tarif adhérent de 20 € indiqué par la Ville, à confirmer auprès de la Maison. Public adulte sur le programme organisateur ; la fiche municipale indique 16 ans. Durée retenue : 1 h 30, de 14 h à 15 h 30."
     },
     "practical": {
@@ -23590,7 +23590,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-29T10:58:50.960819+00:00",
+    "generated_at": "2026-12-29T15:05:25.766374+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-4ea3710fc710c64b",
@@ -23620,7 +23620,7 @@
       "why_title": "Réserver avant de venir",
       "reader_question": "Tu souhaites connaître les conditions de participation avant de t’inscrire ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Dimanche 07 mars 2027 de 14h00 à 17h00. L'Ile Verte. 1 avenue Frédéric Mistral - 26110 NYONS. Femmes à partir de 14 ans, débutantes ou pratiquantes. 20 €. Réservation obligatoire. Tenue de sport et bouteille d’eau à prévoir."
     },
     "practical": {
@@ -23631,7 +23631,7 @@
       "email": "morgan.kravmaga@gmail.com",
       "website": "https://kravmagaglobal.fr/ecoles-krav-maga-global-france/krav-maga-global-baronnies/"
     },
-    "generated_at": "2026-12-29T10:58:50.962017+00:00",
+    "generated_at": "2026-12-29T15:05:26.896597+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-e2ac73994d0459b0",
@@ -23661,7 +23661,7 @@
       "why_title": "La préparation à emporter",
       "reader_question": "Quelle place donnes-tu aux épices dans ton rougail ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 13 mars 2027 de 14h00 à 16h30. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 20 €, ou 15 € pour les adhérents. Enfant bienvenu avec un adulte selon le programme organisateur. Boîte hermétique à apporter."
     },
     "practical": {
@@ -23672,7 +23672,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:51.460095+00:00",
+    "generated_at": "2026-12-29T15:05:28.499715+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-c475c3019a8f1640",
@@ -23702,7 +23702,7 @@
       "why_title": "Confirmer l’accueil des enfants",
       "reader_question": "Tu prépares un déguisement pour le Corso ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 20 mars 2027 de 10h00 à 11h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 10 €. Public adulte sur la page de l’organisateur ; la fiche municipale mentionne 5 ans avec un adulte. Accueil des enfants à confirmer auprès de la Maison."
     },
     "practical": {
@@ -23713,7 +23713,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-29T10:58:51.464391+00:00",
+    "generated_at": "2026-12-29T15:05:31.041003+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-52af3f4de90f99b1",
@@ -23743,7 +23743,7 @@
       "why_title": "Un ballotin à emporter",
       "reader_question": "Pour tes chocolats de Pâques, tu choisis plutôt le noir, le lait ou le blanc ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Samedi 20 mars 2027 de 14h00 à 17h00. Maison des Huiles et Olives de France. 40 place de la Libération, 26110 Nyons. 30 €, ou 25 € pour les adhérents. Enfant bienvenu avec un adulte. Prévois une boîte hermétique pour emporter tes chocolats."
     },
     "practical": {
@@ -23754,7 +23754,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-29T10:58:51.464858+00:00",
+    "generated_at": "2026-12-29T15:05:31.437225+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-829c2f3626b8dcb1",
@@ -23793,7 +23793,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:39.428222+00:00",
+    "generated_at": "2026-12-29T15:05:04.109230+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9ca8c5068508a1cf",
@@ -23833,7 +23833,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:42.590999+00:00",
+    "generated_at": "2026-12-29T15:05:10.240785+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-cb4ea91062a2c1f3",
@@ -23872,7 +23872,7 @@
       "email": "gaia.durivau@wanadoo.fr",
       "website": "https://www.les3platanes.com/"
     },
-    "generated_at": "2026-12-29T10:58:44.129496+00:00",
+    "generated_at": "2026-12-29T15:05:14.116930+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-c240345b570064db",
@@ -23910,7 +23910,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:45.347463+00:00",
+    "generated_at": "2026-12-29T15:05:16.558098+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-fcd8f365975abbfd",
@@ -23948,7 +23948,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:45.849664+00:00",
+    "generated_at": "2026-12-29T15:05:16.558665+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-543a1363dbee62f6",
@@ -23986,7 +23986,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:46.426273+00:00",
+    "generated_at": "2026-12-29T15:05:16.559202+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b03ba6fa83714ad5",
@@ -24025,7 +24025,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:46.924962+00:00",
+    "generated_at": "2026-12-29T15:05:16.559629+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-e57f5ed6d1952445",
@@ -24064,7 +24064,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:47.957489+00:00",
+    "generated_at": "2026-12-29T15:05:20.458114+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -24101,7 +24101,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:48.456532+00:00",
+    "generated_at": "2026-12-29T15:05:20.458544+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-39b66cd3383d2f47",
@@ -24140,7 +24140,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-29T10:58:48.955191+00:00",
+    "generated_at": "2026-12-29T15:05:22.326797+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-5ca43642f5afd0f8",
@@ -24179,7 +24179,7 @@
       "email": "gaia.durivau@wanadoo.fr",
       "website": "https://www.les3platanes.com/"
     },
-    "generated_at": "2026-12-29T10:58:49.957232+00:00",
+    "generated_at": "2026-12-29T15:05:23.768414+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -24216,7 +24216,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:37.890298+00:00",
+    "generated_at": "2026-12-29T15:05:02.554731+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-36f2df2f558f0d24",
@@ -24255,7 +24255,7 @@
       "email": "contact@zonart-nyons.fr",
       "website": "https://zonart-nyons.fr"
     },
-    "generated_at": "2026-12-29T10:58:38.407919+00:00",
+    "generated_at": "2026-12-29T15:05:02.770939+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-837f290f3aa1cbbd",
@@ -24293,7 +24293,7 @@
       "email": "contact@zonart-nyons.fr",
       "website": "https://zonart-nyons.fr"
     },
-    "generated_at": "2026-12-29T10:58:38.921116+00:00",
+    "generated_at": "2026-12-29T15:05:03.656247+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-0f4209a0c37a5583",
@@ -24332,7 +24332,7 @@
       "email": "vincenthombeline@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-29T10:58:44.825403+00:00",
+    "generated_at": "2026-12-29T15:05:16.557081+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-d5420d1ef0caf73a",
