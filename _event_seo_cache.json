@@ -2747,21 +2747,21 @@
       "title": "Loto de l’association « Le Trait d’Union »",
       "start_date": "2027-01-17",
       "end_date": "2027-01-17",
-      "summary": "Loto de l'association \"Le Trait d'Union\" dimanche 1er novembre à la Maison de Pays.De nombreux...",
+      "summary": "Le Trait d’Union organise son loto dimanche 17 janvier 2027, de 14 h à 17 h, à la Maison de Pays de Nyons.",
       "categories": [
         "Vie associative"
       ],
       "url": "https://www.nyons.com/agenda/loto-de-lassociation-le-trait-dunion/"
     },
     "editorial": {
-      "seo_title": "Le loto du Trait d’Union à la Maison de Pays de Nyons",
-      "meta_description": "À Nyons, l’association Le Trait d’Union organise son loto le dimanche 1er novembre 2026, de 14h à 17h, à la Maison de Pays.",
-      "intro": "L’association Le Trait d’Union donne rendez-vous à Nyons pour son loto du dimanche 1er novembre 2026. Cette après-midi de jeu se tiendra à la Maison de Pays, sur la promenade de la Digue, de 14h à 17h. Un rendez-vous inscrit dans la vie associative nyonsaise.",
-      "story": "Le loto proposé par l’association Le Trait d’Union prendra place à la Maison de Pays de Nyons. Les participants se retrouveront autour des cartons et des numéros tirés, le temps d’un après-midi consacré à ce jeu populaire. L’événement se déroule le dimanche 1er novembre, de 14h à 17h, au 128 promenade de la Digue.",
-      "why_it_matters": "Ce loto offre un rendez-vous concret de la vie associative à Nyons. C’est une sortie simple, organisée sur un après-midi, qui met à l’honneur un jeu bien connu et l’activité de l’association Le Trait d’Union.",
-      "practical": "Dimanche 1er novembre 2026, de 14h à 17h. Maison de Pays, 128 promenade de la Digue, 26110 Nyons. Contact : 04 75 26 18 90 ou drambure@orange.fr.",
-      "reader_question": "Allez-vous tenter votre chance au loto du Trait d’Union ?",
-      "_fallback": false,
+      "seo_title": "Loto de l’association « Le Trait d’Union » à Nyons",
+      "meta_description": "Le Trait d’Union organise son loto dimanche 17 janvier 2027, de 14 h à 17 h, à la Maison de Pays de Nyons.",
+      "intro": "Le Trait d’Union organise son loto dimanche 17 janvier 2027, de 14 h à 17 h, à la Maison de Pays de Nyons.",
+      "story": "Parmi les lots annoncés figurent cinq nuits à Salou pour quatre personnes avec des entrées à PortAventura World, ainsi qu’une semaine pour six au camping Maiana Resort de La Grande-Motte. Les cartons coûtent 5 € l’unité, 20 € les cinq ou 30 € les huit. Frites, sandwichs, quiches, pizzas, crêpes et gâteaux sont proposés sur place.",
+      "why_it_matters": "Pour cette édition, retiens bien le 17 janvier. La salle se trouve au 128 promenade de la Digue ; tu peux joindre l’association au 04 75 26 18 90 ou au 06 81 93 20 72.",
+      "reader_question": "Avec qui viendras-tu tenter ta chance au loto ?",
+      "_reviewed": "actualisation-2026-12-29",
+      "practical": "Dimanche 17 janvier 2027 de 14h00 à 17h00. Maison de Pays. 128 promenade de la Digue - 26110 NYONS. 5 € le carton, 20 € les cinq, 30 € les huit. Restauration sur place. Contacts : 04 75 26 18 90 et 06 81 93 20 72.",
       "verified_at": "2026-12-27"
     },
     "practical": {
@@ -2772,7 +2772,7 @@
       "email": "drambure@orange.fr",
       "website": ""
     },
-    "generated_at": "2026-09-29T07:38:46.133166+00:00",
+    "generated_at": "2026-12-29T10:58:41.158501+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-f3b9dffff389005d",
@@ -3536,7 +3536,7 @@
       "practical": "Mardi 29 décembre 2026, de 15h à 16h. Renseignements : 04 75 26 50 10 ou l.flouret@nyons.com. Plus d’informations sur theatrerevolt.com.",
       "reader_question": "Envie de retrouver les clés du traîneau avec la cie RêVOLT ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mardi 29 décembre 2026 de 15h00 à 16h00",
@@ -3806,7 +3806,7 @@
       "practical": "Les Rencontres Barjavel ont lieu du vendredi 22 janvier à 9 h au samedi 23 janvier 2027 à 19 h. Contact : 04 75 26 50 36 ou l.flouret@nyons.com.",
       "reader_question": "Connaissiez-vous les liens de René Barjavel avec Nyons ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Du vendredi 22 janvier 2027 de 14h15 au dimanche 24 janvier 2027 à 13h00",
@@ -3868,7 +3868,7 @@
       "title": "Conférence de l’UNTL sur « Les penseurs économiques face à la situation française »",
       "start_date": "2027-04-28",
       "end_date": "2027-04-28",
-      "summary": "Conférence présentée par Gilbert Font, ancien directeur financier.",
+      "summary": "Gilbert Font, ancien directeur financier, intervient à la Maison de Pays mercredi 28 avril 2027, de 18 h à 20 h, pour une conférence de l’UNTL sur les penseurs économiques.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"
@@ -3876,14 +3876,14 @@
       "url": "https://www.nyons.com/agenda/conference-de-luntl-sur-les-penseurs-economiques-face-a-la-situation-francaise/"
     },
     "editorial": {
-      "seo_title": "Conférence UNTL à Nyons sur les penseurs économiques",
-      "meta_description": "À Nyons, l’UNTL propose une conférence de Gilbert Font sur les penseurs économiques face à la situation française, le 3 février 2027.",
-      "intro": "L’UNTL organise à Nyons une conférence consacrée aux « penseurs économiques face à la situation française ». Gilbert Font, ancien directeur financier, présentera cette rencontre inscrite dans les rendez-vous culturels et associatifs de la ville. Elle se tiendra à la Maison de Pays, le mercredi 3 février 2027 en début de soirée.",
-      "story": "Cette conférence propose d’aborder la situation française à travers le regard des penseurs économiques. Gilbert Font en assurera la présentation. Le rendez-vous est porté par l’UNTL et prend place à la Maison de Pays, sur la promenade de la Digue à Nyons. Pendant deux heures, de 18 h à 20 h, la rencontre sera dédiée à ce sujet économique, dans le cadre d’une soirée de culture vivante et de vie associative.",
-      "why_it_matters": "Voilà une sortie pour celles et ceux qui souhaitent consacrer une soirée à la réflexion économique, avec une conférence centrée sur la France et les idées de ses penseurs. La présentation de Gilbert Font donne un cadre précis à ce rendez-vous proposé par l’UNTL à Nyons.",
-      "practical": "Mercredi 3 février 2027, de 18 h à 20 h, à la Maison de Pays, 128 promenade de la Digue, 26110 Nyons. Contact : 04 75 26 41 37 · contact@untl.net · untl.net.",
-      "reader_question": "Souhaitez-vous assister à cette conférence de l’UNTL sur les penseurs économiques ?",
-      "_fallback": false,
+      "seo_title": "Conférence de l’UNTL sur « Les penseurs économiques face à la situation française » à Nyons",
+      "meta_description": "Gilbert Font, ancien directeur financier, intervient à la Maison de Pays mercredi 28 avril 2027, de 18 h à 20 h, pour une conférence de l’UNTL sur les penseurs économiques.",
+      "intro": "Gilbert Font, ancien directeur financier, intervient à la Maison de Pays mercredi 28 avril 2027, de 18 h à 20 h, pour une conférence de l’UNTL sur les penseurs économiques.",
+      "story": "Thomas Piketty, Philippe Aghion et Jean Tirole donnent des lectures différentes de la situation française. La conférence propose de comparer leurs approches et de revenir sur leurs références, notamment Adam Smith, John Maynard Keynes et Milton Friedman. L’objectif annoncé est de mieux distinguer ces théories quand elles interviennent dans le débat public.",
+      "why_it_matters": "L’entrée coûte 5 € aux adhérents qui présentent leur carte et 8 € aux autres participants. Le rendez-vous est fixé au 128 promenade de la Digue. Pour les renseignements : 04 75 26 41 37 ou contact@untl.net.",
+      "reader_question": "Quel économiste aimerais-tu mieux comprendre ?",
+      "_reviewed": "actualisation-2026-12-29",
+      "practical": "Mercredi 28 avril 2027 de 18h00 à 20h00. Maison de Pays. 128 Promenade de la Digue - 26110 NYONS. Adhérents : 5 € sur présentation de la carte. Non-adhérents : 8 €. Date confirmée par l’annonce municipale : 28 avril 2027, de 18 h à 20 h.",
       "verified_at": "2026-12-27"
     },
     "practical": {
@@ -3894,7 +3894,7 @@
       "email": "contact@untl.net",
       "website": "http://www.untl.net"
     },
-    "generated_at": "2026-09-29T07:40:40.238332+00:00",
+    "generated_at": "2026-12-29T10:58:51.666164+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-f31a6b7196fb3789",
@@ -7705,7 +7705,7 @@
       "practical": "Dimanche 18 avril 2027, de 8h à 18h. Premier tour des élections présidentielles à Nyons.",
       "reader_question": "Avez-vous noté la date du premier tour dans votre agenda ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 18 avril 2027 de 08h00 à 18h00",
@@ -7743,7 +7743,7 @@
       "practical": "Dimanche 2 mai 2027, de 8 h à 18 h.",
       "reader_question": "Prévoyez-vous de voter lors du second tour le 2 mai 2027 ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 02 mai 2027 de 08h00 à 18h00",
@@ -8010,7 +8010,7 @@
       "practical": "Mardi 12 janvier 2027, de 18h30 à 20h00, à la Maison de Pays. Renseignements : 04 75 26 50 00.",
       "reader_question": "Serez-vous présent à la cérémonie des vœux de la mairie le 12 janvier ?",
       "_fallback": false,
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mardi 12 janvier 2027 de 18h30 à 20h00",
@@ -14941,7 +14941,7 @@
       "reader_question": "Quelle création avez-vous remarquée aux Pépites du 31 ?",
       "_reviewed": "december-2026-12-02",
       "practical": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie. Galerie \"Les Pépites du 31\". 31 rue des Déportés - 26110 NYONS.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
@@ -14951,7 +14951,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:24:48.742426+00:00",
+    "generated_at": "2026-12-29T10:58:36.653121+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b7978bc5a169f929",
@@ -15437,7 +15437,7 @@
       "email": "comitefetesnyons@orange.fr",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:24:49.361421+00:00",
+    "generated_at": "2026-12-29T10:58:36.853249+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-86c68e2972cd8b74",
@@ -19743,7 +19743,7 @@
       "reader_question": "Connais-tu déjà les chansons de l’album « Premières Lignes » ?",
       "_reviewed": "additional-january-2026-12-15",
       "practical": "Vendredi 29 janvier 2027 de 20 h à 22 h. Maison de Pays. 128 Promenade de la Digue - 26110 NYONS.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 29 janvier 2027 de 20 h à 22 h.",
@@ -19753,7 +19753,7 @@
       "email": "",
       "website": "https://www.ingridcourreges.com/nos-prochains-rdv"
     },
-    "generated_at": "2026-12-27T13:25:05.661683+00:00",
+    "generated_at": "2026-12-29T10:58:44.632731+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9787d4ef82fd384c",
@@ -19895,7 +19895,7 @@
       "reader_question": "Quelle question souhaites-tu poser lors de cette réunion ?",
       "_reviewed": "additional-january-2026-12-15",
       "practical": "Jeudi 21 janvier 2027 de 18 h à 20 h. Hôtel de ville de Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 21 janvier 2027 de 18 h à 20 h.",
@@ -19905,7 +19905,7 @@
       "email": "o.morin@nyons.com",
       "website": "https://www.baronnies-provencales.fr/projet/obligations-legales-de-debroussaillement-old/"
     },
-    "generated_at": "2026-12-27T13:25:00.872041+00:00",
+    "generated_at": "2026-12-29T10:58:42.197766+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-833f813476b0b650",
@@ -19971,7 +19971,7 @@
       "reader_question": "Qu’aimerais-tu demander à l’intervenante avant cette séance ?",
       "_reviewed": "additional-january-2026-12-15",
       "practical": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30. Collectif Le Papillon. 10, avenue Jules-Bernard, 26110 Nyons.",
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 2 janvier 2027 de 10 h 30 à 11 h 30.",
@@ -19981,7 +19981,7 @@
       "email": "djilanab@yahoo.fr",
       "website": "https://www.annabeldjila.com/les-ateliers/"
     },
-    "generated_at": "2026-12-27T13:24:50.215812+00:00",
+    "generated_at": "2026-12-29T10:58:37.374613+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3790385d8fc6b4ae",
@@ -20010,7 +20010,7 @@
       "practical": "Mercredi 13 janvier 2027 de 17h00 à 19h00.",
       "reader_question": "Avez-vous déjà assisté à une séance du conseil municipal de Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "_reviewed": "title-correction-2026-12-15"
     },
     "practical": {
@@ -20021,7 +20021,7 @@
       "email": "servicejeunesse@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:24:57.082905+00:00",
+    "generated_at": "2026-12-29T10:58:41.155868+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-16728c111b944d3b",
@@ -20060,7 +20060,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:24:58.310939+00:00",
+    "generated_at": "2026-12-29T10:58:41.157152+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-2d6f06fb98431a44",
@@ -20099,7 +20099,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:25:02.669087+00:00",
+    "generated_at": "2026-12-29T10:58:43.102572+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-864726741263ac8c",
@@ -20130,7 +20130,7 @@
       "meta_description": "Feydeau à Nyons le 9 janvier 2027 : Joëlle David et Éric Nicol à l’Électron Libre, à 20 h 30. Pièces, tarifs et réservation.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Samedi 9 janvier 2027 de 20 h 30 à 22 h. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 9 janvier 2027 de 20 h 30 à 22 h.",
@@ -20140,7 +20140,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/il-court-il-court-le-feydeau1"
     },
-    "generated_at": "2026-12-27T13:24:54.089647+00:00",
+    "generated_at": "2026-12-29T10:58:39.937754+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-06660bc77c77f08d",
@@ -20171,7 +20171,7 @@
       "meta_description": "Joëlle David joue Gervaise à l’Électron Libre de Nyons le 10 janvier 2027 à 16 h. Texte de Pierrette Dupoyet, tarifs et réservation.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Dimanche 10 janvier 2027 de 16 h à 17 h 30. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 10 janvier 2027 de 16 h à 17 h 30.",
@@ -20181,7 +20181,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/he-toi-gervaise1"
     },
-    "generated_at": "2026-12-27T13:24:54.481162+00:00",
+    "generated_at": "2026-12-29T10:58:40.443790+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-07d3daf805884af7",
@@ -20212,7 +20212,7 @@
       "meta_description": "Par la fenêtre à Nyons le 17 janvier 2027 à 17 h : deux textes de Philippe Minyana et Alan Bennett, avec Nicole Paris. Tarifs et réservation.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Dimanche 17 janvier 2027 à 17 h ; créneau municipal jusqu’à 18 h 15. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Dimanche 17 janvier 2027 à 17 h ; créneau municipal jusqu’à 18 h 15.",
@@ -20222,7 +20222,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/par-la-fenetre"
     },
-    "generated_at": "2026-12-27T13:24:59.303978+00:00",
+    "generated_at": "2026-12-29T10:58:41.698892+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-888ec616b3adcc0d",
@@ -20253,7 +20253,7 @@
       "meta_description": "Catch Impro à Nyons le 23 janvier 2027 à 20 h 30 : deux duos, les thèmes du public et un vote à chaque manche. Tarifs et réservation.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Samedi 23 janvier 2027 de 20 h 30 à 21 h 50. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 23 janvier 2027 de 20 h 30 à 21 h 50.",
@@ -20263,7 +20263,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/catch-impro16"
     },
-    "generated_at": "2026-12-27T13:25:02.276309+00:00",
+    "generated_at": "2026-12-29T10:58:43.101831+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-dbaef97a568eef2b",
@@ -20294,7 +20294,7 @@
       "meta_description": "Chers parents à Nyons le 6 février 2027 à 20 h 30, date annoncée par l’Électron Libre. Comédie familiale, tarifs et réservation.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Samedi 6 février 2027 de 20 h 30 à 22 h. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons. Date du théâtre retenue : 6 février 2027 ; l’annonce municipale affiche encore le 23 janvier.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 6 février 2027 de 20 h 30 à 22 h.",
@@ -20304,7 +20304,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/chers-parents11"
     },
-    "generated_at": "2026-12-27T13:25:08.519269+00:00",
+    "generated_at": "2026-12-29T10:58:47.450065+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-30c137d22c0c8084",
@@ -20336,7 +20336,7 @@
       "meta_description": "Stage de théâtre à Nyons du 23 au 25 février 2027, pour les 6–16 ans, avec Marion Lévy. Horaires, pique-nique et tarifs de 90 à 100 €.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Les 23, 24 et 25 février 2027, de 9 h 30 à 12 h puis de 14 h à 16 h. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons. Tarif : 100 €, ou 90 € pour les adhérents. De 6 à 16 ans. Pique-nique possible sur place. Présentation aux familles le 25 février à 16 h ; heure de fin non précisée.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Les 23, 24 et 25 février 2027, de 9 h 30 à 12 h puis de 14 h à 16 h.",
@@ -20346,7 +20346,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/stage-theatre-jeunes1"
     },
-    "generated_at": "2026-12-27T13:25:13.510867+00:00",
+    "generated_at": "2026-12-29T10:58:49.451822+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-e8d5f52faf282aa2",
@@ -20378,7 +20378,7 @@
       "meta_description": "Où est passé Doudou ? à Nyons le 26 février 2027 à 10 h 30. Spectacle participatif dès 2 ans, 40 minutes, 6 € la place.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Vendredi 26 février 2027 de 10 h 30 à 11 h 10. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 26 février 2027 de 10 h 30 à 11 h 10.",
@@ -20388,7 +20388,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/sur-la-piste-de-doudou3"
     },
-    "generated_at": "2026-12-27T13:25:15.271050+00:00",
+    "generated_at": "2026-12-29T10:58:50.453047+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-ba0e0c48a923c9db",
@@ -20420,7 +20420,7 @@
       "meta_description": "Où est passé Doudou ? à Nyons le 3 mars 2027 à 10 h 30 : une recherche avec les enfants, dès 2 ans. Durée : 40 minutes ; tarif : 6 €.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Mercredi 3 mars 2027 de 10 h 30 à 11 h 10. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 3 mars 2027 de 10 h 30 à 11 h 10.",
@@ -20430,7 +20430,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/sur-la-piste-de-doudou4"
     },
-    "generated_at": "2026-12-27T13:25:16.483901+00:00",
+    "generated_at": "2026-12-29T10:58:50.960108+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9bb2b6881636b6a0",
@@ -20461,7 +20461,7 @@
       "meta_description": "Dans mon H.L.M. à Nyons le 12 mars 2027 à 20 h 30 : trois familles et des scènes improvisées avec les idées du public. Tarifs et réservation.",
       "_reviewed": "electron-libre-2026-12-17",
       "practical": "Vendredi 12 mars 2027 de 20 h 30 à 21 h 45. Théâtre de l’Électron Libre. 70, allée Édouard-Farnier, zone des Laurons, 26110 Nyons.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 12 mars 2027 de 20 h 30 à 21 h 45.",
@@ -20471,7 +20471,7 @@
       "email": "eeckhout.patricia@orange.fr",
       "website": "https://www.billetweb.fr/impro-dans-mon-hlm"
     },
-    "generated_at": "2026-12-27T13:25:19.090678+00:00",
+    "generated_at": "2026-12-29T10:58:51.459157+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-cfa9503976c81735",
@@ -21767,7 +21767,7 @@
       "email": "cl26-3007@francepetanque.com",
       "website": "https://www.nyons-petanque.com/"
     },
-    "generated_at": "2026-12-27T13:24:50.215389+00:00",
+    "generated_at": "2026-12-29T10:58:36.854852+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-4fee07c11458f07c",
@@ -21952,7 +21952,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:24:51.970174+00:00",
+    "generated_at": "2026-12-29T10:58:38.409293+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-434fbb6c57b4ce24",
@@ -21992,7 +21992,7 @@
       "email": "contact@larboretum.co",
       "website": "https://www.larboretum.co/paule-reemploie/"
     },
-    "generated_at": "2026-12-27T13:24:55.560480+00:00",
+    "generated_at": "2026-12-29T10:58:40.445066+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-30a9ee0eb10a47bc",
@@ -22878,7 +22878,7 @@
       "email": "ccas@nyons.com",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:24:57.271602+00:00",
+    "generated_at": "2026-12-29T10:58:41.156294+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-86d00de3b653928c",
@@ -22919,7 +22919,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-27T13:24:58.099034+00:00",
+    "generated_at": "2026-12-29T10:58:41.156619+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-50604397bb6877d0",
@@ -23105,7 +23105,7 @@
       "email": "",
       "website": "https://www.cinema-arlequin.fr/"
     },
-    "generated_at": "2026-12-27T13:24:59.497436+00:00",
+    "generated_at": "2026-12-29T10:58:41.699793+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-fe9c812ecfa36d8c",
@@ -23146,7 +23146,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:01.886142+00:00",
+    "generated_at": "2026-12-29T10:58:42.591614+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-65de34d581a91a75",
@@ -23185,7 +23185,7 @@
       "email": "usbn.nyons@gmail.com",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:25:03.675829+00:00",
+    "generated_at": "2026-12-29T10:58:43.103826+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-883720ddcd84209c",
@@ -23214,7 +23214,7 @@
       "why_title": "Les étapes de la matinée",
       "reader_question": "Tu recherches le lieu du premier rassemblement ou celui du recueillement à Roumanille ?",
       "_reviewed": "agenda-2026-12-21",
-      "verified_at": "2026-12-27",
+      "verified_at": "2026-12-29",
       "practical": "Mercredi 27 janvier 2027 de 10h30 à 12h00. Square des Récollets. Promenade de la Digue, 26110 Nyons. Rassemblement au square des Récollets, promenade de la Digue. Recueillement devant la plaque du Souvenir de l’ancien collège Roumanille, puis verre de l’amitié sous le préau de la salle Roumanille."
     },
     "practical": {
@@ -23225,7 +23225,7 @@
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-27T13:25:04.892074+00:00",
+    "generated_at": "2026-12-29T10:58:43.621948+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3d5e2fdd4cfedd93",
@@ -23266,7 +23266,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-27T13:25:08.905578+00:00",
+    "generated_at": "2026-12-29T10:58:47.450942+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3df29ff75d30a701",
@@ -23307,7 +23307,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:09.097858+00:00",
+    "generated_at": "2026-12-29T10:58:47.451387+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-6fafc95f48a49378",
@@ -23348,7 +23348,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-creatifs/"
     },
-    "generated_at": "2026-12-27T13:25:10.595185+00:00",
+    "generated_at": "2026-12-29T10:58:48.456996+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-0cf887d1fdb094ef",
@@ -23389,7 +23389,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:10.810152+00:00",
+    "generated_at": "2026-12-29T10:58:48.457518+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-3ab1185a96847096",
@@ -23430,7 +23430,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:12.124639+00:00",
+    "generated_at": "2026-12-29T10:58:48.459141+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-c5c4597054cdb689",
@@ -23471,7 +23471,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-creatifs/"
     },
-    "generated_at": "2026-12-27T13:25:14.188834+00:00",
+    "generated_at": "2026-12-29T10:58:49.452717+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-a08f5b92b698b722",
@@ -23512,7 +23512,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:14.590171+00:00",
+    "generated_at": "2026-12-29T10:58:49.453264+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -23551,7 +23551,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:15.674147+00:00",
+    "generated_at": "2026-12-29T10:58:50.453846+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -23590,7 +23590,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-27T13:25:17.156519+00:00",
+    "generated_at": "2026-12-29T10:58:50.960819+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-4ea3710fc710c64b",
@@ -23631,7 +23631,7 @@
       "email": "morgan.kravmaga@gmail.com",
       "website": "https://kravmagaglobal.fr/ecoles-krav-maga-global-france/krav-maga-global-baronnies/"
     },
-    "generated_at": "2026-12-27T13:25:17.940644+00:00",
+    "generated_at": "2026-12-29T10:58:50.962017+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-e2ac73994d0459b0",
@@ -23672,7 +23672,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:19.471222+00:00",
+    "generated_at": "2026-12-29T10:58:51.460095+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-c475c3019a8f1640",
@@ -23713,7 +23713,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-cosmetiques/"
     },
-    "generated_at": "2026-12-27T13:25:22.501418+00:00",
+    "generated_at": "2026-12-29T10:58:51.464391+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-52af3f4de90f99b1",
@@ -23754,7 +23754,7 @@
       "email": "oliveetsens@gmail.com",
       "website": "https://maisondeshuilesetolives.fr/ateliers/ateliers-culinaires/"
     },
-    "generated_at": "2026-12-27T13:25:23.237772+00:00",
+    "generated_at": "2026-12-29T10:58:51.464858+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-829c2f3626b8dcb1",
@@ -23783,7 +23783,7 @@
       "practical": "Samedi 09 janvier 2027 de 11h00 à 12h00, Médiathèque, 9 rue Albin Vilhet, à Nyons. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 09 janvier 2027 de 11h00 à 12h00",
@@ -23793,7 +23793,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:24:53.651947+00:00",
+    "generated_at": "2026-12-29T10:58:39.428222+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-9ca8c5068508a1cf",
@@ -23823,7 +23823,7 @@
       "practical": "Vendredi 22 janvier 2027 de 18h00 à 22h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Vendredi 22 janvier 2027 de 18h00 à 22h00",
@@ -23833,7 +23833,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:01.072049+00:00",
+    "generated_at": "2026-12-29T10:58:42.590999+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-cb4ea91062a2c1f3",
@@ -23862,7 +23862,7 @@
       "practical": "Jeudi 28 janvier 2027 de 19h00 à 21h00, Les 3 Platanes, 63 rue de la Maladrerie - 26110 NYONS. Renseignements : 06 20 04 60 99 ou gaia.durivau@wanadoo.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 28 janvier 2027 de 19h00 à 21h00",
@@ -23872,7 +23872,7 @@
       "email": "gaia.durivau@wanadoo.fr",
       "website": "https://www.les3platanes.com/"
     },
-    "generated_at": "2026-12-27T13:25:05.274581+00:00",
+    "generated_at": "2026-12-29T10:58:44.129496+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-c240345b570064db",
@@ -23900,7 +23900,7 @@
       "practical": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Quel détail vous retient devant une œuvre : sa couleur, sa matière ou le sujet représenté ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00",
@@ -23910,7 +23910,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:05.854982+00:00",
+    "generated_at": "2026-12-29T10:58:45.347463+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-fcd8f365975abbfd",
@@ -23938,7 +23938,7 @@
       "practical": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Quel détail vous retient devant une œuvre : sa couleur, sa matière ou le sujet représenté ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Du mardi 02 février 2027 de 13h30 au samedi 27 février 2027 à 18h00",
@@ -23948,7 +23948,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:05.855435+00:00",
+    "generated_at": "2026-12-29T10:58:45.849664+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-543a1363dbee62f6",
@@ -23976,7 +23976,7 @@
       "practical": "Mercredi 03 février 2027 de 10h30 à 12h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mercredi 03 février 2027 de 10h30 à 12h00",
@@ -23986,7 +23986,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:05.855823+00:00",
+    "generated_at": "2026-12-29T10:58:46.426273+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-b03ba6fa83714ad5",
@@ -24015,7 +24015,7 @@
       "practical": "Samedi 06 février 2027 de 14h30 à 17h30, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 06 février 2027 de 14h30 à 17h30",
@@ -24025,7 +24025,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:05.856147+00:00",
+    "generated_at": "2026-12-29T10:58:46.924962+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-e57f5ed6d1952445",
@@ -24054,7 +24054,7 @@
       "practical": "Samedi 13 février 2027 de 11h00 à 12h00, Médiathèque, 9 rue Albin Vilhet, à Nyons. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Samedi 13 février 2027 de 11h00 à 12h00",
@@ -24064,7 +24064,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:10.169486+00:00",
+    "generated_at": "2026-12-29T10:58:47.957489+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -24091,7 +24091,7 @@
       "practical": "Mardi 16 février 2027 de 15h00 à 17h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mardi 16 février 2027 de 15h00 à 17h00",
@@ -24101,7 +24101,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:10.169803+00:00",
+    "generated_at": "2026-12-29T10:58:48.456532+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-39b66cd3383d2f47",
@@ -24130,7 +24130,7 @@
       "practical": "Mardi 23 février 2027 de 15h00 à 18h00, Médiathèque, 9 rue Albin Vilhet - 26110 NYONS. Renseignements : 04 75 26 48 26 ou mddp-nyons@ladrome.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Mardi 23 février 2027 de 15h00 à 18h00",
@@ -24140,7 +24140,7 @@
       "email": "mddp-nyons@ladrome.fr",
       "website": "https://mediatheque.ladrome.fr/nyons/accueil-drome-provencale.aspx?_lg=fr-FR"
     },
-    "generated_at": "2026-12-27T13:25:12.817966+00:00",
+    "generated_at": "2026-12-29T10:58:48.955191+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
     "anecdote_id": "topic-5ca43642f5afd0f8",
@@ -24169,7 +24169,7 @@
       "practical": "Jeudi 25 février 2027 de 19h00 à 21h00, Les 3 Platanes, 63 rue de la Maladrerie - 26110 NYONS. Renseignements : 06 20 04 60 99 ou gaia.durivau@wanadoo.fr.",
       "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
       "_fallback": true,
-      "verified_at": "2026-12-26"
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 25 février 2027 de 19h00 à 21h00",
@@ -24179,7 +24179,7 @@
       "email": "gaia.durivau@wanadoo.fr",
       "website": "https://www.les3platanes.com/"
     },
-    "generated_at": "2026-12-27T13:25:14.591024+00:00",
+    "generated_at": "2026-12-29T10:58:49.957232+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10
   },
@@ -24190,7 +24190,7 @@
       "title": "« Un de Baumugnes » : Une heure avec Jean Giono",
       "start_date": "2027-01-07",
       "end_date": "2027-01-07",
-      "summary": "Lecture par Marc-Henri Boisse",
+      "summary": "Marc-Henri Boisse donne rendez-vous jeudi 7 janvier à 18 h, salle 3 de la Maison de Pays, pour une lecture d’Un de Baumugnes.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"
@@ -24199,27 +24199,143 @@
     },
     "editorial": {
       "seo_title": "« Un de Baumugnes » : Une heure avec Jean Giono à Nyons",
-      "meta_description": "« Un de Baumugnes » : Une heure avec Jean Giono : Jeudi 07 janvier 2027 de 18h00 à 19h00. Maison de Pays (salle 3), 128 proemande de la Digue - 26110 NYONS",
-      "intro": "« Un de Baumugnes » : Une heure avec Jean Giono : rendez-vous à Nyons le 7 janvier 2027. Lecture par Marc-Henri Boisse",
-      "story": "Lecture par Marc-Henri Boisse. Un de Baumugnes Une heure avec Jules Verne. Participation au chapeau. Réservation souhaitée au",
-      "why_it_matters": "Le programme de ce rendez-vous est présenté ci-dessus avec ses informations concrètes. Pour une précision sur l’accueil ou les conditions de participation, utilisez le contact de l’organisation lorsqu’il est indiqué.",
-      "practical": "Jeudi 07 janvier 2027 de 18h00 à 19h00, Maison de Pays (salle 3), 128 proemande de la Digue - 26110 NYONS. Renseignements : 06 87 48 90 14.",
-      "reader_question": "Avez-vous déjà participé à ce rendez-vous à Nyons ?",
-      "_fallback": true,
-      "verified_at": "2026-12-24"
+      "meta_description": "Marc-Henri Boisse donne rendez-vous jeudi 7 janvier à 18 h, salle 3 de la Maison de Pays, pour une lecture d’Un de Baumugnes.",
+      "intro": "Marc-Henri Boisse donne rendez-vous jeudi 7 janvier à 18 h, salle 3 de la Maison de Pays, pour une lecture d’Un de Baumugnes.",
+      "story": "Cette heure de lecture est annoncée sous le titre « Une heure avec Jean Giono ». Elle se termine à 19 h. La participation se fait au chapeau et il est souhaité de réserver sa place au 06 87 48 90 14. Pour trouver la salle, entre à la Maison de Pays, au 128 promenade de la Digue.",
+      "why_it_matters": "Un livre, une voix et une heure d’écoute : le rendez-vous est consacré à Un de Baumugnes, lu par Marc-Henri Boisse.",
+      "reader_question": "As-tu déjà écouté un texte de Giono lu à voix haute ?",
+      "_reviewed": "actualisation-2026-12-29",
+      "practical": "Jeudi 07 janvier 2027 de 18h00 à 19h00. Maison de Pays — salle 3. 128 promenade de la Digue, 26110 Nyons. Participation au chapeau. Réservation souhaitée au 06 87 48 90 14.",
+      "verified_at": "2026-12-29"
     },
     "practical": {
       "date_time": "Jeudi 07 janvier 2027 de 18h00 à 19h00",
-      "location_name": "",
-      "address": "Maison de Pays (salle 3), 128 proemande de la Digue - 26110 NYONS",
+      "location_name": "Maison de Pays — salle 3",
+      "address": "128 promenade de la Digue, 26110 Nyons",
       "phone": "06 87 48 90 14",
       "email": "",
       "website": ""
     },
-    "generated_at": "2026-12-26T13:11:53.539323+00:00",
+    "generated_at": "2026-12-29T10:58:37.890298+00:00",
     "model": "gpt-5.6-terra",
     "prompt_version": 10,
-    "anecdote_id": "topic-08f84972ceec4b7f",
+    "anecdote_id": "topic-36f2df2f558f0d24",
+    "anecdote_assignment_version": 101
+  },
+  "https://www.nyons.com/agenda/vernissage-noir-jaune-afterwork-et-scene-ouverte/": {
+    "hash": "950081fd58fb34d42b946380dc1a17f5128b33284a883f4a3c0b779b5e58f1ce",
+    "slug": "vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08",
+    "event": {
+      "title": "Vernissage « Noir & Jaune », afterwork et scène ouverte",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "summary": "Vendredi 8 janvier, Zon’Art ouvre à 17 h 30 pour découvrir les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le bar et une scène ouverte.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/vernissage-noir-jaune-afterwork-et-scene-ouverte/"
+    },
+    "editorial": {
+      "seo_title": "Vernissage « Noir & Jaune », afterwork et scène ouverte à Nyons",
+      "meta_description": "Vendredi 8 janvier, Zon’Art ouvre à 17 h 30 pour découvrir les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le bar et une scène ouverte.",
+      "intro": "Vendredi 8 janvier, Zon’Art ouvre à 17 h 30 pour découvrir les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le bar et une scène ouverte.",
+      "story": "L’exposition s’appelle « Noir & Jaune ». Son vernissage accompagne cette première soirée à Zon’Art, dans la zone des Laurons. La scène accueille ceux qui souhaitent proposer un morceau, chanter ou danser ; on peut aussi venir écouter. L’entrée est gratuite et un parking est disponible sur place.",
+      "why_it_matters": "Distingue bien les deux rendez-vous : la soirée se termine samedi 9 janvier à 2 h, tandis que les dessins restent exposés jusqu’au 20 février, en accès libre. L’annonce ne donne pas les horaires quotidiens de visite.",
+      "reader_question": "Tu viendras regarder les dessins, écouter ou proposer quelque chose sur scène ?",
+      "_reviewed": "actualisation-2026-12-29",
+      "practical": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00. Zon'Art. 380 rue du Docteur André Dion, 26110 Nyons. Entrée gratuite. Exposition visible jusqu’au 20 février 2027 ; ses horaires de visite ne sont pas détaillés. Parking sur place.",
+      "verified_at": "2026-12-29"
+    },
+    "practical": {
+      "date_time": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00",
+      "location_name": "Zon'Art",
+      "address": "380 rue du Docteur André Dion, 26110 Nyons",
+      "phone": "0686152437",
+      "email": "contact@zonart-nyons.fr",
+      "website": "https://zonart-nyons.fr"
+    },
+    "generated_at": "2026-12-29T10:58:38.407919+00:00",
+    "model": "gpt-5.6-terra",
+    "prompt_version": 10,
+    "anecdote_id": "topic-837f290f3aa1cbbd",
+    "anecdote_assignment_version": 101
+  },
+  "https://www.nyons.com/agenda/salsa-et-soiree-sbk-avec-dj-benoit/": {
+    "hash": "9c5e7cc8a892ed9da66410545c9a10e4120422428b378f6ffc9e10373910e16c",
+    "slug": "salsa-et-soiree-sbk-avec-dj-benoit-2027-01-09",
+    "event": {
+      "title": "Salsa et soirée SBK avec DJ Benoit",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "summary": "La soirée dansante du samedi 9 janvier commence à 20 h 30 chez Zon’Art, avec Aline et Jérémy pour la salsa. DJ Benoit prend le relais à 21 h.",
+      "categories": [
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/salsa-et-soiree-sbk-avec-dj-benoit/"
+    },
+    "editorial": {
+      "seo_title": "Salsa et soirée SBK avec DJ Benoit à Nyons",
+      "meta_description": "La soirée dansante du samedi 9 janvier commence à 20 h 30 chez Zon’Art, avec Aline et Jérémy pour la salsa. DJ Benoit prend le relais à 21 h.",
+      "intro": "La soirée dansante du samedi 9 janvier commence à 20 h 30 chez Zon’Art, avec Aline et Jérémy pour la salsa. DJ Benoit prend le relais à 21 h.",
+      "story": "La seconde partie de la soirée réunit trois danses : salsa, bachata et kizomba. Le bar sera ouvert, et la fin est annoncée à 2 h du matin, donc le dimanche 10 janvier. Pour venir, retiens l’adresse du 380 rue du Docteur André-Dion, dans la zone des Laurons ; un parking est disponible sur place.",
+      "why_it_matters": "L’entrée est payante. Zon’Art annonce ensuite ce rendez-vous SBK chaque deuxième samedi du mois ; cette fiche concerne la soirée des 9 et 10 janvier.",
+      "reader_question": "Salsa, bachata ou kizomba : quelle danse te donne envie de sortir ?",
+      "_reviewed": "actualisation-2026-12-29",
+      "practical": "Du samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 2027 à 02h00. Zon'Art. 380 rue du Docteur André Dion, 26110 Nyons. Entrée payante. Bar ouvert et parking sur place. Animation salsa à 20 h 30, soirée SBK à 21 h, fin le 10 janvier à 2 h.",
+      "verified_at": "2026-12-29"
+    },
+    "practical": {
+      "date_time": "Du samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 2027 à 02h00",
+      "location_name": "Zon'Art",
+      "address": "380 rue du Docteur André Dion, 26110 Nyons",
+      "phone": "0686152437",
+      "email": "contact@zonart-nyons.fr",
+      "website": "https://zonart-nyons.fr"
+    },
+    "generated_at": "2026-12-29T10:58:38.921116+00:00",
+    "model": "gpt-5.6-terra",
+    "prompt_version": 10,
+    "anecdote_id": "topic-0f4209a0c37a5583",
+    "anecdote_assignment_version": 101
+  },
+  "https://www.nyons.com/agenda/concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome/": {
+    "hash": "a848a57b3c6f70f4299894241ec4a9adf030b5854c8b8d400ded66032b96a3e9",
+    "slug": "concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome-2027-01-31",
+    "event": {
+      "title": "Concert de l’Orchestre Symphonique de la Vallée de la Drôme",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "summary": "L’Orchestre symphonique de la Vallée de la Drôme joue à l’église Saint-Vincent de Nyons le dimanche 31 janvier, de 16 h à 18 h, sous la direction de Yohann Recoules.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome/"
+    },
+    "editorial": {
+      "seo_title": "Concert de l’Orchestre Symphonique de la Vallée de la Drôme à Nyons",
+      "meta_description": "L’Orchestre symphonique de la Vallée de la Drôme joue à l’église Saint-Vincent de Nyons le dimanche 31 janvier, de 16 h à 18 h, sous la direction de Yohann Recoules.",
+      "intro": "L’Orchestre symphonique de la Vallée de la Drôme joue à l’église Saint-Vincent de Nyons le dimanche 31 janvier, de 16 h à 18 h, sous la direction de Yohann Recoules.",
+      "story": "Haydn occupe une place dans ce programme, avec le concerto pour violoncelle et une pièce des Sept dernières paroles du Christ. Pour ce concert, les musiciens se présentent dans une formation plus resserrée que celle réunie pour Carmen. La présentation de l’ensemble retrace aussi sa naissance au printemps 2025 et ses liens avec les musiciens du territoire, de Valence au Haut-Diois.",
+      "why_it_matters": "La fiche municipale indique l’église Saint-Vincent et donne le courriel vincenthombeline@gmail.com pour les renseignements. Le document joint permet de découvrir l’orchestre, ses projets et le parcours de son directeur musical.",
+      "reader_question": "Connaissais-tu déjà cet orchestre de la vallée de la Drôme ?",
+      "_reviewed": "actualisation-2026-12-29",
+      "practical": "Dimanche 31 janvier 2027 de 16h00 à 18h00. Église Saint Vincent. Nyons.",
+      "verified_at": "2026-12-29"
+    },
+    "practical": {
+      "date_time": "Dimanche 31 janvier 2027 de 16h00 à 18h00",
+      "location_name": "Église Saint Vincent",
+      "address": "Nyons",
+      "phone": "",
+      "email": "vincenthombeline@gmail.com",
+      "website": ""
+    },
+    "generated_at": "2026-12-29T10:58:44.825403+00:00",
+    "model": "gpt-5.6-terra",
+    "prompt_version": 10,
+    "anecdote_id": "topic-d5420d1ef0caf73a",
     "anecdote_assignment_version": 101
   }
 }

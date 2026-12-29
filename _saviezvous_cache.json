@@ -2050,12 +2050,36 @@
       "source_url": "https://www.nyons.com/agenda/apres-midi-jeux/"
     },
     "un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07": {
-      "text": "À retenir pour « Un de Baumugnes » : Une heure avec Jean Giono : Lecture par Marc-Henri Boisse. Un de Baumugnes Une heure avec Jules Verne. Participation au chapeau. Réservation souhaitée au",
+      "text": "À retenir pour « Un de Baumugnes » : Une heure avec Jean Giono : La participation se fait au chapeau et il est souhaité de réserver sa place au 06 87 48 90 14.",
       "source_label": "Ville de Nyons — repère dans le programme annoncé",
       "model": "official-programme",
       "version": 1,
-      "generated_at": "2026-12-24T13:58:46.685008+00:00",
+      "generated_at": "2026-12-29T10:58:53.383858+00:00",
       "source_url": "https://www.nyons.com/agenda/un-de-baumugnes-une-heure-avec-jean-giono/"
+    },
+    "vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08": {
+      "text": "À retenir pour Vernissage « Noir & Jaune », afterwork et scène ouverte : La scène accueille ceux qui souhaitent proposer un morceau, chanter ou danser ; on peut aussi venir écouter.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-29T10:58:53.384824+00:00",
+      "source_url": "https://www.nyons.com/agenda/vernissage-noir-jaune-afterwork-et-scene-ouverte/"
+    },
+    "salsa-et-soiree-sbk-avec-dj-benoit-2027-01-09": {
+      "text": "À retenir pour Salsa et soirée SBK avec DJ Benoit : Le bar sera ouvert, et la fin est annoncée à 2 h du matin, donc le dimanche 10 janvier.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-29T10:58:53.387175+00:00",
+      "source_url": "https://www.nyons.com/agenda/salsa-et-soiree-sbk-avec-dj-benoit/"
+    },
+    "concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome-2027-01-31": {
+      "text": "À retenir pour Concert de l’Orchestre Symphonique de la Vallée de la Drôme : La présentation de l’ensemble retrace aussi sa naissance au printemps 2025 et ses liens avec les musiciens du territoire, de Valence au Haut-Diois.",
+      "source_label": "Ville de Nyons — repère dans le programme annoncé",
+      "model": "official-programme",
+      "version": 1,
+      "generated_at": "2026-12-29T10:58:53.400912+00:00",
+      "source_url": "https://www.nyons.com/agenda/concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome/"
     }
   }
 }

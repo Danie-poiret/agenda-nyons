@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08-20270108@ag
+ enda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270108T173000
+DTEND;TZID=Europe/Paris:20270109T020000
+SUMMARY:Vernissage « Noir & Jaune »\, afterwork et scène ouverte
+LOCATION:Zon'Art — 380 rue du Docteur André Dion\, 26110 Nyons
+DESCRIPTION:Vendredi 8 janvier\, Zon’Art ouvre à 17 h 30 pour découvrir
+  les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le
+  bar et une scène ouverte.\nDu vendredi 08 janvier 2027 de 17h30 au samed
+ i 09 janvier 2027 à 02h00
+URL:https://agenda.vivreanyons.fr/evenements/vernissage-noir-jaune-afterwor
+ k-et-scene-ouverte-2027-01-08/
+END:VEVENT
+END:VCALENDAR

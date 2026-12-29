@@ -1,16 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07@agenda.vivreanyons.fr
-DTSTAMP:20261227T132531Z
+UID:un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07-20270107@agenda.vi
+ vreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20270107T180000
 DTEND;TZID=Europe/Paris:20270107T190000
 SUMMARY:« Un de Baumugnes » : Une heure avec Jean Giono
-DESCRIPTION:Lecture par Marc-Henri Boisse\nhttps://agenda.vivreanyons.fr/evenements/un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07/
-LOCATION:Maison de Pays (salle 3)\, 128 proemande de la Digue - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07/
+LOCATION:Maison de Pays — salle 3 — 128 promenade de la Digue\, 26110 N
+ yons
+DESCRIPTION:Marc-Henri Boisse donne rendez-vous jeudi 7 janvier à 18 h\, s
+ alle 3 de la Maison de Pays\, pour une lecture d’Un de Baumugnes.\nJeudi
+  07 janvier 2027 de 18h00 à 19h00
+URL:https://agenda.vivreanyons.fr/evenements/un-de-baumugnes-une-heure-avec
+ -jean-giono-2027-01-07/
 END:VEVENT
 END:VCALENDAR

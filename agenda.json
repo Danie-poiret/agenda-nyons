@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-27T13:24:48.379493+00:00",
-  "count": 221,
+  "updated_at": "2026-12-29T10:58:35.314003+00:00",
+  "count": 224,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -10475,29 +10475,6 @@
       }
     },
     {
-      "title": "Sortie hebdomadaire du Ski Club Nyonsais",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "summary": "Inscriptions et renseignements sur le site skiclubnyonsais.fr",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/sortie-hebdomadaire-du-ski-club-nyonsais-3/",
-      "practical": {
-        "date_time": "Samedi 26 décembre 2026 de 07h00 à 19h00",
-        "location_name": "",
-        "address": "Place Olivier de Serres (Coopérative du Nyonsais) - 26110 NYONS",
-        "phone": "0681661833",
-        "email": "",
-        "website": "https://skiclubnyonsais.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2026-12-26/",
-      "start_time": "07:00",
-      "end_time": "19:00",
-      "date_label": "Samedi 26 décembre 2026 de 07h00 à 19h00"
-    },
-    {
       "title": "On a perdu les clés du traîneau",
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
@@ -11141,6 +11118,29 @@
       "date_label": "Lundi 04 janvier 2027 de 15h00 à 17h00"
     },
     {
+      "title": "« Un de Baumugnes » : Une heure avec Jean Giono",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "summary": "Marc-Henri Boisse donne rendez-vous jeudi 7 janvier à 18 h, salle 3 de la Maison de Pays, pour une lecture d’Un de Baumugnes.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/un-de-baumugnes-une-heure-avec-jean-giono/",
+      "practical": {
+        "date_time": "Jeudi 07 janvier 2027 de 18h00 à 19h00",
+        "location_name": "Maison de Pays — salle 3",
+        "address": "128 promenade de la Digue, 26110 Nyons",
+        "phone": "06 87 48 90 14",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07/",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "date_label": "Jeudi 07 janvier 2027 de 18h00 à 19h00"
+    },
+    {
       "title": "Au Nom du Père, du Fils et de Jackie Chan",
       "start_date": "2027-01-08",
       "end_date": "2027-01-08",
@@ -11161,6 +11161,29 @@
       "start_time": "20:00",
       "end_time": "21:20",
       "date_label": "Vendredi 08 janvier 2027 de 20h00 à 21h20"
+    },
+    {
+      "title": "Vernissage « Noir & Jaune », afterwork et scène ouverte",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "summary": "Vendredi 8 janvier, Zon’Art ouvre à 17 h 30 pour découvrir les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le bar et une scène ouverte.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/vernissage-noir-jaune-afterwork-et-scene-ouverte/",
+      "practical": {
+        "date_time": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00",
+        "location_name": "Zon'Art",
+        "address": "380 rue du Docteur André Dion, 26110 Nyons",
+        "phone": "0686152437",
+        "email": "contact@zonart-nyons.fr",
+        "website": "https://zonart-nyons.fr"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08/",
+      "start_time": "17:30",
+      "end_time": "02:00",
+      "date_label": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00"
     },
     {
       "title": "Week-end du Ski Club Nyonsais",
@@ -11230,6 +11253,28 @@
       "start_time": "10:00",
       "end_time": "12:00",
       "date_label": "samedi 9 janvier 2027 de 10h à 12h"
+    },
+    {
+      "title": "Salsa et soirée SBK avec DJ Benoit",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "summary": "La soirée dansante du samedi 9 janvier commence à 20 h 30 chez Zon’Art, avec Aline et Jérémy pour la salsa. DJ Benoit prend le relais à 21 h.",
+      "categories": [
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/salsa-et-soiree-sbk-avec-dj-benoit/",
+      "practical": {
+        "date_time": "Du samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 2027 à 02h00",
+        "location_name": "Zon'Art",
+        "address": "380 rue du Docteur André Dion, 26110 Nyons",
+        "phone": "0686152437",
+        "email": "contact@zonart-nyons.fr",
+        "website": "https://zonart-nyons.fr"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/salsa-et-soiree-sbk-avec-dj-benoit-2027-01-09/",
+      "start_time": "20:30",
+      "end_time": "02:00",
+      "date_label": "Du samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 2027 à 02h00"
     },
     {
       "title": "Sortie hebdomadaire du Ski Club Nyonsais",
@@ -12314,7 +12359,7 @@
       "title": "Loto de l’association « Le Trait d’Union »",
       "start_date": "2027-01-17",
       "end_date": "2027-01-17",
-      "summary": "Loto de l'association \"Le Trait d'Union\" dimanche 1er novembre à la Maison de Pays.De nombreux...",
+      "summary": "Le Trait d’Union organise son loto dimanche 17 janvier 2027, de 14 h à 17 h, à la Maison de Pays de Nyons.",
       "categories": [
         "Vie associative"
       ],
@@ -12852,6 +12897,29 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 30 janvier 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "Concert de l’Orchestre Symphonique de la Vallée de la Drôme",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "summary": "L’Orchestre symphonique de la Vallée de la Drôme joue à l’église Saint-Vincent de Nyons le dimanche 31 janvier, de 16 h à 18 h, sous la direction de Yohann Recoules.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome/",
+      "practical": {
+        "date_time": "Dimanche 31 janvier 2027 de 16h00 à 18h00",
+        "location_name": "Église Saint Vincent",
+        "address": "Nyons",
+        "phone": "",
+        "email": "vincenthombeline@gmail.com",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome-2027-01-31/",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "date_label": "Dimanche 31 janvier 2027 de 16h00 à 18h00"
     },
     {
       "title": "Exposition « Archéo-Paléo, secrets de notre Territoire »",
@@ -14000,7 +14068,7 @@
       "title": "Conférence de l’UNTL sur « Les penseurs économiques face à la situation française »",
       "start_date": "2027-04-28",
       "end_date": "2027-04-28",
-      "summary": "Conférence présentée par Gilbert Font, ancien directeur financier.",
+      "summary": "Gilbert Font, ancien directeur financier, intervient à la Maison de Pays mercredi 28 avril 2027, de 18 h à 20 h, pour une conférence de l’UNTL sur les penseurs économiques.",
       "categories": [
         "Patrimoine / Culture vivante",
         "Vie associative"

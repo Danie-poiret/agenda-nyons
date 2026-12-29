@@ -1,16 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vivre a Nyons//Agenda de Nyons//FR
+PRODID:-//Vivre a Nyons//Agenda//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:conference-de-luntl-sur-les-penseurs-economiques-face-a-la-situation-francaise-2027-04-28@agenda.vivreanyons.fr
-DTSTAMP:20261227T132531Z
+UID:conference-de-luntl-sur-les-penseurs-economiques-face-a-la-situation-fr
+ ancaise-2027-04-28-20270428@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Paris:20270428T180000
 DTEND;TZID=Europe/Paris:20270428T200000
-SUMMARY:Conférence de l’UNTL sur « Les penseurs économiques face à la situation française »
-DESCRIPTION:Conférence présentée par Gilbert Font\, ancien directeur financier.\nhttps://agenda.vivreanyons.fr/evenements/conference-de-luntl-sur-les-penseurs-economiques-face-a-la-situation-francaise-2027-04-28/
+SUMMARY:Conférence de l’UNTL sur « Les penseurs économiques face à la
+  situation française »
 LOCATION:Maison de Pays — 128 Promenade de la Digue - 26110 NYONS
-URL:https://agenda.vivreanyons.fr/evenements/conference-de-luntl-sur-les-penseurs-economiques-face-a-la-situation-francaise-2027-04-28/
+DESCRIPTION:Gilbert Font\, ancien directeur financier\, intervient à la Ma
+ ison de Pays mercredi 28 avril 2027\, de 18 h à 20 h\, pour une conféren
+ ce de l’UNTL sur les penseurs économiques.\nMercredi 28 avril 2027 de 1
+ 8h00 à 20h00
+URL:https://agenda.vivreanyons.fr/evenements/conference-de-luntl-sur-les-pe
+ nseurs-economiques-face-a-la-situation-francaise-2027-04-28/
 END:VEVENT
 END:VCALENDAR

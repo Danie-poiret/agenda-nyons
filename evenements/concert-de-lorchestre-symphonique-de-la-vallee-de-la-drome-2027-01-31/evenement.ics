@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:concert-de-lorchestre-symphonique-de-la-vallee-de-la-drome-2027-01-31-2
+ 0270131@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270131T160000
+DTEND;TZID=Europe/Paris:20270131T180000
+SUMMARY:Concert de l’Orchestre Symphonique de la Vallée de la Drôme
+LOCATION:Église Saint Vincent — Nyons
+DESCRIPTION:L’Orchestre symphonique de la Vallée de la Drôme joue à l
+ ’église Saint-Vincent de Nyons le dimanche 31 janvier\, de 16 h à 18 h
+ \, sous la direction de Yohann Recoules.\nDimanche 31 janvier 2027 de 16h0
+ 0 à 18h00
+URL:https://agenda.vivreanyons.fr/evenements/concert-de-lorchestre-symphoni
+ que-de-la-vallee-de-la-drome-2027-01-31/
+END:VEVENT
+END:VCALENDAR

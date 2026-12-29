@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salsa-et-soiree-sbk-avec-dj-benoit-2027-01-09-20270109@agenda.vivreanyo
+ ns.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270109T203000
+DTEND;TZID=Europe/Paris:20270110T020000
+SUMMARY:Salsa et soirée SBK avec DJ Benoit
+LOCATION:Zon'Art — 380 rue du Docteur André Dion\, 26110 Nyons
+DESCRIPTION:La soirée dansante du samedi 9 janvier commence à 20 h 30 che
+ z Zon’Art\, avec Aline et Jérémy pour la salsa. DJ Benoit prend le rel
+ ais à 21 h.\nDu samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 20
+ 27 à 02h00
+URL:https://agenda.vivreanyons.fr/evenements/salsa-et-soiree-sbk-avec-dj-be
+ noit-2027-01-09/
+END:VEVENT
+END:VCALENDAR
