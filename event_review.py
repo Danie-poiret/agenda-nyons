@@ -163,9 +163,9 @@ def _catalogue_calendar(event, row):
     else:
         times = re.findall(r'\b([01]?\d|2[0-3])\s*h\s*([0-5]\d)?\b', practical.get('date_time', ''))
         stamp = start_day.strftime('%Y%m%d')
-        if start_day == end_day and len(times) >= 2:
+        if len(times) >= 2 and (start_day == end_day or row.get('overnight')):
             periods.append((stamp, [f'DTSTART;TZID=Europe/Paris:{stamp}T{times[0][0].zfill(2)}{times[0][1] or "00"}00',
-                                    f'DTEND;TZID=Europe/Paris:{stamp}T{times[-1][0].zfill(2)}{times[-1][1] or "00"}00']))
+                                    f'DTEND;TZID=Europe/Paris:{end_day:%Y%m%d}T{times[-1][0].zfill(2)}{times[-1][1] or "00"}00']))
         else:
             periods.append((stamp, [f'DTSTART;VALUE=DATE:{stamp}',
                                     f'DTEND;VALUE=DATE:{(end_day + timedelta(days=1)):%Y%m%d}']))

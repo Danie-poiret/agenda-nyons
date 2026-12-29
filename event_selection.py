@@ -64,7 +64,7 @@ def enrich(events,detail_cache,event_cache):
         times=re.findall(r'\b([01]?\d|2[0-3])\s*h\s*([0-5]\d)?\b',p.get('date_time',''))
         if times:e['start_time']=times[0][0].zfill(2)+':'+(times[0][1] or '00')
         if len(times)>1:e['end_time']=times[-1][0].zfill(2)+':'+(times[-1][1] or '00')
-        if reviewed_record(e) and e['start_date'] != e.get('end_date'):
+        if row and e['start_date'] != e.get('end_date') and not row.get('overnight'):
             e.pop('start_time',None);e.pop('end_time',None)
             visits=reviewed_sessions(e)
             if visits:e.update(start_time=visits[0][1],end_time=visits[-1][2])
