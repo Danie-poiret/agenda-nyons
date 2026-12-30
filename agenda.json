@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-29T15:04:59.148505+00:00",
-  "count": 224,
+  "updated_at": "2026-12-30T14:24:44.492251+00:00",
+  "count": 223,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -11161,29 +11161,6 @@
       "start_time": "20:00",
       "end_time": "21:20",
       "date_label": "Vendredi 08 janvier 2027 de 20h00 à 21h20"
-    },
-    {
-      "title": "Vernissage « Noir & Jaune », afterwork et scène ouverte",
-      "start_date": "2027-01-08",
-      "end_date": "2027-01-09",
-      "summary": "Vendredi 8 janvier, Zon’Art ouvre à 17 h 30 pour découvrir les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le bar et une scène ouverte.",
-      "categories": [
-        "Patrimoine / Culture vivante",
-        "Sport / Loisirs"
-      ],
-      "url": "https://www.nyons.com/agenda/vernissage-noir-jaune-afterwork-et-scene-ouverte/",
-      "practical": {
-        "date_time": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00",
-        "location_name": "Zon'Art",
-        "address": "380 rue du Docteur André Dion, 26110 Nyons",
-        "phone": "0686152437",
-        "email": "contact@zonart-nyons.fr",
-        "website": "https://zonart-nyons.fr"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08/",
-      "start_time": "17:30",
-      "end_time": "02:00",
-      "date_label": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00"
     },
     {
       "title": "Week-end du Ski Club Nyonsais",
