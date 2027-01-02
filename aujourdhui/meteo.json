@@ -1,13 +1,13 @@
 {
   "date": "2027-01-02",
   "temperature": 10.0,
-  "observation": "09 h 00",
+  "observation": "15 h 00",
   "isForecast": true,
   "min": 4.0,
   "max": 11.0,
   "rain": 1.1,
-  "wind": 13.0,
+  "wind": 20.0,
   "windMax": 24.0,
-  "description": "Couvert",
-  "fetched_at": "2027-01-02T09:40:21.502816+01:00"
+  "description": "Pluie éparse à proximité",
+  "fetched_at": "2027-01-02T14:48:33.860273+01:00"
 }

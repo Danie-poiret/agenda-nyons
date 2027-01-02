@@ -1,7 +1,7 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2027-01-02T08:39:32.442565+00:00",
+  "updated_at": "2027-01-02T13:48:18.827852+00:00",
   "count": 220,
   "events": [
     {
@@ -5803,6 +5803,28 @@
       }
     },
     {
+      "title": "Exposition « Les Heures Douces »",
+      "start_date": "2026-11-18",
+      "end_date": "2026-12-31",
+      "summary": "À la galerie Les Pépites du 31, une exposition accompagne la fin de l’année : « Les Heures Douces » rassemble des créations originales et uniques, du 18 novembre au 31 décembre 2026.",
+      "categories": [
+        "Patrimoine / Culture vivante"
+      ],
+      "url": "https://www.nyons.com/agenda/expositions-les-heures-douces/",
+      "practical": {
+        "date_time": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
+        "location_name": "Galerie \"Les Pépites du 31\"",
+        "address": "31 rue des Déportés - 26110 NYONS",
+        "phone": "",
+        "email": "",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/",
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie."
+    },
+    {
       "title": "Cinéma — Everybody Digs Bill Evans",
       "film_title": "Everybody Digs Bill Evans",
       "kind": "cinema",
@@ -10808,6 +10830,27 @@
       }
     },
     {
+      "title": "Réveillon du Jour de l’An du Comité des Fêtes",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "summary": "Le Comité des Fêtes prépare le passage à la nouvelle année à la Maison de Pays, le jeudi 31 décembre à partir de 20 h.",
+      "categories": [
+        "Vie associative"
+      ],
+      "url": "https://www.nyons.com/agenda/reveillon-du-jour-de-lan-du-comite-des-fetes/",
+      "practical": {
+        "date_time": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée.",
+        "location_name": "Maison de Pays",
+        "address": "128 Promenade de la Digue - 26110 NYONS",
+        "phone": "07 86 07 15 58",
+        "email": "comitefetesnyons@orange.fr",
+        "website": ""
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/",
+      "start_time": "20:00",
+      "date_label": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée."
+    },
+    {
       "title": "Concert de Rebecca Chaillot",
       "start_date": "2027-01-01",
       "end_date": "2027-01-01",
@@ -11076,28 +11119,6 @@
       "date_label": "Jeudi 07 janvier 2027 de 18h00 à 19h00"
     },
     {
-      "title": "Au Nom du Père, du Fils et de Jackie Chan",
-      "start_date": "2027-01-08",
-      "end_date": "2027-01-08",
-      "summary": "Enfance(s), kung-fu, santé mentale et pop cantonaise : l’histoire vraie d’une renaissance. De Matthias Fortune (Cie Le Homard Bleu).",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/au-nom-du-pere-du-fils-et-de-jackie-chan/",
-      "practical": {
-        "date_time": "Vendredi 08 janvier 2027 de 20h00 à 21h20",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "04 75 26 50 10",
-        "email": "l.flouret@nyons.com",
-        "website": "https://www.compagnielehomardbleu.com/jackiechan"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/au-nom-du-pere-du-fils-et-de-jackie-chan-2027-01-08/",
-      "start_time": "20:00",
-      "end_time": "21:20",
-      "date_label": "Vendredi 08 janvier 2027 de 20h00 à 21h20"
-    },
-    {
       "title": "Vernissage « Noir & Jaune », afterwork et scène ouverte",
       "start_date": "2027-01-08",
       "end_date": "2027-01-09",
@@ -11119,29 +11140,6 @@
       "start_time": "17:30",
       "end_time": "02:00",
       "date_label": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00"
-    },
-    {
-      "title": "Week-end du Ski Club Nyonsais",
-      "start_date": "2027-01-08",
-      "end_date": "2027-01-10",
-      "summary": "Inscriptions et renseignements sur le site skiclubnyonsais.fr",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/week-end-du-ski-club-nyonsais/",
-      "practical": {
-        "date_time": "Du vendredi 08 janvier 2027 de 07h00 au dimanche 10 janvier 2027 à 19h00",
-        "location_name": "",
-        "address": "Place Olivier de Serres (Coopérative du Nyonsais) - 26110 NYONS",
-        "phone": "0681661833",
-        "email": "",
-        "website": "https://skiclubnyonsais.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/week-end-du-ski-club-nyonsais-2027-01-08/",
-      "start_time": "07:00",
-      "end_time": "19:00",
-      "date_label": "Du vendredi 08 janvier 2027 de 07h00 au dimanche 10 janvier 2027 à 19h00"
     },
     {
       "title": "Atelier Culinaire – Galette des Rois",
