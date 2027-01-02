@@ -3692,5 +3692,49 @@
       "reader_question": "Quel économiste aimerais-tu mieux comprendre ?",
       "_reviewed": "actualisation-2026-12-29"
     }
+  },
+  "https://www.nyons.com/agenda/une-apres-midi-aux-3-platanes/": {
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-06",
+    "slug": "une-apres-midi-aux-3-platanes-2027-02-06",
+    "event": {
+      "title": "Une après-midi aux 3 Platanes",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "summary": "Expos, chorale, soupe, conte et théatre",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/une-apres-midi-aux-3-platanes/"
+    },
+    "source_text": "Une après-midi aux 3 Platanes Une après-midi aux 3 Platanes Exporter l'événement samedi 06 février 2027 Patrimoine / Culture vivante, Sport / Loisirs Retour Une après-midi rythmé par diverses interventions, expositions… dès 16h : expos et vin chaud…. De 17h à 18h chorale. Participation au chapeau. 18h à 19h30, c’est l’Heure des Soupes faites maisons accompagnées Apporter votre bols et cuillères !Et de 19h30 à 21h, entre conte et théâtre. Participation 10 €. Réservation conseillée Crédits photographiques : © Gaïa du Rivau Samedi 06 février 2027 de 16h00 à 22h00 Les 3 Platanes, 63 rue de la Maladrerie à Nyons gaia.durivau@wanadoo.fr 0620046099 http://www.les3platanes.com",
+    "sources": [
+      {
+        "label": "Programme et renseignements publiés par la Ville de Nyons",
+        "url": "https://www.nyons.com/agenda/une-apres-midi-aux-3-platanes/"
+      }
+    ],
+    "practical_base": {
+      "date_time": "Samedi 06 février 2027 de 16h00 à 22h00",
+      "location_name": "Les 3 Platanes",
+      "address": "63 rue de la Maladrerie à Nyons",
+      "phone": "0620046099",
+      "email": "gaia.durivau@wanadoo.fr",
+      "website": "http://www.les3platanes.com"
+    },
+    "practical_updates": {},
+    "practical_notes": "Apporte ton bol et ta cuillère pour les soupes. Chorale au chapeau ; spectacle mêlant conte et théâtre à 10 €, réservation conseillée. La plage générale annoncée va de 16 h à 22 h ; le dernier spectacle détaillé se termine à 21 h.",
+    "omit_programme_anecdote": true,
+    "editorial": {
+      "seo_title": "Une après-midi aux 3 Platanes à Nyons le 6 février",
+      "meta_description": "Le 6 février aux 3 Platanes à Nyons : expositions dès 16 h, chorale, soupes puis spectacle entre conte et théâtre. Apporte ton bol et ta cuillère.",
+      "intro": "Le samedi 6 février, les 3 Platanes proposent plusieurs rendez-vous à partir de 16 h : regarder les expositions, écouter une chorale, partager une soupe puis retrouver un spectacle.",
+      "story": "Les expositions ouvrent le programme à 16 h, avec du vin chaud annoncé sur place. La chorale intervient ensuite pendant une heure, de 17 h à 18 h, avec une contribution au chapeau. Le repas prend le relais : les soupes maison sont servies de 18 h à 19 h 30. Pense à venir avec de quoi les manger, un bol et une cuillère. À 19 h 30 commence la dernière proposition artistique, qui associe conte et théâtre jusqu’à 21 h. Pour ce spectacle, le prix indiqué est de 10 € et il est conseillé de réserver.",
+      "why_it_matters": "Les rendez-vous se tiennent au 63 rue de la Maladrerie. L’annonce donne une plage d’accueil allant jusqu’à 22 h, alors que le spectacle décrit s’achève à 21 h ; pour savoir ce qui est prévu entre les deux, contacte les 3 Platanes au 06 20 04 60 99 ou à gaia.durivau@wanadoo.fr.",
+      "story_title": "De l’exposition au spectacle du soir",
+      "reader_question": "Tu viendras plutôt pour les expositions, la chorale ou le spectacle ?",
+      "_reviewed": "relecture-2027-01-02"
+    }
   }
 }
