@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vivre a Nyons//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:une-apres-midi-aux-3-platanes-2027-02-06-20270206@agenda.vivreanyons.fr
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Paris:20270206T160000
+DTEND;TZID=Europe/Paris:20270206T220000
+SUMMARY:Une après-midi aux 3 Platanes
+LOCATION:Les 3 Platanes — 63 rue de la Maladrerie à Nyons
+DESCRIPTION:Le samedi 6 février\, les 3 Platanes proposent plusieurs rende
+ z-vous à partir de 16 h : regarder les expositions\, écouter une chorale
+ \, partager une soupe puis retrouver un spectacle.\nSamedi 06 février 202
+ 7 de 16h00 à 22h00
+URL:https://agenda.vivreanyons.fr/evenements/une-apres-midi-aux-3-platanes-
+ 2027-02-06/
+END:VEVENT
+END:VCALENDAR

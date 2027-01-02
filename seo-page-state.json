@@ -2,28 +2,28 @@
   "version": 1,
   "pages": {
     "index.html": {
-      "hash": "b6a5213dc8a924580589d99608295e1750a0bd7a36da086268f94abb15107299",
-      "lastmod": "2026-12-30"
+      "hash": "85e4638455ae1d6dac39d7c9c306f60b15d3237ebb115ca6f5a0c724ca13e25b",
+      "lastmod": "2027-01-02"
     },
     "semaines/index.html": {
-      "hash": "245dc62bf35c1d305da431ee5617cb7cd7608394c0bd1adb3d5ccdbbf5c41f19",
-      "lastmod": "2026-12-30"
+      "hash": "6b763940b6d74cf446a8ef81d7a1dd413bea7b009d3e0c7a947ccc2dcc2e90bf",
+      "lastmod": "2027-01-02"
     },
     "evenements/index.html": {
-      "hash": "41d3795e3ef9aa5707d3a2cdba9953352f80ede409cf13bb79f5ff0d54d12dc8",
-      "lastmod": "2026-12-30"
+      "hash": "76ace30290809334c56a83f526cd453f96597919fec337f9264c986ba7d5e1b5",
+      "lastmod": "2027-01-02"
     },
     "cinema/index.html": {
-      "hash": "8978ddcda26403eb24faaced9bc8527ee3fdd64d38c9c48634bc39beca707bb9",
-      "lastmod": "2026-12-30"
+      "hash": "f739b2d36c84e8e5865bd9f2f60c3ee993ad1e02e4f34b8423ef2116ae39d4a6",
+      "lastmod": "2027-01-02"
     },
     "aujourdhui/index.html": {
-      "hash": "039cb06ebfc88b4fd3fd50da052f37231dd59c6f87a5ec96d489aab11c46b8df",
-      "lastmod": "2026-12-30"
+      "hash": "3962971ac725d8feb3252d7d4ee981c7d2e887c98f7d0f371406bba362f4ef89",
+      "lastmod": "2027-01-02"
     },
     "semaines/semaine-1-fevrier-2027/index.html": {
-      "hash": "d35e2cd530ebdd49052a673562909f4f0ce82b1cb4995dd08879593840dc4b14",
-      "lastmod": "2026-12-23"
+      "hash": "3447308a384c13ef3464152101daf68add92240aa7e9ffbceb006745b0ccc0e0",
+      "lastmod": "2027-01-02"
     },
     "semaines/semaine-1-mars-2027/index.html": {
       "hash": "6d46d499e0c849b9e8216219a12800ae09cd6b8d79771eb69e2976d83a7e3f32",
@@ -114,8 +114,8 @@
       "lastmod": "2026-11-11"
     },
     "semaines/semaine-28-decembre-2026/index.html": {
-      "hash": "ac8ee067ba4615a8bcf540a1a92a1dba90b6b12997c9352f781df8fef04542e3",
-      "lastmod": "2026-12-30"
+      "hash": "4421c0596aa63ce630977a399c26e55042b879f73e32340085f04eb52888ce8d",
+      "lastmod": "2027-01-02"
     },
     "semaines/semaine-28-septembre-2026/index.html": {
       "hash": "d6fabb0362ab880d99a279a203d0f0720709ad9fcdb02e652c9344d362073118",
@@ -134,8 +134,8 @@
       "lastmod": "2026-12-09"
     },
     "semaines/semaine-4-janvier-2027/index.html": {
-      "hash": "3ffb360249cfadcf226c2afd897568ff3b5d0a1f931004ad0337836e8133c3f4",
-      "lastmod": "2026-12-30"
+      "hash": "719fbda071e79960b55ec90d91c11b6d676b580c4c38425bd3f1e9bf1243ba9d",
+      "lastmod": "2027-01-02"
     },
     "semaines/semaine-5-avril-2027/index.html": {
       "hash": "4bf1ea2ae7da892a0ae730ba5a7877054080f633f8a45108fe5f2955f0033cde",
@@ -162,12 +162,12 @@
       "lastmod": "2026-11-16"
     },
     "evenements/1er-tour-des-elections-presidentielles-2027-04-18/index.html": {
-      "hash": "ee9eca9d4cd6cdb401f0e2fe7021f0acc5104e73a0868493dc52f8b307eec5c3",
-      "lastmod": "2026-12-30"
+      "hash": "a0c74262a6c46e06f07ad666cef33632f8b9bcd1c958bc0c94cf08c4bf38692c",
+      "lastmod": "2027-01-02"
     },
     "evenements/2nd-tour-des-elections-presidentielles-2027-05-02/index.html": {
-      "hash": "38573108f27eaa2676b4ecaa82d6f031548611747f87b511993187720d251b79",
-      "lastmod": "2026-12-30"
+      "hash": "cf439ff7bf7d2fc915c1ed080754cbe0400b068876928094d4981e9b403d1f2c",
+      "lastmod": "2027-01-02"
     },
     "evenements/30e-edition-du-noel-au-domaine-rocheville-2026-12-04/index.html": {
       "hash": "e4dce6f9bbd3d7740bba912196bffe1c52ea1ccba2f1ddbe94b5fbcb3209e178",
@@ -206,20 +206,20 @@
       "lastmod": "2026-12-15"
     },
     "evenements/apero-book-avec-roger-fajnzylberg-2026-11-20/index.html": {
-      "hash": "fda1b84479346da9dc4544ef43401263baca02f8f9d81c3edca33529dd0ce800",
-      "lastmod": "2026-12-06"
+      "hash": "5cc962af2dabc95fa1b7fe965e306e2808a56f14cb8d368de5b1b799e7230d4e",
+      "lastmod": "2027-01-02"
     },
     "evenements/apres-midi-de-noel-2026-12-19/index.html": {
-      "hash": "bddfe1b1eb330838bd7d2430e4723b4e9e933e2f5785343771718322f81c1c51",
-      "lastmod": "2026-12-30"
+      "hash": "1b7ce479e00f4ea4ee1720153b503c23ca1b821e493b73b209501ad127c9c9be",
+      "lastmod": "2027-01-02"
     },
     "evenements/apres-midi-jeux-2027-02-23/index.html": {
-      "hash": "b4c4c8f102fd5f04c2a32a9aed7849bad02914532c0345cc9971df71167ccce5",
-      "lastmod": "2026-12-29"
+      "hash": "f8a147265cd0d80be8060320ade12f14168534008683d4f3ff5f65dee363976a",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-a-la-rencontre-des-aspirations-profondes-de-sa-vie-2026-12-13/index.html": {
-      "hash": "71848f0d35f1ffb1146652e22c305172cbcb6f96e576b72eb83347a6317ef911",
-      "lastmod": "2026-12-24"
+      "hash": "c11ad754f8c17576d62e4948e450158b99c6a3e7a60da16617b5059b4e4c750e",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-cosmetique-lhuile-dolive-pour-vos-cheveux-2027-03-06/index.html": {
       "hash": "16cccd640eee0ee15efbde8f4113d3a59b1202ad7595013fb7acbcb0ffe31588",
@@ -270,28 +270,28 @@
       "lastmod": "2026-12-12"
     },
     "evenements/atelier-culinaire-buche-de-noel-facon-entremet-tiramisu-2026-12-23/index.html": {
-      "hash": "84f7c1bff995b004f2c16bfbd44154a177fb1092c2745cb6a10910096dddcec2",
-      "lastmod": "2026-12-30"
+      "hash": "5a30908462f8f48f6056a1b37e74027fa7d61ba6ceb0a73a0e0fb3166efadb4e",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-culinaire-calendrier-de-lavent-sables-de-noel-2026-11-21/index.html": {
-      "hash": "cef6f895f665da44ca22c4aa8219c73120f92eee468b8cd250715679cab18bcd",
-      "lastmod": "2026-12-06"
+      "hash": "65238057efa38fd65c12e3124a257c9df533aaa4fe375d9604faa11320699ec9",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-culinaire-cuisine-des-iles-rougail-saucisses-2027-03-13/index.html": {
       "hash": "514677dfe9b0f5f7b5b32c5923e3c38b7b5a33227662e6f7b2e52009310d6256",
       "lastmod": null
     },
     "evenements/atelier-culinaire-duo-de-choux-sales-festifs-2026-11-27/index.html": {
-      "hash": "d13078f03ec91de7a0f4b8fbdaf22e0e94b56fc8b8ecd649f49360367187e575",
-      "lastmod": "2026-12-09"
+      "hash": "88cd1e3605a29ad876dd76d1f728ce8c4566022357097f7f33b5c05d9e7971ec",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-culinaire-fritures-de-paques-aux-trois-chocolats-2027-03-20/index.html": {
       "hash": "0b97d410d8439877151c21e51fb815daab1ed90da0b56eb6c92b4e7da25d9a8e",
       "lastmod": null
     },
     "evenements/atelier-culinaire-galette-des-rois-2027-01-09/index.html": {
-      "hash": "1b9e080c553a2d2b0679021cc5bce0155a67108c980abb92dafcf0c29fb5da99",
-      "lastmod": null
+      "hash": "6e556e3d4cec38ea3671bb3723ba73494bed888bba4db1e4b2756baeaa215c1d",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-culinaire-gnocchis-2026-10-08/index.html": {
       "hash": "fa8bd573c286cfa6b55089285541580bffc721c7862dee4ff99d7b239b1a4629",
@@ -346,8 +346,8 @@
       "lastmod": "2026-12-12"
     },
     "evenements/atelier-de-yoga-du-visage-2027-01-02/index.html": {
-      "hash": "2a88e8887d283263ab79dbadd1b60e7820a469ed60e89d80df10da90c92ea01e",
-      "lastmod": "2026-12-30"
+      "hash": "b86688a70e8c9a20381cf9a9941dce26199310df3445f534342af6ffa7c7ba79",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-jardin-zen-2026-10-10/index.html": {
       "hash": "e6187d5070157031a99400b483359e629941297816d6823e289951464417870f",
@@ -362,12 +362,12 @@
       "lastmod": "2026-11-17"
     },
     "evenements/atelier-les-faces-cieux-2027-02-03/index.html": {
-      "hash": "b3213e9b810187458269f8cb096c3bb1deb70cfe47fccf13f69e1b7ac16f4035",
-      "lastmod": "2026-12-29"
+      "hash": "089723967d51bfaf4b18f654a3f984803a42568fa1ecb393ac8b2fe2d10c26eb",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-make-me-fly-2027-02-16/index.html": {
-      "hash": "5f64efd78597f4f096111b0ca7eead22228b980e3438c2ce81768d4de3e2175a",
-      "lastmod": "2026-12-29"
+      "hash": "01e2de05f95525c33545f5b6e0a60b354ffbbdbe7aca3f2825a6866fe398736b",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-sur-les-directives-anticipees-et-dernieres-volontes-2026-10-13/index.html": {
       "hash": "78afd46801b8d30ff9b1deae77d8ad6258a2a7f2213315531bd7f6c2d7e29b26",
@@ -386,60 +386,60 @@
       "lastmod": "2026-11-17"
     },
     "evenements/atelier-yoga-du-chant-2026-11-14/index.html": {
-      "hash": "edd3e682f282cae8fb7415cc485bf0c187c5fe0b901c12677aeaee23215d0711",
-      "lastmod": "2026-12-06"
+      "hash": "973e1130152b67347cca634ceadbe8f5e6f498e6cdd394ddb0e6bb4e68d0771d",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-yoga-du-chant-2026-12-12/index.html": {
       "hash": "2b85bdc006401e564d4cf8278a9f9a8198f781cc931ea72bca4cf91e3d0c9428",
       "lastmod": "2026-12-22"
     },
     "evenements/atelier-yoga-du-chant-2027-01-09/index.html": {
-      "hash": "015c65cf3b8571611a57e723a606c9670e5afcb77a280851443493c18b58640d",
-      "lastmod": "2026-12-29"
+      "hash": "659109a4cbea70b9aa15fce03bd7ae81c1acdb477008220f50d392a02171f1ca",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-yoga-du-chant-2027-02-13/index.html": {
-      "hash": "ad55fb2fa01f66d6e7a0359a1c03e542b8fcea5fc303b964f6a5ce8eb9ed7fc0",
-      "lastmod": "2026-12-29"
+      "hash": "5b1ed08652acf5c82cfa5406d53f20ac8616b9830715bab2c1c6eda80fbf026f",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-yoga-du-chant-2027-03-13/index.html": {
-      "hash": "5a1f6f75c08b1dd034ef55f479a51a378049dce13344088a9cdadfedebe80bda",
-      "lastmod": "2026-12-29"
+      "hash": "dbbc57512423fe3c6ef4cf34b35b9cd0b485dc9d50a9dbe7ff1a30b00ab303ea",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-yoga-du-chant-2027-04-10/index.html": {
-      "hash": "7a92d0c7ef25ce0510351da093229c7ae92e8c6676a512c00ebc631aac3c7dd1",
-      "lastmod": "2026-12-29"
+      "hash": "e1295356fc2b67d89fb289b79641d61b75596f80da9bb99395f906e495ed3335",
+      "lastmod": "2027-01-02"
     },
     "evenements/atelier-yoga-du-chant-2027-05-08/index.html": {
-      "hash": "fc33980524c379322f3f3f96b29cd8f468dda0ff68ccf253d56078eb2a9d0d3f",
-      "lastmod": "2026-12-29"
+      "hash": "fc2e863c68bab7e164d09214e14b3480ab434613e9b620b4edd691de03ea7257",
+      "lastmod": "2027-01-02"
     },
     "evenements/au-nom-de-lamour-2027-03-19/index.html": {
-      "hash": "8523f24dc519ef98254ed12cdc996122774f20b4b7e69cd55f3259c86ea372d0",
-      "lastmod": "2026-12-29"
+      "hash": "a818a79c3a5ed2c4fa9aed7f0f559652c9eb2de13140d1715c42dd95dd32b82b",
+      "lastmod": "2027-01-02"
     },
     "evenements/au-nom-du-pere-du-fils-et-de-jackie-chan-2027-01-08/index.html": {
-      "hash": "3a8865be7882d065e36d90fe67a1553d862366f9c0150526a7204b2782cff5e2",
-      "lastmod": "2026-12-30"
+      "hash": "4852ca5c37943fd02a7078b51a4958a134a663f69230fe42f92262037f52dd01",
+      "lastmod": "2027-01-02"
     },
     "evenements/balade-en-caleche-2026-12-23/index.html": {
-      "hash": "be32e4acd92992e1284e12e6511d8b9cd34223853e9392ca2ef84feed37f3764",
-      "lastmod": "2026-12-30"
+      "hash": "d6ace7180d478942141d9bdda1ba05a67eb6833dbc3f02ed140eb9c4fb80c793",
+      "lastmod": "2027-01-02"
     },
     "evenements/blue-maqam-de-renaud-garcia-fons-2027-02-19/index.html": {
-      "hash": "10a5c115128857992e674ed644a2bdb5af98996be39f30031c8b9050efd698e7",
-      "lastmod": "2026-12-29"
+      "hash": "87046a958d305adc44232fa6474b5db312d43415dba4708b3711907919807967",
+      "lastmod": "2027-01-02"
     },
     "evenements/boite-a-cordees-2027-05-14/index.html": {
-      "hash": "0e5678138a51b8bf242ab42bde88414dcab2841520231fcccab1477c4bf69d9e",
-      "lastmod": "2026-12-29"
+      "hash": "2df45028c19958921b87f8c783f41e651e1e7d4fd074f3dde3b5e577cc7ae449",
+      "lastmod": "2027-01-02"
     },
     "evenements/bourse-aux-jouets-2026-11-21/index.html": {
-      "hash": "1aa1ca5ae0bcae1a88536479f6b54e5e0fcfe78c52351afc9d98e11c409b2865",
-      "lastmod": "2026-12-06"
+      "hash": "b09539e67bc0806bbb472cf3ab24ce9f3bbe4a497655be60d5c1e1a8a5a37908",
+      "lastmod": "2027-01-02"
     },
     "evenements/cafe-rencontre-unafam-2026-11-14/index.html": {
-      "hash": "fb99bc746935e45b485aa4ee2f4c4dec47ba1a59b6fb5270ea37b5ecb04a90b1",
-      "lastmod": "2026-12-06"
+      "hash": "4932c3729c371e02327f4a89a9a3697ab331147c2a686e9373403136afee2dfe",
+      "lastmod": "2027-01-02"
     },
     "evenements/catch-impro-2027-01-23/index.html": {
       "hash": "5972ac2e1f67d7067323b291a51badeb21f5c82062c21a97637c45f722708adb",
@@ -450,8 +450,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/ceremonie-des-vux-du-maire-2027-01-12/index.html": {
-      "hash": "69f13acdaaa74830052cee68e8d4e6ea216feb66d0bf9a371c57a1eb196cb52a",
-      "lastmod": "2026-12-30"
+      "hash": "3e4c38a39322832cc77e92758d62385cce58ee060ee4bd9fb6a399f15c93a3d8",
+      "lastmod": "2027-01-02"
     },
     "evenements/ceremonie-des-vux-du-mairie-2027-01-12/index.html": {
       "hash": "8d8e16137a4880d6a7ceebd008c52bc4f1617e40e5b5dd1c9039b1b7c6a7e701",
@@ -466,8 +466,8 @@
       "lastmod": "2026-12-15"
     },
     "evenements/cher-edouard-2026-12-13/index.html": {
-      "hash": "b59076544ff46664c4d963ed3a52e33c2e2691eb150b17364d585049a3b7b7a9",
-      "lastmod": "2026-12-24"
+      "hash": "5b70b37ffd8de9d45ae99aeb62668c5986067144e3962bfc955ad910d9cf6b66",
+      "lastmod": "2027-01-02"
     },
     "evenements/chers-parents-2027-02-06/index.html": {
       "hash": "9bf878f3da61aadd73d139f430a64d196572e7e6fe4a13199268aa0d1074acb8",
@@ -482,8 +482,8 @@
       "lastmod": "2026-11-11"
     },
     "evenements/cine-gouter-de-noel-2026-12-21/index.html": {
-      "hash": "e48c95d8dc7ff453dd697028ecbf956003012ecb95d9fe4bf8c81b706d640c15",
-      "lastmod": "2026-12-30"
+      "hash": "99bfeba46f468f12c6c7ab0683dbb165bd23a8bbd321c7bfcde7e247762b1d6f",
+      "lastmod": "2027-01-02"
     },
     "evenements/cinema-15-18-2026-11-18/index.html": {
       "hash": "1aaa021181b8336e3573c1b43c04ef89f24a702f260df8c0f79297b6fd9312c4",
@@ -1066,8 +1066,8 @@
       "lastmod": "2026-12-12"
     },
     "evenements/commemoration-de-larmistice-du-11-novembre-2026-11-11/index.html": {
-      "hash": "2da434d29e1262f61979a1b22c8e1bf255a073a43432a0f1f8809e5ddeeb92c8",
-      "lastmod": "2026-12-12"
+      "hash": "012efccea9887d2cb6dd51da4ddeb449c1df49cdcb66b691064c87fb65882ac9",
+      "lastmod": "2027-01-02"
     },
     "evenements/comtessa-concert-de-samuel-cattiau-pierre-baillot-2026-09-26/index.html": {
       "hash": "bc85c129fefbed94b4e73d117d4892a573cdc21361984c40250da5806752f8b1",
@@ -1086,16 +1086,16 @@
       "lastmod": null
     },
     "evenements/concert-de-noel-au-temple-2026-12-20/index.html": {
-      "hash": "1bbeca4ba40cbca83a3f3d77b82f88066f3e5eafe19904194ac88d4106ef0c30",
-      "lastmod": "2026-12-30"
+      "hash": "5cf9ec333cbe1b33e2dc4545cf94681e6bb5aa8b1e305598f414de4a0c2e331b",
+      "lastmod": "2027-01-02"
     },
     "evenements/concert-de-noel-de-lecole-de-musique-de-nyons-2026-12-12/index.html": {
       "hash": "5a14ce2cbd68fd5cc4708acbfa6e6a4ad35019c15a9acefe188ab2b410b683dc",
       "lastmod": "2026-12-22"
     },
     "evenements/concert-de-rebecca-chaillot-2027-01-01/index.html": {
-      "hash": "3df668a9adfd2c9b60d54d6891d931c488594747c45afa1f70d7d5fc045631ba",
-      "lastmod": "2026-12-30"
+      "hash": "aa711d3853f2992193ebacefcb1872a21995930ffd1152670e2655ca78d959c5",
+      "lastmod": "2027-01-02"
     },
     "evenements/concert-dingrid-courreges-2027-01-29/index.html": {
       "hash": "21df00cde677ddebf2aca449b3231ff2e6ba286120aa8ecb30ea8394198b43e5",
@@ -1114,12 +1114,12 @@
       "lastmod": "2026-12-15"
     },
     "evenements/conference-de-luntl-les-marchands-ruraux-dans-le-dauphine-au-xviiie-siecle-2027-01-21/index.html": {
-      "hash": "d8d12fe0b747b98d61ad0acac2473235d41cde3a60c51802233a72d68cdb1195",
-      "lastmod": "2026-12-29"
+      "hash": "a66ddded1c93fb90213b9602760f84caa2b57613edfd810bd410a9cd0bdf3358",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-albert-camus-la-voix-de-la-pauvrete-2027-01-11/index.html": {
-      "hash": "3f8e515fe0c4f85c62fbcb2939c676890a42d9f3be76c724f6fba7d0f14aab7b",
-      "lastmod": "2026-12-29"
+      "hash": "c5fb51afeae3f96fe144293cc09135ff69b4414b4a2df82ed4c2709569d5fe93",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-chagall-2026-10-12/index.html": {
       "hash": "70c843334dd2b62fe289428f8a22179fa57ea4d62513f79e1603c90ca4f22616",
@@ -1130,32 +1130,32 @@
       "lastmod": "2026-12-22"
     },
     "evenements/conference-de-luntl-sur-essai-de-toponymie-locale-2027-01-04/index.html": {
-      "hash": "9157fd4fd04fa0cab611ef26285a6c8e14c6903ea842fc7eb36c89e12caf3881",
-      "lastmod": "2026-12-30"
+      "hash": "8d7db1fb584bdc5f231d3f364f91b3b9f3b45c711c5561f8f430d24b46b04466",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-guernica-de-pablo-picasso-2027-01-27/index.html": {
-      "hash": "6e91068017202aca798bc90d795c4b0f9ae3553defc1c7807de21f21bd766e0b",
-      "lastmod": "2026-12-29"
+      "hash": "ba5f30f56120205c9a87cd4f0e8f4a925e04e83d0fc0101907319a173163c8be",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-la-domesticite-entre-servilite-et-fidelite-2027-03-17/index.html": {
-      "hash": "c68e19d4b0104af7aacc8e1b7d57b96adc67e36402609d0fa900293f9fe3589a",
-      "lastmod": "2026-12-29"
+      "hash": "411e3fb899705deb8d5c67e1307b848853e233f3083c445ee71597310dfe1d3e",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-la-glaciation-ordovicienne-du-gondwana-2027-03-24/index.html": {
-      "hash": "499e2aa04f664e91dedeb5458e1a1ac49658a938daab705b3d4e781bd389e187",
-      "lastmod": "2026-12-29"
+      "hash": "17252151edf5211ac70d5d25d3a76ad6751200fef8b82e15142a657c530541c6",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-le-gres-turonien-de-venterol-2026-10-07/index.html": {
       "hash": "63be862dd43655820fc23eb7f0ec394d84519dd3959204ec19bb5efb5c32c4db",
       "lastmod": "2026-11-17"
     },
     "evenements/conference-de-luntl-sur-le-liban-petit-pays-mais-gros-problemes-2026-11-09/index.html": {
-      "hash": "c4ffd2b283fc5ef04817f65f9b9fb157a874664fdd4c70e8049e4540729db560",
-      "lastmod": "2026-12-12"
+      "hash": "67e0fc5bd07c5d38dfbda5fe10b9b7f8969f0c63b50602a67b1702f9ab4ee499",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-les-jeux-denfants-de-pieter-bruegel-lancien-2027-04-07/index.html": {
-      "hash": "9a238aa9421dc18896b697ada690f1df4336d26e2d4dcb6f908c668377ca8ee3",
-      "lastmod": "2026-12-29"
+      "hash": "1703bffe0a457281e83719c3168cb5923d346c4d537c48dd9f44e29577e9f8c7",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-les-penseurs-economiques-face-a-la-situation-francaise-2027-02-03/index.html": {
       "hash": "b33ecc2f572091dd255a262c621c981906f6acd99f19a3ce9bfa52b2adc5669f",
@@ -1166,24 +1166,24 @@
       "lastmod": "2026-12-29"
     },
     "evenements/conference-de-luntl-sur-lintelligence-des-corbeaux-2026-11-16/index.html": {
-      "hash": "c8afafc5b9deb100e28688615d89bb9b97f5b4b43593df8b17d90cf7624bf95c",
-      "lastmod": "2026-12-06"
+      "hash": "d0ff1b8fac3888230a13de22bb22bd6455d01552ca436dc26655fc77d4812be0",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-louis-xi-ou-luniverselle-aragne-2026-12-14/index.html": {
-      "hash": "39e94d30515cbfe0b8d6f7c5b72d89755b2686bfff238fe4610308f476199236",
-      "lastmod": "2026-12-24"
+      "hash": "fc05cdf4b616298596c178f846c68aaa424915f8d78c3c22781878205daf352a",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-pour-une-histoire-de-leducation-populaire-2027-04-26/index.html": {
-      "hash": "940a7d6ba436569fe11a416125f26648528ca81fcf99d09a5006b284f10a54c4",
-      "lastmod": "2026-12-29"
+      "hash": "3c53fa24d580061ed34f711fbf346754976c45c63bbf692af6579c42cf7eba4d",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-sapienza-galiarda-2027-03-31/index.html": {
-      "hash": "803b4b614c85dfb7d314a5f9df45f4e393e109de6262bfd5787b7288d904ff22",
-      "lastmod": "2026-12-29"
+      "hash": "1d82d9219cc7cfd2546ac279a5506764b543f8387da4ae9ba18eba67430f1d4d",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-de-luntl-sur-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-pi-en-ce-j-2027-03-14/index.html": {
-      "hash": "64a4da3236d2be5fd4150410b7cf81093b85930ae145c3e7a0f1c875888fc7d9",
-      "lastmod": "2026-12-29"
+      "hash": "df22cc975af8111db95b23da8af459b15a2d88fcf30da8a71fca4b425792f322",
+      "lastmod": "2027-01-02"
     },
     "evenements/conference-discussion-sur-les-directives-anticipees-et-les-dernieres-volontes-2026-10-10/index.html": {
       "hash": "e78990586f620f8b67bf5dd9bfb4df0d256e6b43aeee75072765ff9560afb1be",
@@ -1198,24 +1198,24 @@
       "lastmod": "2026-11-11"
     },
     "evenements/conseil-municipal-2026-11-18/index.html": {
-      "hash": "64533db0524e92c909fdcea4883226651a42e64421579e722761180c15aa7db3",
-      "lastmod": "2026-12-06"
+      "hash": "ab858560db3bf9468cc03fc6b621f3868eccdfe0b099269c05bea79f4697e97d",
+      "lastmod": "2027-01-02"
     },
     "evenements/conseil-municipal-2026-12-16/index.html": {
       "hash": "350e1f3bb50a7a7ae7d341e41239ed0946e534a04fe5378018bbc602556c12c4",
       "lastmod": "2026-11-14"
     },
     "evenements/conseil-municipal-2026-12-17/index.html": {
-      "hash": "5fb2bb5ff7aa666f2f8e1f09dc2936303cbd170278b656e18afa2813d3b3601e",
-      "lastmod": "2026-12-27"
+      "hash": "4a25164238001ddc21775c69101f7f017a60d4371da0e0d7f800365e522cb63c",
+      "lastmod": "2027-01-02"
     },
     "evenements/constellation-familiale-2026-11-14/index.html": {
-      "hash": "08f911bec142020539264462729a129664827c2f385ca7f350a7f7c42d9a788d",
-      "lastmod": "2026-12-06"
+      "hash": "7ac15255d1efedbfdff20cdbecbc9fd75972dbde4c9a416e54d3320f1d1cfc79",
+      "lastmod": "2027-01-02"
     },
     "evenements/constellation-familiale-2026-11-21/index.html": {
-      "hash": "92953eabadc09896fa886a7fd75725595f9bf5fe31f66ea24759a014ebdf9f38",
-      "lastmod": "2026-12-06"
+      "hash": "a3825f6ac796c7e7b817ee95f10f1fb3a8fa79f2cb72c803d69643f7af613494",
+      "lastmod": "2027-01-02"
     },
     "evenements/constellation-familiale-2027-01-16/index.html": {
       "hash": "3c1b2cf4eae018afbe69f21cd9843ee8f4c5c67b0e3f975798959c985c703c6e",
@@ -1238,24 +1238,24 @@
       "lastmod": "2026-12-22"
     },
     "evenements/constellations-familiales-2026-12-19/index.html": {
-      "hash": "53750dbfcda378297cf5d1384a31216c0b636b3825891ad8320683548d4d0ba1",
-      "lastmod": "2026-12-30"
+      "hash": "043457d179817ea90bbb4339b1ab6acb10150a93c1855a07154fbf3135f21b62",
+      "lastmod": "2027-01-02"
     },
     "evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-07/index.html": {
       "hash": "8f29142a852b9a269777799e6bcca6e311c14ed0cdbf875d67ea974b8ccef31e",
       "lastmod": "2026-12-12"
     },
     "evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-14/index.html": {
-      "hash": "e110ec5e6e9aa6913f45f70df6b132318ed194a00264d0a1a008e0c609015ae4",
-      "lastmod": "2026-12-06"
+      "hash": "af98045487a0a0f50da4494ad03576bb034c8e654bf7b9b4788c9f009f277b86",
+      "lastmod": "2027-01-02"
     },
     "evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-21/index.html": {
-      "hash": "be5f3af260a98fa3e4f47bc414da1bacfa4828410390cb6bd9d123aaebca3829",
-      "lastmod": "2026-12-06"
+      "hash": "c8b355da9e65063b157abd0160b2d49735affa45e8adec341509762bb895f7d8",
+      "lastmod": "2027-01-02"
     },
     "evenements/cueillette-solidaire-des-olives-de-nyons-2026-11-28/index.html": {
-      "hash": "1e57dc09d24255a66615856f4b3451613138843a59fe2c8aab777e1494273e20",
-      "lastmod": "2026-12-09"
+      "hash": "6ec40b0d00f9a6eb351068fff78b904b761cb46edb91eb2130c849ed17c7fd4e",
+      "lastmod": "2027-01-02"
     },
     "evenements/cueillette-solidaire-des-olives-de-nyons-2026-12-12/index.html": {
       "hash": "0b2c237645172acf2c629d6f8aaa895383a0aded00f1637f84c8539bffd7fd3e",
@@ -1266,8 +1266,8 @@
       "lastmod": "2026-12-22"
     },
     "evenements/de-lile-noire-au-montbrun-2026-11-21/index.html": {
-      "hash": "251b5cc47ffd29186139a01fc72df57351d7d2280f4445c656727abb4c50d944",
-      "lastmod": "2026-12-06"
+      "hash": "6ee2c8b320e0a3f40b33af156c755d0deed350dd5f69fbed2a3028600b53b6b8",
+      "lastmod": "2027-01-02"
     },
     "evenements/decouverte-des-sports-de-raquettes-2026-12-05/index.html": {
       "hash": "8f38bde8b87928fe451ce3ebcaf8ed54bd20d99ad0bbdf350bcd0e00ff84233c",
@@ -1278,8 +1278,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/dedicace-avec-claire-arnot-2026-11-12/index.html": {
-      "hash": "bafbe86996c1945b358ba32f8985cff8e5abc9c8c239cd01135fb142c6cbcedf",
-      "lastmod": "2026-12-12"
+      "hash": "709f282e400f9af7d3c99aad438fd32f18f241a12126f4a9348424fdf589f720",
+      "lastmod": "2027-01-02"
     },
     "evenements/dedicace-de-colette-brun-castelly-2026-10-29/index.html": {
       "hash": "0f31726296ad14e98913b58532d42e44e18b6ee39b4ea6786c00f2f8d8a26140",
@@ -1294,24 +1294,24 @@
       "lastmod": "2026-11-17"
     },
     "evenements/don-du-sang-2026-11-16/index.html": {
-      "hash": "109dc16c325577aa8b135e2227fe703ce49ab120087d3a91480111e33d9c9c35",
-      "lastmod": "2026-12-06"
+      "hash": "7f10307567958eafeb748f1e8bacb36b04e17b74ed796c504fbc2f2ea8f7c021",
+      "lastmod": "2027-01-02"
     },
     "evenements/droles-de-coincidences-2026-11-07/index.html": {
       "hash": "537e43a4e7e74f4ad8c7481a7075ef9fcd54e813380ebb9374a1b8c6dae7eabe",
       "lastmod": "2026-12-12"
     },
     "evenements/et-maintenant-jattends-2027-04-02/index.html": {
-      "hash": "48686139a4d1f35246e7140f7c8fd44b91cfa1b7265fc8435368354b5ee3aac2",
-      "lastmod": "2026-12-29"
+      "hash": "a108acf0eb87bd1e9b8f8cf1779c979f48102678edff797d70de65d7d342e0a8",
+      "lastmod": "2027-01-02"
     },
     "evenements/exposition-archeo-paleo-secrets-de-notre-territoire-2027-02-02/index.html": {
-      "hash": "39d4d2ec085f7d5808913559e3ff1f626cdc886db3be42dc25712d444355ea75",
-      "lastmod": "2026-12-29"
+      "hash": "06196f1850d3db75cc3c935f69547b829a8ca49437b174224f2238eae3c74194",
+      "lastmod": "2027-01-02"
     },
     "evenements/exposition-de-latelier-de-laines-et-de-colliers-danima-2026-12-23/index.html": {
-      "hash": "030f90bf90c76e09be373216dc589e981e8d3f27eb7b8047067a785ea2fe8db5",
-      "lastmod": "2026-12-30"
+      "hash": "6a0d63df914f9e38347f57e188108588eee777374503cba60b10d974800db175",
+      "lastmod": "2027-01-02"
     },
     "evenements/exposition-de-sandrine-pascual-kaufmann-2026-11-03/index.html": {
       "hash": "668dfe35e2f9cb7dfebee4013e29d6a68c4e304f3888ea9e7fdd26eb15b8734e",
@@ -1330,16 +1330,16 @@
       "lastmod": "2026-11-17"
     },
     "evenements/exposition-les-cartes-quil-nous-faut-2027-02-02/index.html": {
-      "hash": "4a8e45a5412542035898e9aa52366fc8bd9baa9db0621a8db25c15aa1c70d038",
-      "lastmod": "2026-12-29"
+      "hash": "d50bb27e376230fcea862f1150cd43198832e3b245baeba9114abab172d51723",
+      "lastmod": "2027-01-02"
     },
     "evenements/exposition-les-heures-douces-2026-11-18/index.html": {
-      "hash": "2c332128be522d92a4898d60f5eba1b19af8accce484efbbe546221b47acd36d",
-      "lastmod": "2026-12-06"
+      "hash": "508b7b3c4e1eff5b2a18ff38a7f994e54b570938e9b2404a54b240e71d10a154",
+      "lastmod": "2027-01-02"
     },
     "evenements/exposition-libre-detre-2026-11-27/index.html": {
-      "hash": "130ed57493b84ebbd9d8e91c1234986e1f66ca2797ac8e3e6bb8c34ddf531113",
-      "lastmod": "2026-12-09"
+      "hash": "d10d4c4a4262c7b0e6bb0418d6bb3351fd28746ae6f41fa2ebf5ff0cf60ac78f",
+      "lastmod": "2027-01-02"
     },
     "evenements/exposition-photo-jump-2026-10-12/index.html": {
       "hash": "60a3ca00a29bdde3c71bc373ef53031c3b08e1c1b8099f6680ded53321746d3c",
@@ -1358,8 +1358,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/fete-de-lolive-piquee-2026-2026-12-19/index.html": {
-      "hash": "4abde2b71db02eb72b0ed2cbaccb1812b33caadb1e61a78e38423f17072eb710",
-      "lastmod": "2026-12-30"
+      "hash": "392e99c0948122a4147599e4d0e2dbc2828e37afeaed7709b9e69d87a64cf523",
+      "lastmod": "2027-01-02"
     },
     "evenements/foire-aux-livres-damnesty-international-2026-10-24/index.html": {
       "hash": "f154c6da76f204baa8574d631fa61a074dcac26332daae022e0acd0eac197745",
@@ -1374,8 +1374,8 @@
       "lastmod": "2026-12-12"
     },
     "evenements/geo-balade-2027-02-06/index.html": {
-      "hash": "95211c97add9229d1756f8f36f33343cee49b79d7ec1517cc2c26873c5f4eb8d",
-      "lastmod": "2026-12-29"
+      "hash": "401624b09a4b1f09785c7b874fd2a8ab3fb3fbc2c811dddc3a19c6840b4a66ae",
+      "lastmod": "2027-01-02"
     },
     "evenements/george-sand-contemporaine-2026-11-29/index.html": {
       "hash": "72293e1b2f4db0765f01dce81891a875a7b6e58482b56d0a4990ab6f27b90191",
@@ -1390,20 +1390,20 @@
       "lastmod": "2026-11-17"
     },
     "evenements/grande-tombola-du-telethon-2026-11-19/index.html": {
-      "hash": "2969918adb94aa19727ef488450aa74c4aed014e0f443514d4d31c290a965bd4",
-      "lastmod": "2026-12-06"
+      "hash": "dc1ae9e09cd04848fc076cb49c6128fe260b674731080a115663a5919c6361da",
+      "lastmod": "2027-01-02"
     },
     "evenements/hallowen-au-cinema-arlequin-2026-10-31/index.html": {
       "hash": "9109ddec4dded1599a40dc48427f42bcec93287e12d715814f0814d69dce34ce",
       "lastmod": "2026-12-12"
     },
     "evenements/he-toi-gervaise-2027-01-10/index.html": {
-      "hash": "10249ac2d6edb1b5844be3612c93391ccf98458103a558940be5c25e52d6b026",
-      "lastmod": "2026-12-22"
+      "hash": "f7077f9ec3f6867d2c9668ee8a45543523fd94a16a390b10cd8b757baf31e91d",
+      "lastmod": "2027-01-02"
     },
     "evenements/il-court-il-court-le-feydeau-2027-01-09/index.html": {
-      "hash": "1a801835dc233bc3f70535115cc8ee8fbcd3f196256602a801a3d1030ad57cf2",
-      "lastmod": "2026-12-22"
+      "hash": "4342c42be21e61f64e05306a224053dbcab2aac3a572ac94d98b87f68a8ccbaa",
+      "lastmod": "2027-01-02"
     },
     "evenements/illumination-de-la-ville-2026-12-04/index.html": {
       "hash": "92d6e849f53524e937cd8c4c9d07957a601721aa6394d2f53e560377f90f0e2e",
@@ -1414,12 +1414,12 @@
       "lastmod": "2026-11-17"
     },
     "evenements/initiation-a-la-reflexologie-plantaire-2026-11-28/index.html": {
-      "hash": "73ead7c0fe6c51df2e895fb07ee625a259d5dffae514dce22083a439129176d0",
-      "lastmod": "2026-12-09"
+      "hash": "a63450ef1f4be90969985fd19662b200f7d0fa025d299515b34738957d2f613f",
+      "lastmod": "2027-01-02"
     },
     "evenements/jeu-pause-photo-prose-2026-11-28/index.html": {
-      "hash": "abe9959185421da2cbbd949018bb82a53c9f89f3fc5d50a1739a099221c3436a",
-      "lastmod": "2026-12-09"
+      "hash": "2d22d0e87cb577f5395a322dd5e2a697d5949e14f34d8e5b9f6c48c5f57ec64a",
+      "lastmod": "2027-01-02"
     },
     "evenements/jeux-zen-et-moins-zen-2026-10-27/index.html": {
       "hash": "cf14a3c4e259bca4ba552947ff0b87c1e9242c8722165d301d4e0033cec59073",
@@ -1430,8 +1430,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/journee-de-noel-du-trait-dunion-2026-12-20/index.html": {
-      "hash": "823dc1a702aa68957ad777ea621a32978f33cb10228fb922f027727c376cd725",
-      "lastmod": "2026-12-30"
+      "hash": "e89b8c7c613813684e49a2402ee83d51c4e4c99133809b5158951b4cb81ebc4b",
+      "lastmod": "2027-01-02"
     },
     "evenements/journee-decouverte-materiautheque-2026-10-10/index.html": {
       "hash": "ca1c42d02f923d9b2025f1f80d5956e1f3f6a43643c17b0c5797c53757b80ec9",
@@ -1442,8 +1442,8 @@
       "lastmod": "2026-12-15"
     },
     "evenements/journee-depistage-2026-11-28/index.html": {
-      "hash": "fa2bbf5532be886260a5f17f6b24facdb25aa3b9c02092739c5d30a00380f5a8",
-      "lastmod": "2026-12-09"
+      "hash": "383e518151a45f0ddead410ac829202b6272c7f0dd74d3f9a21e467e070fee59",
+      "lastmod": "2027-01-02"
     },
     "evenements/journee-depistages-organises-2026-11-28/index.html": {
       "hash": "b4b6e6c971d527ec2c7cb749f3b0d20dfebd28e36333a3ed9fd22ef59ece0f63",
@@ -1454,24 +1454,24 @@
       "lastmod": "2026-12-12"
     },
     "evenements/journee-mondiale-de-lutte-contre-le-bpco-2026-11-19/index.html": {
-      "hash": "fe727b77c8cdffd1916aa8b780d5991ed92f82d40f041e02f6fd958a43e10f48",
-      "lastmod": "2026-12-06"
+      "hash": "3eeda19b2035d4d8e7f02dda14a34efcec19db6d5228d9fc3f04ec6b4c03a008",
+      "lastmod": "2027-01-02"
     },
     "evenements/karaoke-de-noel-2026-12-12/index.html": {
       "hash": "0e6d8ca8c3f668f6293af0cdb78a4b0cd086e017960ebc91d60af0bcb652ff4a",
       "lastmod": "2026-12-22"
     },
     "evenements/la-caravane-exquise-restitution-publique-2026-11-28/index.html": {
-      "hash": "e0146587cc008e6aa8f4adf1744983045d279077cc1442125b518b4e4f9b36f6",
-      "lastmod": "2026-12-09"
+      "hash": "104d79f74397f83ed82e8bc642cef77d37f7d9ee5bd215a2ff8eff896ebd902b",
+      "lastmod": "2027-01-02"
     },
     "evenements/la-femme-moustique-2026-11-13/index.html": {
-      "hash": "6daccec61853b4d24d5180033cf549cc3f422de569e38da73eff155efa3d0ede",
-      "lastmod": "2026-12-06"
+      "hash": "059d5bebea8c71d2b802d392e2b13e0f8c44aa95e09d9f2687121eb4d32d0a9b",
+      "lastmod": "2027-01-02"
     },
     "evenements/la-loba-contes-et-rencontres-2026-11-21/index.html": {
-      "hash": "f1424a0793f230b21e59fbab1bb9c2316b5b550cedf5d9475b0e5416394e7530",
-      "lastmod": "2026-12-06"
+      "hash": "cd38c45f79b206ac39513b78f424590efec76f00562787b2bf4c6eedb73791ab",
+      "lastmod": "2027-01-02"
     },
     "evenements/la-maison-des-femmes-2026-11-29/index.html": {
       "hash": "05148735f668d50fe09d3eaa5035848c724f5464c514f0cc656241121f95dbfd",
@@ -1482,20 +1482,20 @@
       "lastmod": "2026-11-17"
     },
     "evenements/landing-2027-04-23/index.html": {
-      "hash": "1e8fae1397a18d96869b043e4fb1ac4e266e89af7e2146e8a7527b81831d69c3",
-      "lastmod": "2026-12-29"
+      "hash": "8248e5b8b2eb77ea6e72a31ff7614f0e77e659349da6671f15cfd0f7bf3adefa",
+      "lastmod": "2027-01-02"
     },
     "evenements/le-combat-continue-50-ans-de-planning-familial-a-nyons-2026-12-03/index.html": {
       "hash": "4f905407b9f8c30e63e1043678d0e2d0f9e9b51e0c5b01664ffe225069b7ec92",
       "lastmod": "2026-12-15"
     },
     "evenements/le-planning-cest-aussi-notre-histoire-2026-11-28/index.html": {
-      "hash": "b03a4bf9da6d93844e33ffcccea993a087928fe31bb3fa685b7b37efd704d941",
-      "lastmod": "2026-12-09"
+      "hash": "82a3c55a994aaf86471ee46dc632c964843257a7de954dfa7bfc6b918b035734",
+      "lastmod": "2027-01-02"
     },
     "evenements/le-rdv-de-la-transmission-agricole-2026-11-25/index.html": {
-      "hash": "006e9200242f797d45cc71108d28ba5e6ebdb3866b61fb976d477f15393c4f3d",
-      "lastmod": "2026-12-09"
+      "hash": "214055675ebe1485732a2ae92756bb39ffaeaacaf68c749bbfc86a57bae300c1",
+      "lastmod": "2027-01-02"
     },
     "evenements/le-sacre-dans-lart-moderne-2026-12-04/index.html": {
       "hash": "704fa2a22353bdb6e318e1f46a9682898de41686e38440c775121b9a09ea58e2",
@@ -1522,8 +1522,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/les-arcades-fetent-noel-2026-12-19/index.html": {
-      "hash": "c119b7a7f1a0438d5a86580d3d13982d062d7f487feee38282285eb0237d2a5e",
-      "lastmod": "2026-12-30"
+      "hash": "877b407a5c570e3105d93befa81d5dad1e89cc8705ada7e883e57bf0cd1d71fa",
+      "lastmod": "2027-01-02"
     },
     "evenements/les-documentaires-de-luntl-de-la-liberation-a-lepuration-2026-10-21/index.html": {
       "hash": "adacd43b2ad9b986cf8c04e26ef53e13a54cc6883830c7dbf7a54cc7b5891d10",
@@ -1538,16 +1538,16 @@
       "lastmod": "2026-11-17"
     },
     "evenements/les-grands-chemins-2027-02-06/index.html": {
-      "hash": "1ba66bd5a1575fd67e93a0b3a8bd3c26f00ff42cfd131edd422f450a5a348513",
-      "lastmod": "2026-12-29"
+      "hash": "3c20aa403b004824a2da5da602c1a0b574ac86cf987c9e3712e940d641351e9d",
+      "lastmod": "2027-01-02"
     },
     "evenements/les-journees-nationales-des-artistes-a-nyons-2026-10-02/index.html": {
       "hash": "0865d17cf5c7ab7d1f2032ff179952df3a68a9aad5368b2426e388d83d0c5add",
       "lastmod": "2026-11-17"
     },
     "evenements/les-rencontres-barjavel-2027-2027-01-22/index.html": {
-      "hash": "fa6f0f60415c3abd8c660bcf5ef70e504a1fbbe61f919e7f435573c565c4782d",
-      "lastmod": "2026-12-30"
+      "hash": "39f136af88798e46dfb8edaf32914a7aa6b919d87aa387e00d65107393f2ac4a",
+      "lastmod": "2027-01-02"
     },
     "evenements/les-turlupinades-2026-12-05/index.html": {
       "hash": "6f026a2569d44454c74784f9a6dfa82766ccaf301a16bcb47bdff1f5a7b480e1",
@@ -1562,16 +1562,16 @@
       "lastmod": "2026-11-17"
     },
     "evenements/linvite-surprise-contes-et-rencontres-2026-11-21/index.html": {
-      "hash": "04c6cf8d35893da1cda13c38f47349a11077553df694a418fdf53aac30a78ce0",
-      "lastmod": "2026-12-06"
+      "hash": "ad1e7b30488b6fc6be0ea7331d77b93c09596608198e80129627f5ec75151fdc",
+      "lastmod": "2027-01-02"
     },
     "evenements/loto-dasoft-nyons-numerique-2026-10-18/index.html": {
       "hash": "8a099c0652499a4c6934ae385195f683b4e6f3693615d7d21002bbe117ab0b48",
       "lastmod": "2026-11-17"
     },
     "evenements/loto-de-detente-et-loisirs-2026-11-22/index.html": {
-      "hash": "b711a8e5ed1899e173fd3c73122a3e6dbc8c9b2d76a6aef85cd897e18ec437db",
-      "lastmod": "2026-12-06"
+      "hash": "152591833972ba56e67925d17fa0b3a602f5faa78ea527c671b04943b60a4ecf",
+      "lastmod": "2027-01-02"
     },
     "evenements/loto-de-lassociation-le-trait-dunion-2026-11-01/index.html": {
       "hash": "2c2c667a252f63b815ca64489743320c2912e51c5917c9b972b530c466b3c140",
@@ -1582,16 +1582,16 @@
       "lastmod": "2026-12-29"
     },
     "evenements/loto-de-lusbn-2027-01-24/index.html": {
-      "hash": "4e373dd4a1052661af4eece7932d97d1ddd85fc4dd820c1d6411b1ab3cd0280f",
-      "lastmod": "2026-12-29"
+      "hash": "2276415bc903df292f0c0ad6e0ad948c133488ea9a5ec3d3f7c48afb594dfb12",
+      "lastmod": "2027-01-02"
     },
     "evenements/loto-de-nyons-petanque-2027-01-01/index.html": {
-      "hash": "8bdce7d51ee30f21ee18c2acbb1680461a81f9a3879b2cd81f5e3d48a890a4d2",
-      "lastmod": "2026-12-30"
+      "hash": "be7b55148bb4c1df7e2a0cecce49c740703d26cd1c9f74f62580a5700a607caf",
+      "lastmod": "2027-01-02"
     },
     "evenements/marche-contre-les-violences-faites-aux-femmes-2026-11-28/index.html": {
-      "hash": "8533dcb9815ff6640f5aa35987c982fb5d9d4fcdd4d85f4bd0f1d619bd0e034b",
-      "lastmod": "2026-12-09"
+      "hash": "eb1d394afabc80b1da23806e985b9725c0a0cb4050b42d377e03e9852962c2a7",
+      "lastmod": "2027-01-02"
     },
     "evenements/marche-de-noel-2026-12-12/index.html": {
       "hash": "22f1af0016840c3aa3efb5febe6abb759d0f14f3f75ae2eaf21f8f8c072ac17d",
@@ -1606,8 +1606,8 @@
       "lastmod": "2026-12-15"
     },
     "evenements/marche-de-noel-du-clos-des-ruynes-2026-11-28/index.html": {
-      "hash": "631f6d642a7448fe1006e32b3254d81e5d9b863183f57431ef90c88be66b3a21",
-      "lastmod": "2026-12-09"
+      "hash": "ad744875576e5958b88c0c4a2a429ca4acdec4b452fc46ec86dfccfb7e23120f",
+      "lastmod": "2027-01-02"
     },
     "evenements/marche-pour-le-climat-2026-09-26/index.html": {
       "hash": "be0a0671dab61e531b0b4c3a006ff6524356efa6d5cfa7f7074158e9c8858c21",
@@ -1618,32 +1618,32 @@
       "lastmod": "2026-11-17"
     },
     "evenements/movember-du-basket-club-nyons-2026-11-28/index.html": {
-      "hash": "3875336a8a1d4d89edf6b31810dc488491f38daa78247bed9abebb28ec1de4e9",
-      "lastmod": "2026-12-09"
+      "hash": "0c4d0d03e205398c0f32ec9303d6d6bf90d9b7ceeb101d7821d0ec365bfc05f1",
+      "lastmod": "2027-01-02"
     },
     "evenements/noel-des-3-platanes-2026-12-05/index.html": {
       "hash": "068961962a65f81da535ffe31b428b8f376fcbb35c6fdaca7f8a438f7af51377",
       "lastmod": "2026-12-15"
     },
     "evenements/nuit-de-la-lecture-2027-01-22/index.html": {
-      "hash": "e3c5e4667739b136fd28925a3142d4961e4998e352d4cf92be7698273f1b1cfc",
-      "lastmod": "2026-12-29"
+      "hash": "bfd154104efdc6c1e1c65b628f39eda8c736ea131bacd0158479bfdceac2151d",
+      "lastmod": "2027-01-02"
     },
     "evenements/ode-a-lolive-2026-11-13/index.html": {
-      "hash": "3299f8f2d6522e7e317b519f976fa797ff516b72f782aea7ae894abbd5a69ea1",
-      "lastmod": "2026-12-06"
+      "hash": "2575fe7e0587c420397a86b5273e44706a0ded7aae2a2055fed93043172db64a",
+      "lastmod": "2027-01-02"
     },
     "evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/index.html": {
-      "hash": "59d53e7c7e768428aa08d0ee282a127e6c9e96674ccc6a96bda7b7aac8d3a8d2",
-      "lastmod": "2026-12-30"
+      "hash": "deff05a46d54daafb6f52eede62958886e9d3f201aa7c6ec25fb33f17fb350dd",
+      "lastmod": "2027-01-02"
     },
     "evenements/on-ne-badine-pas-avec-lamour-2027-05-20/index.html": {
-      "hash": "6151ed509b1ca7009245c814852d7785236bc8f4d5ff6163f7f45b60c1c5119e",
-      "lastmod": "2026-12-29"
+      "hash": "e93e9fb3f585458a9172a4f082d6e8c137a9199f6b875a1d8ddd1b4c3825ad71",
+      "lastmod": "2027-01-02"
     },
     "evenements/opera-follies-2026-11-11/index.html": {
-      "hash": "cf943b7642f2da9f45506fab3d55b914b2f105ddaf777cdd636edaaf88000b3b",
-      "lastmod": "2026-12-12"
+      "hash": "51d57bb8df85a6072d4a63e3368e6d0b37df66119abf39e13e885b41c927d2ea",
+      "lastmod": "2027-01-02"
     },
     "evenements/ou-est-passe-doudou-2027-02-26/index.html": {
       "hash": "f24eca627f6860d4d01ffb0296d416cf817f33fc981f56542016a2b6fe7dda91",
@@ -1658,28 +1658,28 @@
       "lastmod": "2026-12-29"
     },
     "evenements/paule-reemploie-sinvente-avec-vous-2027-01-11/index.html": {
-      "hash": "998fbefaaba08fe3e579039270b0d938b5ede4e57ed14b05a7f169f5ec8804ff",
-      "lastmod": null
+      "hash": "3b21d180e29d41e6487d1d64e5b30b145fdfd46e03ce3c8b7f5379956ed3ae34",
+      "lastmod": "2027-01-02"
     },
     "evenements/peter-pan-ou-lenfant-jamais-2026-12-18/index.html": {
-      "hash": "b5ab292d0223a67f0ce6a399e5875550723335e56c313f4d440e1b6d72548871",
-      "lastmod": "2026-12-27"
+      "hash": "8de1d265d73461fbf7fd4d0c625c9ebbd593284b87b9775021d312ab5b69ff08",
+      "lastmod": "2027-01-02"
     },
     "evenements/petits-crimes-conjugaux-2026-11-14/index.html": {
-      "hash": "e41f67a9e6cd76129c9e42ac5b0c38530b8611e20e54f8e7fe24cfa023a38bd0",
-      "lastmod": "2026-12-06"
+      "hash": "075e2fd097ab096e673b76d2d8f0e91d9a95c4cadb599af6a32d0cdde762ce46",
+      "lastmod": "2027-01-02"
     },
     "evenements/projection-et-si-on-levait-les-yeux-2026-11-14/index.html": {
-      "hash": "efa8175d8ac8f666c1d7e8a0647b1a8aa2aa979cdfb61a74a629116d5c46d605",
-      "lastmod": "2026-12-06"
+      "hash": "a4a32230011f423c02fadaefc1f119b750ea1ef0b552cb2a12ea985653ad0d77",
+      "lastmod": "2027-01-02"
     },
     "evenements/puces-des-couturieres-2026-11-14/index.html": {
-      "hash": "8bdb4ab9168f3bf8c5da58cca9e659fe1194ac6229a37fd5d8656e15e21b3c60",
-      "lastmod": "2026-12-06"
+      "hash": "9a602c145b61d2dc5f1513d0c4536ebbb69eabb17efdb9dd23e7743924c57987",
+      "lastmod": "2027-01-02"
     },
     "evenements/quand-je-serai-grande-je-serai-patrick-swayze-2027-03-10/index.html": {
-      "hash": "6fdc27ae84c9f00b1084f36f4706022ef077847a08397e6ee04e33a6004a75de",
-      "lastmod": "2026-12-29"
+      "hash": "ee618473ae5edc43925c5baaad88a21213eb103ce5c1006ed4be8eb37b7f37af",
+      "lastmod": "2027-01-02"
     },
     "evenements/reprise-des-ateliers-yoga-du-chant-2026-10-10/index.html": {
       "hash": "c9caf1062947571c34a9f309cd405915c0e6a51c23e71e19a8870f6eedb8aa43",
@@ -1698,24 +1698,24 @@
       "lastmod": "2026-12-24"
     },
     "evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/index.html": {
-      "hash": "d919231d8da1ee040c0188f0838795439f3399ee4f32af6770201eb2483a9b97",
-      "lastmod": "2026-12-30"
+      "hash": "90a7dd90e9c1c82e72e0dc5bb5c096cd23a846d90ca2804ff502013a40beab99",
+      "lastmod": "2027-01-02"
     },
     "evenements/saison-4-de-romuald-maufras-2026-10-23/index.html": {
       "hash": "8fc9a3508ae9b3fa78322fbbb3434ec479da71f50879866bc5c5d18da35d71c6",
       "lastmod": "2026-12-12"
     },
     "evenements/salon-du-livre-de-contes-et-rencontres-2026-11-28/index.html": {
-      "hash": "baee1f68a5ed74b96ec644d8e4423468d8fb59c8e647d9c1e30d466ea40c6944",
-      "lastmod": "2026-12-09"
+      "hash": "66342fcc0e12e28bf821309c9d39a560496f4b8c953190e10e90ab14f4638c8e",
+      "lastmod": "2027-01-02"
     },
     "evenements/salon-vivre-ici-2026-11-18/index.html": {
-      "hash": "7b69f047e8bd1c627f9eeb015d1c2de6f265cd13decb6944cd0cb36d24fd6803",
-      "lastmod": "2026-12-06"
+      "hash": "5906a21cf6610e468d63214b84e6cbb5b93500aecd6f9b3eed1c4687878ba5c8",
+      "lastmod": "2027-01-02"
     },
     "evenements/salsa-et-soiree-sbk-avec-dj-benoit-2027-01-09/index.html": {
-      "hash": "39c2079afd736f301c2760cd9a41d437962fe74269be5fbf102f3defcadd7632",
-      "lastmod": null
+      "hash": "15737e0ce4d4ff93798242d7edf3a82c462add640caaadc1badf543391d11674",
+      "lastmod": "2027-01-02"
     },
     "evenements/samedi-ca-me-dit-2026-10-10/index.html": {
       "hash": "d04bc1a6955540be0db6fb724e3afad6ef17373d2f02459e3b05808791a584b8",
@@ -1730,16 +1730,16 @@
       "lastmod": "2026-11-17"
     },
     "evenements/scene-ouverte-contes-et-rencontres-2026-11-12/index.html": {
-      "hash": "058a6a1d53cf190791191f7825cd44ed1fc7923df29e195e2e580f9886875359",
-      "lastmod": "2026-12-12"
+      "hash": "15740e673c4f69087e2d882600ff0cdc3c5b278e83284e861d8e8d5180c821aa",
+      "lastmod": "2027-01-02"
     },
     "evenements/seance-cinema-speciale-octobre-rose-2026-10-02/index.html": {
       "hash": "c33d67170d0dab7a7b363a1efc10de95730eb1c9bed87146464b8b3230096f21",
       "lastmod": "2026-11-17"
     },
     "evenements/sejour-du-ski-club-nyonsais-2027-01-24/index.html": {
-      "hash": "1019a7790bf441a0871f99d9e47a4d7f50a36357657d8c80feae56e7ed217216",
-      "lastmod": "2026-12-29"
+      "hash": "afc6f740c01f66dc3507365e54e474d1745b5305264743ae9f364fbc570b562b",
+      "lastmod": "2027-01-02"
     },
     "evenements/soiree-100-agriculture-viticulture-2026-09-28/index.html": {
       "hash": "d11e33b45fa724f787c4ade8a3e50623d76dd64a66280f64bfee7e2aea96650c",
@@ -1758,8 +1758,8 @@
       "lastmod": "2026-12-15"
     },
     "evenements/soiree-100-nepal-2026-11-09/index.html": {
-      "hash": "dcc0814f55b6887ed8ae0add0cd2722b87d7daf308fcf13c87141a4225ecb792",
-      "lastmod": "2026-12-12"
+      "hash": "634800c44dd0e00da6c6fc2de3d4cc72cab68fb5086a9541bd8e4f3f20308cfc",
+      "lastmod": "2027-01-02"
     },
     "evenements/soiree-cinema-festival-alimenterre-2026-11-01/index.html": {
       "hash": "b81b9e341f5370136e140fdca5cd227d5a6245396c692cd826daf87f493818ab",
@@ -1778,64 +1778,64 @@
       "lastmod": "2026-12-22"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2026-12-19/index.html": {
-      "hash": "e5ee5ce83c2c7c502f1ca773ab92f75927da9852a3d3c11099059d6dba0ce6dc",
-      "lastmod": "2026-12-30"
+      "hash": "f1e1798c160cad54ecc339b66f6b9805ce9a7d546b0f9d75def92dd5439a83ee",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2026-12-26/index.html": {
-      "hash": "3aa1c388173c62d11d0ab33cde775e0b13425d3cdbc4d8a0bf812e1d845bb310",
-      "lastmod": "2026-12-30"
+      "hash": "0adb39c5dcb1e808fdb25904e37314b5529b0b194e374d0ff5e8d9b795aea3ba",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-01-02/index.html": {
-      "hash": "9d33800fdcdf6f6b5e0fa53dfd4ffea61447f9471b208212114a4d6989dde3a7",
-      "lastmod": "2026-12-30"
+      "hash": "13ad6db5a3843b14132f45527d7c5d4443de87d1c29b692359b9a1b6868746a3",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-01-09/index.html": {
-      "hash": "5bf21638f67c32742cc526e3843f4b1e07808e75a96e40674e1e7ddb585ee9b4",
-      "lastmod": "2026-12-29"
+      "hash": "f3b00838790b4d2708b8b5776495bc70b9fc9a56c4382b9e77817a7a0bd1df48",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-01-16/index.html": {
-      "hash": "660bd4cc3d84dd34eec369f594b61de021cda9569db947f0859cec7351111292",
-      "lastmod": "2026-12-29"
+      "hash": "29806ca6f45ab4dddb784b596e0085f50d7c4e142bde8d9afad699d47db2d949",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-01-23/index.html": {
-      "hash": "72e90d86a8074c513b62a0ea77a346cae5ba5092d467ae26efd0bca5470b95a2",
-      "lastmod": "2026-12-29"
+      "hash": "e0c3ca02c9bcaf54b3a104a0d121f786df98e2425c605eb2c9204663014f1c79",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-01-30/index.html": {
-      "hash": "45d8fe06dcd5fc8244e232c84719cb7f4b503fdb8f67a4beee26ae511e23c509",
-      "lastmod": "2026-12-29"
+      "hash": "fe38029c03d8a98b62e7a6e26827f1d27e88e73e983f7e5a85e1f3cbc39eeb08",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-02-06/index.html": {
-      "hash": "cbf721263d0736f7b69e95f8f42d08f103f61cdb1b85dcb8099e9dcdfc77c32d",
-      "lastmod": "2026-12-29"
+      "hash": "f1ea263723400ca5ae6e5252b08c783a010af83eaf80d06898dcd04736ed1a9b",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-02-13/index.html": {
-      "hash": "e977540f87278ee27564ca9094ea7afae1a36c43acb9a082d4a33fad70275cd4",
-      "lastmod": "2026-12-29"
+      "hash": "48b24082f46feaab0b8417e2c44d1912910957da9344cd2a5635391467ec220b",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-02-20/index.html": {
-      "hash": "5b18a72c98ddf88a4349e2270485ee798a512a6049647b86b39e1c89081e6f28",
-      "lastmod": "2026-12-29"
+      "hash": "596320c6361ab8524c0d864947eaa38ed84383152cb6edd9b0e7c69720643c22",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-02-27/index.html": {
-      "hash": "66060c7a0b1b52d7649ac6225e231b346e6946fbdf9b3cf4145ae8fffa6f89b3",
-      "lastmod": "2026-12-29"
+      "hash": "5ca1dc4f038cd92e5e1d59e146628421b1597f338dca37bf3034fd53ef36ae63",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-03-06/index.html": {
-      "hash": "f45140477736ad4c1bc9043ea237a4e67f4053f253e6961efdfdb05878464a7c",
-      "lastmod": "2026-12-29"
+      "hash": "7100e94d02acc467e8b7fdcfcf4be27987ed189fb209b1ebe748a7d37e157021",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-03-13/index.html": {
-      "hash": "82c4c18592e5821f6e581af9bd5141f5bc6a80be3a0c3a7da7e2a6340dcc1a66",
-      "lastmod": "2026-12-29"
+      "hash": "2f213caa41c5a1f9c13464e01bc2f7300a933c311b068bd6638a6e30e39df757",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-03-20/index.html": {
-      "hash": "95abd40fcf943ede1d9ceb292783edb2cdae89253d688dc7255c948c483eee8f",
-      "lastmod": "2026-12-29"
+      "hash": "8619a7074fec1b41166ba6250d5da486f6ceaf8515a515424cdd01edfc95a9cb",
+      "lastmod": "2027-01-02"
     },
     "evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-03-27/index.html": {
-      "hash": "9892717c29e3ed128aefa4f96300929b9645e11f0120d7222b0d2475a43432d9",
-      "lastmod": "2026-12-29"
+      "hash": "1ebb1c69c2eadbfbe473edab3777b970ffba6b04dc78d93daabf91f14dbc3500",
+      "lastmod": "2027-01-02"
     },
     "evenements/spectacle-papillon-noir-2026-10-10/index.html": {
       "hash": "4e40eabe4341f663603f2061a4b548cbfae465326477cebc678f33c7938ada9e",
@@ -1870,28 +1870,28 @@
       "lastmod": "2026-12-15"
     },
     "evenements/the-dansant-pour-seniors-2027-01-15/index.html": {
-      "hash": "2156b3d4fc2d06de937504dc71cb28af218a40e789354155a020b6b2bd58cd22",
-      "lastmod": "2026-12-29"
+      "hash": "cceee551a71329cd6adce537628624c9bf3a6bb02820c901aeded8b5aca8fb5e",
+      "lastmod": "2027-01-02"
     },
     "evenements/theatre-sur-la-sante-mentale-2026-10-08/index.html": {
       "hash": "97d18a88294d87c5eb9dc4c0d86773de4675ecc6e0c606f52d8324796ab6c300",
       "lastmod": "2026-11-17"
     },
     "evenements/toupetituli-2026-11-14/index.html": {
-      "hash": "890428f65fb18cc816b1f961eb9e975c2677278f1ce3416d7e126bc387958c1d",
-      "lastmod": "2026-12-06"
+      "hash": "c2c2ba8af2fb34994a64d56a4e37a4c86288f4c231ca53fa28cb86b38a45089b",
+      "lastmod": "2027-01-02"
     },
     "evenements/toupetituli-2026-12-19/index.html": {
-      "hash": "fb773e92a52088038de86ce0c8838637744770a0d404de3f0e73d0f3c6282972",
-      "lastmod": "2026-12-30"
+      "hash": "c55086ade62dad38752db92f9d8811768ab629c1cf024061265f347a6abe86c0",
+      "lastmod": "2027-01-02"
     },
     "evenements/toupetituli-2027-01-09/index.html": {
-      "hash": "e35e7458d946c23d3165c6283c8ad090b7b2ae69b1b949450f10ac105f9f261e",
-      "lastmod": "2026-12-29"
+      "hash": "0d194a92fc0c165d981399e07a938272087a1c4db229fa299077773bfbac8b9f",
+      "lastmod": "2027-01-02"
     },
     "evenements/toupetituli-2027-02-13/index.html": {
-      "hash": "5ff3af76a0d7471bdf04dc1d1f7a59b66430529e40b168a5b74da36cb4b8cc5d",
-      "lastmod": "2026-12-29"
+      "hash": "3717f60409a6fb4ccfc88a2a6f519be5f29eb03732d25dc6b5be280c41cee1aa",
+      "lastmod": "2027-01-02"
     },
     "evenements/tournoi-de-basket-33-du-telethon-2026-12-11/index.html": {
       "hash": "2d91c9cbc1d21bb02270fdc9b2433f8cae59a0a4edf306e50910e30eb97a951f",
@@ -1918,16 +1918,20 @@
       "lastmod": "2026-11-17"
     },
     "evenements/un-de-baumugnes-une-heure-avec-jean-giono-2027-01-07/index.html": {
-      "hash": "28c277eeea09ae67dcdd7f7272e90ed6ff1424ac09e504fdab85cf0e7fc97c73",
-      "lastmod": "2026-12-30"
+      "hash": "9ea241c3c473500efef0ad45c54fda3080d8360623a7bf08119175d161c836cd",
+      "lastmod": "2027-01-02"
+    },
+    "evenements/une-apres-midi-aux-3-platanes-2027-02-06/index.html": {
+      "hash": "bec69584ff23e968849e91130c0e1cce2ad12241aefbd3ad9f9eee2e75b76d15",
+      "lastmod": null
     },
     "evenements/une-photo-des-histoires-2027-01-28/index.html": {
-      "hash": "f9b75aedea9e928953d7f3a427caac99a20c3d2f67a54348b3e446991fb6f7ed",
-      "lastmod": "2026-12-29"
+      "hash": "7f019c30c991cb3989d6baf0cb7716f8dae5fae2922e54c730d59a77a2bd2124",
+      "lastmod": "2027-01-02"
     },
     "evenements/une-photo-des-histoires-2027-02-25/index.html": {
-      "hash": "2e3b58a83acc32ee4af12cb4274e513a04c2be7c7f86e545d43af705e1999d4a",
-      "lastmod": "2026-12-29"
+      "hash": "6ee5ad4d32cb2f6f9d145df69af62a5a163ef490ea48d389e3d92d913271f380",
+      "lastmod": "2027-01-02"
     },
     "evenements/une-ruche-dans-mon-jardin-2026-09-26/index.html": {
       "hash": "326399ba923fadc9a6cff33c4da740a62c26f237a226f8fa8187bd30b4b4a8c7",
@@ -1938,8 +1942,8 @@
       "lastmod": "2026-11-17"
     },
     "evenements/vente-de-clementines-bio-2026-12-19/index.html": {
-      "hash": "6485bc302d9123b137315b1fd7316741f9638da1607e48bf46da490990c0e5b0",
-      "lastmod": "2026-12-30"
+      "hash": "027aba7bbe08cbd05ee0023fe8b1f8ab319b3306a35ed95e07c72f5c09147067",
+      "lastmod": "2027-01-02"
     },
     "evenements/vente-de-noel-de-la-paroisse-et-du-vestiaire-2026-12-04/index.html": {
       "hash": "32945c64d8adb57fbd267968eb420ba01691c614e2563c568e0718feb54b0cf9",
@@ -1950,8 +1954,8 @@
       "lastmod": "2026-12-15"
     },
     "evenements/vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08/index.html": {
-      "hash": "d3e1f1b86f1668f0573b687338e8e7b9b3c18e110aa053f65cde0282e8d2ec71",
-      "lastmod": "2026-12-30"
+      "hash": "39616e10b83095e4294f3a667e8949e260b29156d63a160091de1a77baf982b3",
+      "lastmod": "2027-01-02"
     },
     "evenements/video-live-streaming-du-telethon-2026-12-12/index.html": {
       "hash": "90e7ae091e3bf1ea9e934fcbcd351b176a6c14c215d1671581f69d5492f06cf4",
@@ -1962,12 +1966,12 @@
       "lastmod": "2026-12-15"
     },
     "evenements/visite-collective-dans-le-vieux-nyons-2026-11-20/index.html": {
-      "hash": "d3cfd89bc39c9dae8cdc726b94c705a01c17be3271dc647967fe54a51099346c",
-      "lastmod": "2026-12-06"
+      "hash": "799ee1ce8e8d4264ec5f297db79e10982781ed796ad9e5e886a0d9e245393b51",
+      "lastmod": "2027-01-02"
     },
     "evenements/week-end-du-ski-club-nyonsais-2027-01-08/index.html": {
-      "hash": "cf093f7b369a9e57785d8a0016fdfedd3fab425bc20f29be45d2c3e1c2e29c0c",
-      "lastmod": "2026-12-30"
+      "hash": "bc092b2b9c011bd7e6fa4f96f9c602f0a2a9fe537f20936c3719263b33a2978d",
+      "lastmod": "2027-01-02"
     },
     "evenements/yoga-des-yeux-avec-annabel-2026-12-05/index.html": {
       "hash": "b66616031f3e995c20ebc3a8126ba062bcde0fe353c08639fc5f8484bb9cafa5",

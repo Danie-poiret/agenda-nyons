@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-30",
-  "temperature": 11.0,
-  "observation": "15 h 00",
+  "date": "2027-01-02",
+  "temperature": 10.0,
+  "observation": "09 h 00",
   "isForecast": true,
-  "min": 3.0,
+  "min": 4.0,
   "max": 11.0,
-  "rain": 0.0,
-  "wind": 6.0,
-  "windMax": 9.0,
+  "rain": 1.1,
+  "wind": 13.0,
+  "windMax": 24.0,
   "description": "Couvert",
-  "fetched_at": "2026-12-30T15:25:02.440095+01:00"
+  "fetched_at": "2027-01-02T09:40:21.502816+01:00"
 }

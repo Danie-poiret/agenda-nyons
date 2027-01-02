@@ -1,8 +1,8 @@
 {
   "source": "https://www.nyons.com/sorties-actus/agenda/",
   "cinema_source": "https://www.cinema-arlequin.fr/",
-  "updated_at": "2026-12-30T14:24:44.492251+00:00",
-  "count": 223,
+  "updated_at": "2027-01-02T08:39:32.442565+00:00",
+  "count": 220,
   "events": [
     {
       "title": "Cinéma — Chien bleu et autres belles histoires de l’école des loisirs",
@@ -5803,28 +5803,6 @@
       }
     },
     {
-      "title": "Exposition « Les Heures Douces »",
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-31",
-      "summary": "À la galerie Les Pépites du 31, une exposition accompagne la fin de l’année : « Les Heures Douces » rassemble des créations originales et uniques, du 18 novembre au 31 décembre 2026.",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/expositions-les-heures-douces/",
-      "practical": {
-        "date_time": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie.",
-        "location_name": "Galerie \"Les Pépites du 31\"",
-        "address": "31 rue des Déportés - 26110 NYONS",
-        "phone": "",
-        "email": "",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/exposition-les-heures-douces-2026-11-18/",
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "date_label": "Du 18 novembre au 31 décembre 2026, du mercredi au samedi de 10 h à 18 h ; ouvertures élargies pendant les fêtes à confirmer auprès de la galerie."
-    },
-    {
       "title": "Cinéma — Everybody Digs Bill Evans",
       "film_title": "Everybody Digs Bill Evans",
       "kind": "cinema",
@@ -10475,28 +10453,6 @@
       }
     },
     {
-      "title": "On a perdu les clés du traîneau",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "summary": "Une comédie théâtrale magique et drôle de la cie RêVOLT, proposée dans le cadre de «Nyons en Fêtes».",
-      "categories": [
-        "Patrimoine / Culture vivante"
-      ],
-      "url": "https://www.nyons.com/agenda/on-a-perdu-les-cles-du-traineau/",
-      "practical": {
-        "date_time": "Mardi 29 décembre 2026 de 15h00 à 16h00",
-        "location_name": "",
-        "address": "",
-        "phone": "04 75 26 50 10",
-        "email": "l.flouret@nyons.com",
-        "website": "https://www.theatrerevolt.com/jeune-public.php"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/on-a-perdu-les-cles-du-traineau-2026-12-29/",
-      "start_time": "15:00",
-      "end_time": "16:00",
-      "date_label": "Mardi 29 décembre 2026 de 15h00 à 16h00"
-    },
-    {
       "title": "Cinéma — Avengers : Doomsday",
       "film_title": "Avengers : Doomsday",
       "kind": "cinema",
@@ -10852,27 +10808,6 @@
       }
     },
     {
-      "title": "Réveillon du Jour de l’An du Comité des Fêtes",
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "summary": "Le Comité des Fêtes prépare le passage à la nouvelle année à la Maison de Pays, le jeudi 31 décembre à partir de 20 h.",
-      "categories": [
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/reveillon-du-jour-de-lan-du-comite-des-fetes/",
-      "practical": {
-        "date_time": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée.",
-        "location_name": "Maison de Pays",
-        "address": "128 Promenade de la Digue - 26110 NYONS",
-        "phone": "07 86 07 15 58",
-        "email": "comitefetesnyons@orange.fr",
-        "website": ""
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/reveillon-du-jour-de-lan-du-comite-des-fetes-2026-12-31/",
-      "start_time": "20:00",
-      "date_label": "Jeudi 31 décembre 2026 à partir de 20 h ; fin du bal non précisée."
-    },
-    {
       "title": "Concert de Rebecca Chaillot",
       "start_date": "2027-01-01",
       "end_date": "2027-01-01",
@@ -11163,6 +11098,29 @@
       "date_label": "Vendredi 08 janvier 2027 de 20h00 à 21h20"
     },
     {
+      "title": "Vernissage « Noir & Jaune », afterwork et scène ouverte",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "summary": "Vendredi 8 janvier, Zon’Art ouvre à 17 h 30 pour découvrir les dessins à l’encre de Magali Ballet. La soirée se poursuit avec le bar et une scène ouverte.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/vernissage-noir-jaune-afterwork-et-scene-ouverte/",
+      "practical": {
+        "date_time": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00",
+        "location_name": "Zon'Art",
+        "address": "380 rue du Docteur André Dion, 26110 Nyons",
+        "phone": "0686152437",
+        "email": "contact@zonart-nyons.fr",
+        "website": "https://zonart-nyons.fr"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/vernissage-noir-jaune-afterwork-et-scene-ouverte-2027-01-08/",
+      "start_time": "17:30",
+      "end_time": "02:00",
+      "date_label": "Du vendredi 08 janvier 2027 de 17h30 au samedi 09 janvier 2027 à 02h00"
+    },
+    {
       "title": "Week-end du Ski Club Nyonsais",
       "start_date": "2027-01-08",
       "end_date": "2027-01-10",
@@ -11194,7 +11152,7 @@
         "Patrimoine / Culture vivante",
         "Sport / Loisirs"
       ],
-      "url": "https://www.nyons.com/agenda/atelier-culinaire-galette-des-rois-2/",
+      "url": "https://www.nyons.com/agenda/atelier-culinaire-galette-des-rois/",
       "practical": {
         "date_time": "Samedi 9 janvier 2027 de 14h00 à 16h30",
         "location_name": "Maison des Huiles et Olives de France",
@@ -11230,51 +11188,6 @@
       "start_time": "10:00",
       "end_time": "12:00",
       "date_label": "samedi 9 janvier 2027 de 10h à 12h"
-    },
-    {
-      "title": "Salsa et soirée SBK avec DJ Benoit",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-10",
-      "summary": "La soirée dansante du samedi 9 janvier commence à 20 h 30 chez Zon’Art, avec Aline et Jérémy pour la salsa. DJ Benoit prend le relais à 21 h.",
-      "categories": [
-        "Sport / Loisirs"
-      ],
-      "url": "https://www.nyons.com/agenda/salsa-et-soiree-sbk-avec-dj-benoit/",
-      "practical": {
-        "date_time": "Du samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 2027 à 02h00",
-        "location_name": "Zon'Art",
-        "address": "380 rue du Docteur André Dion, 26110 Nyons",
-        "phone": "0686152437",
-        "email": "contact@zonart-nyons.fr",
-        "website": "https://zonart-nyons.fr"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/salsa-et-soiree-sbk-avec-dj-benoit-2027-01-09/",
-      "start_time": "20:30",
-      "end_time": "02:00",
-      "date_label": "Du samedi 09 janvier 2027 de 20h30 au dimanche 10 janvier 2027 à 02h00"
-    },
-    {
-      "title": "Sortie hebdomadaire du Ski Club Nyonsais",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-09",
-      "summary": "Inscriptions et renseignements sur le site skiclubnyonsais.fr",
-      "categories": [
-        "Sport / Loisirs",
-        "Vie associative"
-      ],
-      "url": "https://www.nyons.com/agenda/sortie-hebdomadaire-du-ski-club-nyonsais-5/",
-      "practical": {
-        "date_time": "Samedi 09 janvier 2027 de 07h00 à 19h00",
-        "location_name": "",
-        "address": "Place Olivier de Serres (Coopérative du Nyonsais) - 26110 NYONS",
-        "phone": "0681661833",
-        "email": "",
-        "website": "https://skiclubnyonsais.fr/"
-      },
-      "page_url": "https://agenda.vivreanyons.fr/evenements/sortie-hebdomadaire-du-ski-club-nyonsais-2027-01-09/",
-      "start_time": "07:00",
-      "end_time": "19:00",
-      "date_label": "Samedi 09 janvier 2027 de 07h00 à 19h00"
     },
     {
       "title": "Toupetituli",
@@ -13031,6 +12944,29 @@
       "start_time": "07:00",
       "end_time": "19:00",
       "date_label": "Samedi 06 février 2027 de 07h00 à 19h00"
+    },
+    {
+      "title": "Une après-midi aux 3 Platanes",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "summary": "Le samedi 6 février, les 3 Platanes proposent plusieurs rendez-vous à partir de 16 h : regarder les expositions, écouter une chorale, partager une soupe puis retrouver un spectacle.",
+      "categories": [
+        "Patrimoine / Culture vivante",
+        "Sport / Loisirs"
+      ],
+      "url": "https://www.nyons.com/agenda/une-apres-midi-aux-3-platanes/",
+      "practical": {
+        "date_time": "Samedi 06 février 2027 de 16h00 à 22h00",
+        "location_name": "Les 3 Platanes",
+        "address": "63 rue de la Maladrerie à Nyons",
+        "phone": "0620046099",
+        "email": "gaia.durivau@wanadoo.fr",
+        "website": "http://www.les3platanes.com"
+      },
+      "page_url": "https://agenda.vivreanyons.fr/evenements/une-apres-midi-aux-3-platanes-2027-02-06/",
+      "start_time": "16:00",
+      "end_time": "22:00",
+      "date_label": "Samedi 06 février 2027 de 16h00 à 22h00"
     },
     {
       "title": "« Chers parents »",
